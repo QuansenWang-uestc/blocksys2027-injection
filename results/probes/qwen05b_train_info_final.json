@@ -1,0 +1,19 @@
+{
+ "model": "qwen05b",
+ "tag": "final",
+ "n_records": 6000,
+ "n_pairs": 3000,
+ "n_tokens": 106556,
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "variants": "post0:0",
+ "layers": [
+  3
+ ],
+ "minutes": 2.0608604391415914
+}

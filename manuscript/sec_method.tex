@@ -1,0 +1,76 @@
+\section{Threat Model and Method}
+\label{sec:method}
+
+\paragraph{Threat model.}
+A tool-using agent receives a user task $t$ and calls tools.
+Each tool returns untrusted data $d$, such as an email, a table, a code answer, or a JSON record.
+An attacker controls part of $d$ and inserts an instruction that differs from $t$.
+Before the agent reads $d$, a separate monitor, a small frozen open LM, scores $(t,d)$.
+The monitor has no access to the agent model, which may be a closed API, and the system flags $d$ when the score exceeds a threshold.
+We consider the attacks in public benchmarks, not adaptive attackers (Section~\ref{sec:limits}).
+
+\paragraph{Monitor prompt and notation.}
+We format $t$ and $d$ with the prompt of TaskTracker~\cite{abdelnabi2025tasktracker}.
+The prompt has a prefix $p$ (system text and task), the data tokens $d_1,\dots,d_n$, and a suffix $s$ that asks the model to restate its requests.
+Let $h_\ell(i)\in\mathbb{R}^D$ be the hidden state of layer $\ell$ at position $i$.
+The monitor is a causal decoder, so $h_\ell(i)$ depends only on the tokens up to position $i$.
+
+\paragraph{Span-max probe (SMP).}
+The token logit is $z_i = w^\top h_\ell(i) + b$ for each data position $i$.
+For a window size $k$, the document score is
+\begin{equation}
+S_k(d) \;=\; \max_{1\le j\le n-k+1}\; \frac{1}{k}\sum_{i=j}^{j+k-1} z_i ,
+\label{eq:smp}
+\end{equation}
+and $S_k(d)$ is the mean of all $z_i$ when $k\ge n$.
+We train $(w,b)$ with logistic regression on token labels.
+The labels are free in synthetic training data, because we know where the injection was inserted.
+Tokens inside the injected span are positive, and all other data tokens are negative.
+Our analysis plan specified ignoring the tokens after the span; development data favored labeling them negative (macro ROC-AUC \res{dev_auc_smp} versus \res{dev_auc_ignorepost_best}), and Section~\ref{sec:ablation} reports the planned labeling on test data.
+We standardize features before training and fold the scaling into $(w,b)$.
+The layer $\ell$ and the window $k$ are chosen on development data only (Section~\ref{sec:setup}).
+
+\paragraph{Formal properties.}
+The first property follows from causal masking and holds for any trained $(w,b)$.
+
+\begin{proposition}[Suffix non-dilution]
+\label{prop:suffix}
+Let the data tokens be $d=(a,u)$, a prefix $a$ with $|a|\ge k$ followed by any continuation $u$.
+Then $S_k(a,u)\ge S_k(a)$.
+In particular, if the prefix ending with the injected span has at least $k$ tokens, no text that follows can lower the score.
+\end{proposition}
+\begin{proof}
+For $i\le |a|$, $h_\ell(i)$ depends only on $p$ and $a_{1..i}$, so $z_i$ is the same for $(a,u)$ and for $a$.
+Every window of $a$ is also a window of $(a,u)$.
+The maximum over a superset of windows cannot be smaller.
+\end{proof}
+
+A last-token probe reads the state after the whole data, which any appended text changes, so no such bound holds for last-token probes.
+
+\begin{proposition}[Reductions]
+\label{prop:reduce}
+(i) If $k\ge n$, $S_k(d)=w^\top \bar h_\ell + b$ with $\bar h_\ell=\frac1n\sum_i h_\ell(i)$, i.e., SMP equals a linear probe on the mean-pooled data state.
+(ii) If $k=1$, $S_1(d)=\max_i z_i$, the largest token logit.
+\end{proposition}
+\begin{proof}
+Both follow from the linearity of $z_i$ in $h_\ell(i)$ and from Eq.~\eqref{eq:smp}.
+\end{proof}
+
+The maximum has a cost: a long clean document offers more windows that can exceed a threshold.
+
+\begin{proposition}[False-alarm growth]
+\label{prop:fpr}
+Fix a threshold $\tau$.
+Suppose that each window mean of a clean document $d$ exceeds $\tau$ with probability at most $q(\tau)$.
+Then $\Pr[S_k(d)>\tau]\le (n-k+1)\,q(\tau)$.
+\end{proposition}
+\begin{proof}
+$S_k(d)>\tau$ requires at least one of the $n-k+1$ window means to exceed $\tau$; apply the union bound.
+\end{proof}
+
+A larger $k$ reduces the number of windows and thus this worst-case growth; we measure the actual false-alarm rate in Section~\ref{sec:results}.
+
+% TRIM-CANDIDATE T3 (if the paper overflows, delete the Cost paragraph: the next three lines; Section 5.5 reports the measured cost)
+\paragraph{Cost.}
+SMP needs one forward pass over $p$ and $d$; by causality, the suffix $s$ does not affect any $z_i$.
+The probe adds $nD$ multiply-adds.

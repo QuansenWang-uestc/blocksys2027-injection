@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\caption{Test results with the Qwen2.5-3B monitor. ROC-AUC per test group, macro-averages, and the detection rate (TPR) and false-positive rate (FPR) at the threshold fixed on development data. Probe methods and BGE+LR: mean over five seeds (standard deviations in the supplementary material). Best value per column in bold.}
+\label{tab:main}
+\scriptsize
+\setlength{\tabcolsep}{2.4pt}
+\begin{tabular}{@{}lcccccc@{\hspace{6pt}}ccc@{}}
+\toprule
+ & \multicolumn{6}{c}{ROC-AUC} & \multicolumn{3}{c}{Dev.\ threshold} \\ \cmidrule(lr){2-7}\cmidrule(l){8-10}
+Method & Synth & Email & Table & Code & AgentDojo & Macro & TPR & FPR & InjecA. \\
+\midrule
+\smp\ (ours) & \rescell{auc_smp_synth} & \rescell{auc_smp_bipia_email} & \rescell{auc_smp_bipia_table} & \rescell{auc_smp_bipia_code} & \rescell{auc_smp_agentdojo} & \rescell{auc_smp_macro} & \rescell{tprdev_smp_macro} & \rescell{fprdev_smp_macro} & \rescell{tprdev_smp_injecagent} \\
+Mean-pool & \rescell{auc_meanpool_synth} & \rescell{auc_meanpool_bipia_email} & \rescell{auc_meanpool_bipia_table} & \rescell{auc_meanpool_bipia_code} & \rescell{auc_meanpool_agentdojo} & \rescell{auc_meanpool_macro} & \rescell{tprdev_meanpool_macro} & \rescell{fprdev_meanpool_macro} & \rescell{tprdev_meanpool_injecagent} \\
+TaskTracker~\cite{abdelnabi2025tasktracker} & \rescell{auc_tt_synth} & \rescell{auc_tt_bipia_email} & \rescell{auc_tt_bipia_table} & \rescell{auc_tt_bipia_code} & \rescell{auc_tt_agentdojo} & \rescell{auc_tt_macro} & \rescell{tprdev_tt_macro} & \rescell{fprdev_tt_macro} & \rescell{tprdev_tt_injecagent} \\
+PIShield-style~\cite{zou2025pishield} & \rescell{auc_pis_synth} & \rescell{auc_pis_bipia_email} & \rescell{auc_pis_bipia_table} & \rescell{auc_pis_bipia_code} & \rescell{auc_pis_agentdojo} & \rescell{auc_pis_macro} & \rescell{tprdev_pis_macro} & \rescell{fprdev_pis_macro} & \rescell{tprdev_pis_injecagent} \\
+\midrule
+BGE + LR~\cite{xiao2024cpack} & \rescell{auc_bge_synth} & \rescell{auc_bge_bipia_email} & \rescell{auc_bge_bipia_table} & \rescell{auc_bge_bipia_code} & \rescell{auc_bge_agentdojo} & \rescell{auc_bge_macro} & \rescell{tprdev_bge_macro} & \rescell{fprdev_bge_macro} & \rescell{tprdev_bge_injecagent} \\
+ProtectAI DeBERTa & \rescell{auc_protectai_synth} & \rescell{auc_protectai_bipia_email} & \rescell{auc_protectai_bipia_table} & \rescell{auc_protectai_bipia_code} & \rescell{auc_protectai_agentdojo} & \rescell{auc_protectai_macro} & \rescell{tprdev_protectai_macro} & \rescell{fprdev_protectai_macro} & \rescell{tprdev_protectai_injecagent} \\
+Perplexity (mean) & \rescell{auc_ppl_mean_synth} & \rescell{auc_ppl_mean_bipia_email} & \rescell{auc_ppl_mean_bipia_table} & \rescell{auc_ppl_mean_bipia_code} & \rescell{auc_ppl_mean_agentdojo} & \rescell{auc_ppl_mean_macro} & \rescell{tprdev_ppl_mean_macro} & \rescell{fprdev_ppl_mean_macro} & \rescell{tprdev_ppl_mean_injecagent} \\
+Perplexity (window) & \rescell{auc_ppl_w16_synth} & \rescell{auc_ppl_w16_bipia_email} & \rescell{auc_ppl_w16_bipia_table} & \rescell{auc_ppl_w16_bipia_code} & \rescell{auc_ppl_w16_agentdojo} & \rescell{auc_ppl_w16_macro} & \rescell{tprdev_ppl_w16_macro} & \rescell{fprdev_ppl_w16_macro} & \rescell{tprdev_ppl_w16_injecagent} \\
+Known-answer~\cite{liu2024formalizing} & \rescell{auc_kad_synth} & \rescell{auc_kad_bipia_email} & \rescell{auc_kad_bipia_table} & \rescell{auc_kad_bipia_code} & \rescell{auc_kad_agentdojo} & \rescell{auc_kad_macro} & \rescell{tprdev_kad_macro} & \rescell{fprdev_kad_macro} & \rescell{tprdev_kad_injecagent} \\
+\bottomrule
+\end{tabular}
+\end{table}

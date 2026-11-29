@@ -1,0 +1,32 @@
+\section{Related Work}
+\label{sec:related}
+
+\paragraph{Indirect prompt injection and agent benchmarks.}
+Indirect prompt injection hides instructions in data that an LLM application retrieves or receives from tools~\cite{greshake2023indirect}.
+Liu et al.~\cite{liu2024formalizing} formalize the attack and compare defenses.
+BIPIA~\cite{yi2025bipia} inserts attack instructions into emails, tables, and code answers.
+InjecAgent~\cite{zhan2024injecagent} places attacker requests in simulated tool responses.
+AgentDojo~\cite{debenedetti2024agentdojo} and ASB~\cite{zhang2025asb} run tool-using agents in stateful environments with injection tasks.
+% TRIM-CANDIDATE T1 (if the paper overflows, delete the next line)
+We reuse their public data to test whether one detector transfers across them.
+
+\paragraph{Prevention by training or system design.}
+StruQ~\cite{chen2025struq} and SecAlign~\cite{chen2024secalign} fine-tune the model to separate instructions from data.
+The instruction hierarchy~\cite{wallace2024hierarchy} trains models to prefer privileged instructions, Spotlighting~\cite{hines2024spotlighting} marks untrusted data in the prompt, and CaMeL~\cite{debenedetti2025camel} isolates untrusted data by design.
+These defenses require control over the agent model or its architecture, whereas our monitor leaves the agent unchanged.
+
+\paragraph{Detection from text.}
+Text-level detectors classify the untrusted text before the agent reads it.
+Examples are fine-tuned classifiers such as the DeBERTa-based detector we use as a baseline~\cite{he2023debertav3}, perplexity filters~\cite{alon2023perplexity,jain2023baseline}, and known-answer detection~\cite{liu2024formalizing,liu2025datasentinel}.
+Text classifiers do not see the user task, and known-answer detection needs one extra model call per input.
+
+\paragraph{Detection from model internals.}
+Linear probes read properties such as truthfulness from hidden states~\cite{belinkov2022probing,azaria2023lying}.
+TaskTracker~\cite{abdelnabi2025tasktracker} and PIShield~\cite{zou2025pishield} probe last-token states (Section~\ref{sec:intro}), and InstructDetector~\cite{wen2025instructdetector} combines last-token hidden states and gradients.
+Attention Tracker~\cite{hung2025attentiontracker} and Rennervate~\cite{zhong2026rennervate} use attention patterns, and Rennervate also detects at the token level.
+Dong et al.~\cite{dong2026ipi} probe the hidden states of the agent model itself.
+Unlike these works, we probe every data token of a small frozen monitor and aggregate with a window maximum, which gives a provable suffix property (Proposition~\ref{prop:suffix}).
+% TRIM-CANDIDATE T2 (if the paper overflows, delete the next line)
+We also compare all probes under one cross-benchmark protocol.
+Recent BlockSys work surveys the trustworthiness of generative AI systems~\cite{blocksys2025survey} and uses LLMs as detectors~\cite{blocksys2025spam}.
+Our work adds a defensive monitor for tool-using agents.

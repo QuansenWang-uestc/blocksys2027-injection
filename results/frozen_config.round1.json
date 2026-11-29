@@ -1,0 +1,19 @@
+{
+ "_note": "Frozen 2026-11-19 16:10 from dev-only pilot (results/pilot_qwen3b_explore.json). Layer indices refer to MODELS[model]['layers'] in code/common.py. For qwen05b and phi35 the SMP configuration (scheme, delta, k, relative depth -> layer idx 3) is transferred from qwen3b without tuning; TT/PIS layer and scaling are chosen on their dev data by code/select_layers.py.",
+ "qwen3b": {
+  "smp": {
+   "scheme": "post0",
+   "delta": false,
+   "layer": 4,
+   "k": 8
+  },
+  "tt": {
+   "scale": "raw",
+   "layer": 5
+  },
+  "pis": {
+   "scale": "raw",
+   "layer": 7
+  }
+ }
+}

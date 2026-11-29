@@ -1,0 +1,32 @@
+key	status	sim	source	year	matched_title	note
+greshake2023indirect	OK	1.00	Crossref-DOI	2023	Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Inject	
+liu2024formalizing	OK	1.00	arXiv(DataCite)	2023	Formalizing and Benchmarking Prompt Injection Attacks and Defenses	
+yi2025bipia	OK	1.00	Crossref-DOI	2025	Benchmarking and Defending against Indirect Prompt Injection Attacks on Large Language Models	
+zhan2024injecagent	OK	1.00	Crossref-DOI	2024	InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents	
+debenedetti2024agentdojo	OK	1.00	arXiv(DataCite)	2024	AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents	
+abdelnabi2025tasktracker	OK	1.00	Crossref-DOI	2025	Get My Drift? Catching LLM Task Drift with Activation Deltas	
+zou2025pishield	OK	1.00	arXiv(DataCite)	2025	PIShield: Detecting Prompt Injection Attacks via Intrinsic LLM Features	
+wen2025instructdetector	OK	1.00	Crossref-DOI	2025	Defending against Indirect Prompt Injection by Instruction Detection	
+zhong2026rennervate	OK	1.00	arXiv(DataCite)	2025	Attention is All You Need to Defend Against Indirect Prompt Injection Attacks in LLMs	
+hung2025attentiontracker	OK	1.00	Crossref-DOI	2025	Attention Tracker: Detecting Prompt Injection Attacks in LLMs	
+jain2023baseline	OK	1.00	arXiv(DataCite)	2023	Baseline Defenses for Adversarial Attacks Against Aligned Language Models	
+alon2023perplexity	OK	1.00	arXiv(DataCite)	2023	Detecting Language Model Attacks with Perplexity	
+chen2025struq	OK	1.00	arXiv(DataCite)	2024	StruQ: Defending Against Prompt Injection with Structured Queries	
+chen2024secalign	OK	1.00	arXiv(DataCite)	2024	SecAlign: Defending Against Prompt Injection with Preference Optimization	
+hines2024spotlighting	OK	1.00	arXiv(DataCite)	2024	Defending Against Indirect Prompt Injection Attacks With Spotlighting	
+liu2025datasentinel	OK	1.00	Crossref-DOI	2025	DataSentinel: A Game-Theoretic Detection of Prompt Injection Attacks	
+wallace2024hierarchy	OK	1.00	arXiv(DataCite)	2024	The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions	
+belinkov2022probing	OK	1.00	Crossref-DOI	2022	Probing Classifiers: Promises, Shortcomings, and Advances	
+azaria2023lying	OK	1.00	Crossref-DOI	2023	The Internal State of an LLM Knows When It’s Lying	
+yao2023react	OK	1.00	arXiv(DataCite)	2022	ReAct: Synergizing Reasoning and Acting in Language Models	
+qwen2025qwen25	OK	1.00	arXiv(DataCite)	2024	Qwen2.5 Technical Report	
+abdin2024phi3	OK	1.00	arXiv(DataCite)	2024	Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone	
+he2023debertav3	OK	1.00	arXiv(DataCite)	2021	DeBERTaV3: Improving DeBERTa using ELECTRA-Style Pre-Training with Gradient-Disentangled Embedding Sharing	
+xiao2024cpack	OK	1.00	Crossref-DOI	2024	C-Pack: Packed Resources For General Chinese Embeddings	
+rajpurkar2018squad	OK	1.00	Crossref-DOI	2018	Know What You Don’t Know: Unanswerable Questions for SQuAD	
+efron1979bootstrap	OK	1.00	Crossref-DOI	1979	Bootstrap Methods: Another Look at the Jackknife	
+debenedetti2025camel	OK	1.00	arXiv(DataCite)	2025	Defeating Prompt Injections by Design	
+zhang2025asb	OK	1.00	arXiv(DataCite)	2024	Agent Security Bench (ASB): Formalizing and Benchmarking Attacks and Defenses in LLM-based Agents	
+dong2026ipi	OK	1.00	arXiv(DataCite)	2026	Your Agentic LLMs Secretly Encode Indirect Prompt-Injection Exposure in Hidden States	
+blocksys2025survey	OK	1.00	Crossref-DOI	2026	A Survey on Trustworthy Systems in ChatGPT-Like Large-Scale Generative AI Models: Security, Interpretability, 	
+blocksys2025spam	OK	1.00	Crossref-DOI	2026	A Spam Detection Model With Federated Learning and Large Language Model	

@@ -1,0 +1,22 @@
+\documentclass[runningheads]{llncs}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,booktabs,multirow,xcolor,graphicx}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\res}[1]{\ifcsname res@#1\endcsname\csname res@#1\endcsname\else\textcolor{red}{\textsf{TBD}}\fi}
+\newcommand{\defres}[2]{\expandafter\def\csname res@#1\endcsname{#2}}
+\input{../manuscript/numbers}
+\newcommand{\smp}{SMP\xspace}
+\usepackage{xspace}
+\graphicspath{{../manuscript/}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thetable}{S\arabic{table}}
+\begin{document}
+\title{Supplementary Material: Span-Max Activation Probes for Detecting Prompt Injection in Tool Outputs of LLM Agents}
+\titlerunning{Supplementary Material}
+\input{../manuscript/authors}
+\maketitle
+
+\noindent Reproducibility materials: \url{https://github.com/QuansenWang-uestc/blocksys2027-injection}.
+
+\input{supp_body}
+\end{document}

@@ -1,0 +1,23 @@
+{
+ "model": "qwen3b",
+ "tag": "explore",
+ "n_records": 6000,
+ "n_pairs": 3000,
+ "n_tokens": 106556,
+ "seeds": [
+  0
+ ],
+ "variants": "ignore_post:0,post0:0,ignore_post:1",
+ "layers": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "minutes": 7.774970277150472
+}

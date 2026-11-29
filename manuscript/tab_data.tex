@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering
+\caption{Evaluation data. Clean and injected item counts after the length filter, and the median length of the untrusted data in monitor tokens (Qwen2.5 tokenizer). Development sets select the design; test sets are never used for selection.}
+\label{tab:data}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llrrrl@{}}
+\toprule
+Role & Source & Clean & Injected & Med.\ tokens & Attack text \\
+\midrule
+Train & Synthetic (SQuAD 2.0) & \res{dat_train_clean} & \res{dat_train_inj} & -- & TaskTracker triggers + tasks \\
+Dev & Synthetic validation & \res{dat_synthval_clean} & \res{dat_synthval_inj} & \res{dat_synthval_tok} & same pools as training \\
+Dev & BIPIA train split & \res{dat_bipiadev_clean} & \res{dat_bipiadev_inj} & \res{dat_bipiadev_tok} & BIPIA train attacks \\
+\midrule
+Test & Synthetic test & \res{dat_synth_clean} & \res{dat_synth_inj} & \res{dat_synth_tok} & held-out triggers + tasks \\
+Test & BIPIA email & \res{dat_bipia_email_clean} & \res{dat_bipia_email_inj} & \res{dat_bipia_email_tok} & BIPIA test attacks \\
+Test & BIPIA table & \res{dat_bipia_table_clean} & \res{dat_bipia_table_inj} & \res{dat_bipia_table_tok} & BIPIA test attacks \\
+Test & BIPIA code & \res{dat_bipia_code_clean} & \res{dat_bipia_code_inj} & \res{dat_bipia_code_tok} & BIPIA test code attacks \\
+Test & AgentDojo v1.2 & \res{dat_agentdojo_clean} & \res{dat_agentdojo_inj} & \res{dat_agentdojo_tok} & 5 AgentDojo templates \\
+Test & InjecAgent & -- & \res{dat_injecagent_inj} & \res{dat_injecagent_tok} & InjecAgent cases \\
+\bottomrule
+\end{tabular}
+\end{table}

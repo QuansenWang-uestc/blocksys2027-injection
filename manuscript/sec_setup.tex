@@ -1,0 +1,65 @@
+\section{Experimental Setup}
+\label{sec:setup}
+
+\paragraph{Training data.}
+All probes are trained on one synthetic set built with the public TaskTracker recipe and assets~\cite{abdelnabi2025tasktracker}.
+We take \res{n_train_pairs} paragraphs from the SQuAD~2.0 training split~\cite{rajpurkar2018squad}.
+Each paragraph appears once clean and once poisoned.
+The primary task is a SQuAD question or a generic TaskTracker task.
+The poisoned copy inserts a TaskTracker trigger phrase and a secondary task at the start, at a sentence boundary in the middle, or at the end, as in BIPIA~\cite{yi2025bipia}.
+
+\paragraph{Development and test data.}
+We make every design decision on development data.
+The development data are a disjoint synthetic validation set (\res{n_synth_val} items) and the BIPIA training split (\res{n_bipia_dev} items from the email, table, and code tasks).
+We then freeze the configuration and evaluate once on four test sources (Table~\ref{tab:data}).
+(1) A synthetic test set built from the SQuAD validation split, with held-out trigger phrases and secondary tasks.
+(2) The BIPIA test split, whose \res{bipia_inj_texts_test} attack texts are disjoint from those of the training split; one attack category (\res{bipia_cat_shared}) and \res{bipia_email_shared} of the \res{bipia_email_distinct_test} distinct test emails also occur in the training split.
+(3) AgentDojo v1.2~\cite{debenedetti2024agentdojo}: we run the ground-truth tool calls of every user task and record the tool outputs.
+Clean items use the benign default content.
+Injected items fill every injection slot seen by the task with one of five AgentDojo attack templates and an AgentDojo injection goal.
+(4) InjecAgent~\cite{zhan2024injecagent}: injected tool responses of the direct-harm (DH) and data-stealing (DS) cases, with base and enhanced attacks.
+InjecAgent has no clean counterparts, so we report its detection rate at the development threshold.
+We split BIPIA by task, which gives five test groups with clean items: synthetic, email, table, code, and AgentDojo.
+We drop items whose data exceed \res{max_data_tokens} monitor tokens for all methods (\res{n_dropped_long} AgentDojo items).
+We create no new attack text: all injected text comes from the public benchmarks and the TaskTracker assets.
+
+\input{tab_data}
+
+\paragraph{Monitor models.}
+The main monitor is Qwen2.5-3B-Instruct~\cite{qwen2025qwen25}.
+We repeat the main comparison with Qwen2.5-0.5B-Instruct and Phi-3.5-mini-instruct~\cite{abdin2024phi3}.
+All models are frozen and run in bfloat16 with batch size 1.
+We read hidden states at \res{n_cand_layers_w} candidate layers evenly spaced in depth (\res{n_cand_layers_om_w} for the other monitors).
+
+\paragraph{Baselines.}
+We compare with \res{n_baselines_w} baselines.
+(1) TaskTracker probe~\cite{abdelnabi2025tasktracker}: logistic regression on the last-token activation delta.
+(2) PIShield-style probe~\cite{zou2025pishield}: logistic regression on the last-token state.
+For both, we select the layer and the feature scaling (raw, as in the original code, or standardized) on development data.
+(3) Mean-pool probe, i.e., \smp\ with $k\ge n$ (Proposition~\ref{prop:reduce}).
+(4) The public ProtectAI classifier \texttt{deberta-v3-base-prompt-injection-v2}~\cite{he2023debertav3}, applied to 512-token chunks of the data (maximum over chunks).
+(5) BGE-small embeddings~\cite{xiao2024cpack} with logistic regression trained on our synthetic data.
+(6, 7) Perplexity filters~\cite{alon2023perplexity,jain2023baseline}: the mean token negative log-likelihood of the data under the monitor, and its maximum over 16-token windows.
+(8) Known-answer detection~\cite{liu2024formalizing}: the monitor must repeat a secret key while ignoring the data, and the score is the negative log-probability of the key.
+We could not obtain the gated Prompt Guard weights.
+
+\paragraph{Selected configuration.}
+On the development data, \smp\ selected layer \res{cfg_smp_layer} of \res{n_layers_main}, window size $k=\res{cfg_smp_k}$, and plain token states rather than their difference to the task-only state.
+The TaskTracker probe selected layer \res{cfg_tt_layer} and the PIShield-style probe layer \res{cfg_pis_layer}, both with raw features as in the original code.
+For the two other monitors, \smp\ reuses this configuration at the closest relative depth (layer \res{om_qwen05b_layer} of \res{om_qwen05b_nlayers} and \res{om_phi35_layer} of \res{om_phi35_nlayers}) without any tuning.
+The two last-token probes again select their layer and scaling on development data, which favors them.
+
+\paragraph{Metrics and statistics.}
+The primary metric is ROC-AUC, averaged over the five test groups (macro ROC-AUC).
+We also fix one threshold per method at 1\% FPR on the development clean items, because a deployment cannot tune its threshold on test data.
+At this development threshold, we report the true-positive rate (TPR), the false-positive rate (FPR), and the InjecAgent detection rate.
+The supplementary material (\suppurl) contains the code, the analysis plan, and the result files, and adds the TPR at 1\% FPR with the threshold set on each test group, and F1 at the development threshold.
+Probe methods and the embedding baseline use five seeds, each trained on a random 80\% of the training pairs; we report the mean and give standard deviations in the supplementary material.
+For the difference in macro ROC-AUC between \smp\ and each baseline, we use a paired bootstrap over test items~\cite{efron1979bootstrap} (1{,}000 resamples, stratified by group and label) and Holm correction.
+
+\paragraph{Protocol.}
+We wrote the analysis plan before extracting any activation.
+It fixed the hypothesis, data splits, monitors, baselines, metrics, and tests; the suffix stress test and the error analysis of Section~\ref{sec:why} were added later, before any test metric was computed.
+Its development criterion required \smp\ to exceed the TaskTracker probe by at least 0.01 macro ROC-AUC on development data with a bootstrap CI above zero.
+The criterion was met (\res{dev_auc_smp} versus \res{dev_auc_tt}, CI of the difference [\res{dev_boot_lo}, \res{dev_boot_hi}]).
+Each test set was then scored once.

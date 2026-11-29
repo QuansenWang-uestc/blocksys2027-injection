@@ -1,0 +1,6 @@
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_overview.pdf}
+\caption{\smp\ keeps the strongest window of token-probe logits and outperforms the TaskTracker probe and the strongest text-level baseline. (a) An attacker hides an instruction in a tool output. (b) \smp\ scores every data token of a frozen small LM with one linear probe and keeps the strongest window of $k$ tokens; text appended after the injection cannot lower this score in exact arithmetic. (c) Test macro ROC-AUC of \smp, the TaskTracker probe, and the strongest text-level baseline (\res{ov_b2_long}) with the Qwen2.5-3B monitor; the axis starts at 0.5.}
+\label{fig:overview}
+\end{figure}

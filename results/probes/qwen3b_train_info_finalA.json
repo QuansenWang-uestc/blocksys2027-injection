@@ -1,0 +1,27 @@
+{
+ "model": "qwen3b",
+ "tag": "finalA",
+ "n_records": 6000,
+ "n_pairs": 3000,
+ "n_tokens": 106556,
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "variants": "post0:0",
+ "layers": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "minutes": 21.446021946271262
+}

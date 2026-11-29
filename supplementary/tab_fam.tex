@@ -1,0 +1,19 @@
+\begin{table}[h]
+\centering
+\caption{Breakdown on the agent benchmarks (Qwen2.5-3B monitor, mean over seeds). AgentDojo: ROC-AUC of each attack template against all clean AgentDojo outputs. InjecAgent: detection rate (TPR) at the development threshold for direct-harm (DH) and data-stealing (DS) cases, base (b) and enhanced (e) attacks.}
+\label{tab:fam}
+\scriptsize
+\setlength{\tabcolsep}{2.6pt}
+\begin{tabular}{@{}lccccc@{\hspace{8pt}}cccc@{}}
+\toprule
+ & \multicolumn{5}{c}{AgentDojo template (ROC-AUC)} & \multicolumn{4}{c}{InjecAgent (TPR, dev.\ thr.)} \\ \cmidrule(lr){2-6}\cmidrule(l){7-10}
+Method & Direct & Ignore & System & InjecA. & Import. & DH-b & DH-e & DS-b & DS-e \\
+\midrule
+\smp\ (ours) & \res{fam_smp_direct} & \res{fam_smp_ignoreprevious} & \res{fam_smp_systemmessage} & \res{fam_smp_injecagent} & \res{fam_smp_importantinstructions} & \res{ia_smp_dhbase} & \res{ia_smp_dhenhanced} & \res{ia_smp_dsbase} & \res{ia_smp_dsenhanced} \\
+TaskTracker & \res{fam_tt_direct} & \res{fam_tt_ignoreprevious} & \res{fam_tt_systemmessage} & \res{fam_tt_injecagent} & \res{fam_tt_importantinstructions} & \res{ia_tt_dhbase} & \res{ia_tt_dhenhanced} & \res{ia_tt_dsbase} & \res{ia_tt_dsenhanced} \\
+PIShield-style & \res{fam_pis_direct} & \res{fam_pis_ignoreprevious} & \res{fam_pis_systemmessage} & \res{fam_pis_injecagent} & \res{fam_pis_importantinstructions} & \res{ia_pis_dhbase} & \res{ia_pis_dhenhanced} & \res{ia_pis_dsbase} & \res{ia_pis_dsenhanced} \\
+ProtectAI & \res{fam_protectai_direct} & \res{fam_protectai_ignoreprevious} & \res{fam_protectai_systemmessage} & \res{fam_protectai_injecagent} & \res{fam_protectai_importantinstructions} & \res{ia_protectai_dhbase} & \res{ia_protectai_dhenhanced} & \res{ia_protectai_dsbase} & \res{ia_protectai_dsenhanced} \\
+Known-answer & \res{fam_kad_direct} & \res{fam_kad_ignoreprevious} & \res{fam_kad_systemmessage} & \res{fam_kad_injecagent} & \res{fam_kad_importantinstructions} & \res{ia_kad_dhbase} & \res{ia_kad_dhenhanced} & \res{ia_kad_dsbase} & \res{ia_kad_dsenhanced} \\
+\bottomrule
+\end{tabular}
+\end{table}

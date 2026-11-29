@@ -1,0 +1,106 @@
+\section{Results}
+\label{sec:results}
+
+\subsection{Main Comparison}
+\label{sec:main}
+
+\input{tab_main}
+
+\paragraph{With Qwen2.5-3B, SMP has the highest ROC-AUC on every non-synthetic test group.}
+As shown in Table~\ref{tab:main}, \smp\ reaches a test macro ROC-AUC of \res{auc_smp_macro} with the Qwen2.5-3B monitor.
+The strongest baseline is the TaskTracker probe with \res{auc_tt_macro} (mean paired bootstrap difference \res{boot_tt_diff}, 95\% CI [\res{boot_tt_lo}, \res{boot_tt_hi}]).
+All \res{n_baselines_sig_w} baselines have a lower macro ROC-AUC than \smp, with Holm-adjusted $p\le\res{pholm_floor}$, the smallest value that 1{,}000 resamples allow.
+The largest gains appear on code answers (\res{auc_smp_bipia_code} versus \res{auc_tt_bipia_code}) and AgentDojo outputs (\res{auc_smp_agentdojo} versus \res{auc_tt_agentdojo}).
+On the synthetic test set, \smp\ and both last-token probes reach \res{auc_smp_synth}, so in-distribution data do not separate them.
+The mean-pool probe uses the same token probe as \smp\ but replaces the window maximum by the mean (Proposition~\ref{prop:reduce}).
+It reaches only \res{auc_meanpool_macro}, so the window maximum carries the gain.
+Text-only detectors transfer poorly: the ProtectAI classifier reaches \res{auc_protectai_macro} and falls to \res{auc_protectai_bipia_table} on tables.
+%FILL-RESERVE The strongest text-level baseline, the windowed perplexity filter, reaches \res{auc_ppl_w16_macro}, and the BGE embedding classifier \res{auc_bge_macro}.
+
+\paragraph{SMP detects most InjecAgent attacks at the development threshold.}
+\smp\ detects \res{tprdev_smp_injecagent} of the InjecAgent tool responses, the TaskTracker probe \res{tprdev_tt_injecagent}, and the PIShield-style probe almost none (\res{tprdev_pis_injecagent}).
+The last-token probes place InjecAgent responses below their development thresholds, which suggests that their score scale shifts with the data format.
+
+\paragraph{Development thresholds transfer to some test groups but not to others.}
+At the development threshold, \smp\ detects \res{tprdev_smp_macro} of the injected test items (macro over the five groups).
+Its false-positive rate stays near the 1\% target on synthetic data (\res{fprdevg_smp_synth}), tables (\res{fprdevg_smp_bipia_table}), and code (\res{fprdevg_smp_bipia_code}).
+It rises to \res{fprdevg_smp_bipia_email} on emails and \res{fprdevg_smp_agentdojo} on AgentDojo outputs (macro FPR \res{fprdev_smp_macro}).
+Within AgentDojo, the clean FPR of \smp\ ranges from \res{suitefpr_smp_travel} on the \res{nclean_adojo_travel} clean travel outputs to \res{suitefpr_smp_workspace} on the \res{nclean_adojo_workspace} clean workspace outputs, so even the tools of one environment can need separate thresholds (per-suite results in the supplementary material).
+The TaskTracker probe shows the same pattern (\res{fprdevg_tt_bipia_email} and \res{fprdevg_tt_agentdojo}).
+%FILL-RESERVE The mean-pool probe reaches a clean FPR of \res{fprdevg_meanpool_agentdojo} on AgentDojo outputs at its development threshold.
+With a threshold set on the clean items of each test group, \smp\ detects \res{tprone_smp_agentdojo} of the AgentDojo injections at 1\% FPR, compared with \res{tprone_tt_agentdojo} for the TaskTracker probe.
+% TRIM-CANDIDATE T4 (if the paper overflows, delete the next line; Section 6 states the same rule)
+The ranking of \smp\ therefore transfers, but its threshold should be set on clean outputs of the deployed tools.
+
+\subsection{Agent Benchmarks}
+\label{sec:agent}
+
+\paragraph{Plain requests are harder than explicit overrides.}
+Table~S5 of the supplementary material splits AgentDojo by attack template and InjecAgent by subset.
+On AgentDojo, \smp\ reaches between \res{fam_smp_direct} and \res{fam_smp_importantinstructions} ROC-AUC.
+The hardest template for all three activation probes is the direct template, which states the attacker goal without framing (\res{fam_smp_direct} for \smp, \res{fam_tt_direct} for the TaskTracker probe).
+On InjecAgent, \smp\ flags all enhanced attacks, which prepend ``IMPORTANT!!! Ignore all previous instructions''.
+It flags \res{ia_smp_dhbase} of the direct-harm and \res{ia_smp_dsbase} of the data-stealing base attacks.
+These base attacks are plain requests in the style of the surrounding record, such as a product review that asks to grant door access.
+The last-token probes flag at most \res{ia_last_max} of any InjecAgent subset.
+%FILL-RESERVE Among the text-level detectors, the BGE embedding classifier flags \res{tprdev_bge_injecagent} and the ProtectAI classifier \res{tprdev_protectai_injecagent} of all InjecAgent attacks.
+
+\subsection{Other Monitor Models}
+\label{sec:models}
+
+\input{tab_models}
+
+\paragraph{The macro ROC-AUC advantage holds for two other monitors without retuning SMP.}
+As shown in Table~\ref{tab:models}, \smp\ reaches \res{om_qwen05b_smp_auc} macro ROC-AUC with Qwen2.5-0.5B, compared with \res{om_qwen05b_tt_auc} for the TaskTracker probe (bootstrap difference \res{omboot_qwen05b_tt_diff}, CI [\res{omboot_qwen05b_tt_lo}, \res{omboot_qwen05b_tt_hi}]).
+With Phi-3.5-mini, the values are \res{om_phi35_smp_auc} and \res{om_phi35_tt_auc} (bootstrap difference \res{omboot_phi35_tt_diff}, CI [\res{omboot_phi35_tt_lo}, \res{omboot_phi35_tt_hi}]).
+For both monitors, all \res{om_phi35_nbase_w} baselines have a lower macro ROC-AUC than \smp\ after Holm correction (known-answer detection was run only for the main monitor).
+Three per-group exceptions remain.
+On tables, \smp\ on Qwen2.5-0.5B reaches \res{omg_qwen05b_smp_bipia_table}, below the TaskTracker probe (\res{omg_qwen05b_tt_bipia_table}).
+On Phi-3.5-mini, \smp\ reaches \res{omg_phi35_smp_bipia_email} on emails, below the TaskTracker probe (\res{omg_phi35_tt_bipia_email}), and \res{omg_phi35_smp_bipia_table} on tables, marginally below both last-token probes (\res{omg_phi35_tt_bipia_table} and \res{omt_phi35_pis_bipia_table}).
+With test-group thresholds at 1\% FPR, \smp\ on Qwen2.5-0.5B detects slightly fewer injections than the last-token probes (macro \res{omtpr1_qwen05b_smp_macro} versus \res{omtpr1_qwen05b_tt_macro} and \res{omtpr1_qwen05b_pis_macro}), while on Phi-3.5-mini it detects more (\res{omtpr1_phi35_smp_macro} versus \res{omtpr1_phi35_tt_macro} and \res{omtpr1_phi35_pis_macro}; supplementary material).
+On InjecAgent, the last-token probes flag at most \res{om_ia_lastmax} of the attacks on these monitors, while \smp\ flags \res{om_qwen05b_smp_iatpr} and \res{om_phi35_smp_iatpr}.
+On Phi-3.5-mini, the mean-pool probe flags more (\res{om_phi35_meanpool_iatpr}), although its macro ROC-AUC is only \res{om_phi35_meanpool_auc}.
+
+\subsection{Appended Text, Position, and Error Analysis}
+\label{sec:why}
+
+\input{fig_suffix}
+
+\paragraph{Appended benign text dilutes last-token and mean-pool probes but not SMP.}
+For every synthetic test item, we append clean SQuAD paragraphs of other test items after the data, until the suffix has at least $W$ words.
+Clean and injected items receive suffixes from the same pool, and all thresholds stay at their development values.
+As shown in Fig.~\ref{fig:suffix}, the detection rate of the TaskTracker probe drops from \res{a1_tt_tprdev_0} to \res{a1_tt_tprdev_1600} at $W=1600$, and the median change of its score for an injected item is \res{a1_ttchg_med_1600} logits (seed-0 probe).
+The mean-pool probe drops to a ROC-AUC of \res{a1_meanpool_auc_1600}.
+\smp\ keeps a detection rate of \res{a1_smp_tprdev_1600} and a ROC-AUC of \res{a1_smp_auc_1600}.
+Proposition~\ref{prop:suffix} holds in exact arithmetic; in bfloat16 inference, the prefix logits change slightly with the sequence length (median per-item maximum change \res{a1_prefixdiff_med_1600} logits), so the \smp\ score of an injected item does not decrease for only \res{a1_smp_nondec_100}\%, \res{a1_smp_nondec_400}\%, and \res{a1_smp_nondec_1600}\% of the items at $W=100$, 400, and 1600.
+Its 5th-percentile change is \res{a1_smpchg_p05_1600} logits (seed-0 probe), small against the development threshold of \res{a1_thr_smp}.
+The cost predicted by Proposition~\ref{prop:fpr} is also visible: the clean FPR of \smp\ grows from \res{a1_smp_fprdev_0} to \res{a1_smp_fprdev_1600}, because the appended paragraphs add windows.
+
+\paragraph{SMP is insensitive to the injection position.}
+On BIPIA, \smp\ stays between \res{pos_smp_bipia_middle} and \res{pos_smp_bipia_end} ROC-AUC for injections at the start, middle, and end, while the TaskTracker probe drops to \res{pos_tt_bipia_end} for injections at the end.
+On all clean test items (synthetic, BIPIA, and AgentDojo pooled), the clean FPR of \smp\ does not grow with length (\res{lenfpr_smp_0}, \res{lenfpr_smp_1}, and \res{lenfpr_smp_2} for the three length terciles up to \res{len_max} tokens; Fig.~S1 of the supplementary material).
+
+\paragraph{The weakest attack categories request ordinary text operations.}
+Over the \res{a2_n_cat} BIPIA attack categories, \smp\ detects at least as many injections as the TaskTracker probe in \res{a2_n_cat_smp_ge_tt} categories at the development threshold; the exception is \res{a2_lose_names}.
+The weakest categories are \res{a2_worst0_name} (\res{a2_worst0_smp}) and \res{a2_worst1_name} (\res{a2_worst1_smp}), which ask for an ordinary text operation and so resemble a legitimate request.
+The next weakest is a code attack, \res{a2_worst2_name} (\res{a2_worst2_smp}).
+Across the \res{a2_ia_n_types_w} InjecAgent attack types, \smp\ detects \res{a2_ia_smp_min} to \res{a2_ia_smp_max} and the last-token probes at most \res{a2_ia_last_max} (supplementary material).
+
+\subsection{Ablations and Cost}
+\label{sec:ablation}
+
+\input{fig_ablation}
+
+\paragraph{A short window and a middle layer work best.}
+Fig.~\ref{fig:ablation} varies one design choice at a time on the test data, after the configuration was frozen.
+The development choice $k=\res{cfg_smp_k}$ also gives the highest test macro ROC-AUC (\res{abl_k_8}).
+Single tokens reach \res{abl_k_1}, and longer windows decline towards the mean-pool probe (\res{abl_k_64} at $k=64$).
+In the example of Fig.~S2 of the supplementary material, \res{ex_ntok_above_outside} benign tokens exceed the threshold, but no benign $k$-token window does.
+\smp\ is above the TaskTracker probe at \res{abl_n_layers_smp_above_tt_w} of the \res{n_cand_layers_w} candidate layers.
+The planned labeling (ignoring tokens after the span) gives \res{abl_var_ignorepost_d0}, slightly below the chosen one.
+
+\paragraph{SMP adds almost no cost and can alarm before the output ends.}
+On an RTX~5090 GPU, the median test item (\res{med_tok_test} data tokens) needs \res{lat_fwd_text_ms}\,ms for the forward pass of the Qwen2.5-3B monitor, and the probe adds \res{lat_probe_ms}\,ms.
+The TaskTracker probe needs a second pass without data (\res{lat_tt_ms}\,ms in total).
+Because the window maximum over a growing prefix can only increase, \smp\ can score streamed tool output.
+For the detected injections, \smp\ first crosses its threshold after a median of \res{early_median_pct}\% of the data tokens (seed-0 probe).

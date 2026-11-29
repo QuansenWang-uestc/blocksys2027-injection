@@ -1,0 +1,14 @@
+{
+ "model": "qwen3b",
+ "counts": {
+  "banking|clean": 19,
+  "banking|pos": 700,
+  "slack|clean": 16,
+  "slack|pos": 525,
+  "travel|clean": 76,
+  "travel|pos": 700,
+  "workspace|clean": 57,
+  "workspace|pos": 640,
+  "workspace|skipped": 61
+ }
+}

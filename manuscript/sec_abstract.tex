@@ -1,0 +1,13 @@
+\begin{abstract}
+Tool-using LLM agents read untrusted tool outputs, and an attacker can hide instructions in them.
+We propose the span-max probe (SMP), a cheap monitor that leaves the agent unchanged.
+A small frozen LM reads the user task and the tool output, a linear probe scores the hidden state of every data token, and SMP takes the maximum over windows of $k$ consecutive token logits.
+Synthetic data give token labels for free, and causal masking makes the score, in exact arithmetic, non-decreasing when text is appended after an injection.
+We train all probes on synthetic data, fix every design choice on development data, and test once on BIPIA, AgentDojo tool outputs, InjecAgent, and a held-out synthetic set.
+With a Qwen2.5-3B monitor, SMP reaches a test macro ROC-AUC of \res{auc_smp_macro}, compared with \res{auc_tt_macro} for a TaskTracker-style last-token probe, and it is significantly better than all \res{n_baselines_w} baselines.
+It detects \res{tprdev_smp_injecagent} of the InjecAgent attacks, compared with \res{tprdev_tt_injecagent} for the TaskTracker probe.
+The macro ROC-AUC advantage holds for Qwen2.5-0.5B and Phi-3.5-mini without retuning.
+When 1{,}600 benign words follow the data, the TaskTracker probe detects \res{a1_tt_tprdev_1600} of the injections and SMP \res{a1_smp_tprdev_1600}.
+Development thresholds transfer to tables and code but not to emails and AgentDojo outputs, so deployments should calibrate the threshold on clean outputs of their own tools.
+\keywords{Prompt injection \and LLM agents \and Activation probes \and Trustworthy AI}
+\end{abstract}

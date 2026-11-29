@@ -1,0 +1,1 @@
+{"model": "Qwen/Qwen2.5-3B-Instruct", "set": "bipia_dev", "mode": "eval", "layers": [4, 8, 12, 16, 20, 24, 28, 32, 36], "max_tok": 4096, "probe": "fbdebf2bfa8364fb", "v": 3}

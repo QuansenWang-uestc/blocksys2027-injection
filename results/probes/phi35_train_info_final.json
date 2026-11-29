@@ -1,0 +1,19 @@
+{
+ "model": "phi35",
+ "tag": "final",
+ "n_records": 6000,
+ "n_pairs": 3000,
+ "n_tokens": 106573,
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "variants": "post0:0",
+ "layers": [
+  3
+ ],
+ "minutes": 5.670853193600973
+}

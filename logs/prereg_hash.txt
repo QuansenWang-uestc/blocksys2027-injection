@@ -1,0 +1,5 @@
+# sha256 of experiments/preregistration.md (recorded 2026-11-24 10:54; file unchanged since its mtime below,
+# written 2026-11-19 ~15:43-15:45 before any activation was extracted; the hash-file rule was added to PAPER_PROMPT on 2026-11-24)
+sha256 f8d4400e6dc582ae7d5b372c555c23a9c4e3ff17525589a766587041a37bd07b
+bytes 4222
+mtime 2026-11-19 15:45:49.340083559 +0800

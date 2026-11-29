@@ -1,0 +1,47 @@
+\documentclass[runningheads]{llncs}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,shapes,fit,calc,backgrounds}
+\usepackage[hidelinks]{hyperref}
+% URL of the public repository that holds the supplementary material, code, analysis plan and result files
+\newcommand{\suppurl}{\url{https://github.com/QuansenWang-uestc/blocksys2027-injection}}
+\usepackage{xspace}
+% \rescell keeps the bold mark of a table's best value; \res (running text) drops it
+\newcommand{\rescell}[1]{\ifcsname res@#1\endcsname\csname res@#1\endcsname\else\textcolor{red}{\textsf{TBD}}\fi}
+\DeclareRobustCommand{\res}[1]{{\def\textbf##1{##1}\rescell{#1}}}
+\newcommand{\defres}[2]{\expandafter\def\csname res@#1\endcsname{#2}}
+% numeric value for TikZ coordinates; 0 only while a key is missing (the build check then reports a TBD)
+\newcommand{\resnum}[1]{\ifcsname res@#1\endcsname\csname res@#1\endcsname\else 0\fi}
+\input{numbers}
+\newcommand{\smp}{SMP\xspace}
+
+\begin{document}
+\title{Span-Max Activation Probes for Detecting Prompt Injection in Tool Outputs of LLM Agents}
+\titlerunning{Span-Max Activation Probes for Prompt Injection Detection}
+\input{authors}
+\maketitle
+
+\input{sec_abstract}
+\input{sec_intro}
+\input{sec_related}
+\input{sec_method}
+\input{sec_setup}
+\input{sec_results}
+\input{sec_limits}
+\input{sec_conclusion}
+
+\begin{credits}
+
+\subsubsection{\discintname} The authors have no competing interests to declare that are relevant to the content of this article.
+
+\subsubsection{Declaration of generative AI use.} The authors used Claude (Anthropic) to assist with writing code, plotting figures, and polishing the manuscript. All other work was completed by the human authors, who reviewed and verified all content and take full responsibility for it.
+\end{credits}
+
+\bibliographystyle{splncs04}
+\bibliography{refs}
+\end{document}

@@ -1,0 +1,8 @@
+\section{Conclusion}
+\label{sec:conclusion}
+We proposed the span-max probe, a token-level linear probe on a small frozen LM that scores the strongest window of a tool output.
+In exact arithmetic, its window maximum cannot decrease when benign text is appended after an injection, a property that last-token probes lack.
+Trained only on synthetic data, \smp\ reached a test macro ROC-AUC of \res{auc_smp_macro} across BIPIA, AgentDojo, and a held-out synthetic set, and it detected \res{tprdev_smp_injecagent} of the InjecAgent attacks.
+It outperformed TaskTracker-style and PIShield-style probes, text classifiers, perplexity filters, and known-answer detection, and its macro ROC-AUC advantage held for three monitor models.
+Its threshold should be calibrated on clean outputs of each tool family.
+We hope that \smp\ serves as a cheap first line of defense in agent systems, and that future work tests it against adaptive attacks.

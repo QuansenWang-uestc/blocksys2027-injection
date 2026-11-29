@@ -1,0 +1,11 @@
+# GPU accounting (B5). Round 1 (2026-11-19), from cache config.json -> last-file mtimes of every extraction dir
+# (code/check_cache.py listing in README): 40.1 min extraction + about 5 min text baselines (16:38-16:42) = 45 min.
+ACCOUNT 2026-11-19 round1 45 min (wrapper had no START/FREE lines; reconstructed from file mtimes)
+GPU_START 2026-11-24 11:05:12 job_round2_phi35
+GPU_END 2026-11-24 11:05:42 job_round2_phi35
+GPU_START 2026-11-24 11:09:33 job_round2_check
+GPU_END 2026-11-24 11:10:11 job_round2_check
+GPU_START 2026-11-24 11:10:46 job_round2_resume
+GPU_END 2026-11-24 11:16:42 job_round2_resume
+GPU_START 2026-11-24 12:11:22 job_round2_resume2
+GPU_END 2026-11-24 12:14:22 job_round2_resume2
