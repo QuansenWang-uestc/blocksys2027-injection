@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Deployable operating points on the held-out sources: the threshold is the maximum score of $n$ clean outputs drawn from the same source, and the FPR is measured on its other clean outputs, so the FPR bound of Remark~2 of the main paper is $1/(n+1)$. Macro over sources, mean over seeds and 200 calibration draws.}
+\label{tab:calib}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+ & \multicolumn{2}{c}{$n=20$ (bound 4.8\%)} & \multicolumn{2}{c}{$n=50$ (2.0\%)} & \multicolumn{2}{c}{$n=100$ (1.0\%)} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Detector & FPR & TPR & FPR & TPR & FPR & TPR \\
+\midrule
+\method\ (ours) & \rescell{h4cal_triview_fpr_20} & \rescell{h4cal_triview_tpr_20} & \rescell{h4cal_triview_fpr_50} & \rescell{h4cal_triview_tpr_50} & \rescell{h4cal_triview_fpr_100} & \rescell{h4cal_triview_tpr_100} \\
+\quad span + focus (\twoview) & \rescell{h4cal_spanfocus_fpr_20} & \rescell{h4cal_spanfocus_tpr_20} & \rescell{h4cal_spanfocus_fpr_50} & \rescell{h4cal_spanfocus_tpr_50} & \rescell{h4cal_spanfocus_fpr_100} & \rescell{h4cal_spanfocus_tpr_100} \\
+B$^*$: \res{h4_bstar_name} & \rescell{h4cal_bstar_fpr_20} & \rescell{h4cal_bstar_tpr_20} & \rescell{h4cal_bstar_fpr_50} & \rescell{h4cal_bstar_tpr_50} & \rescell{h4cal_bstar_fpr_100} & \rescell{h4cal_bstar_tpr_100} \\
+B$_{\mathrm{ho}}$: \res{h4_bho_name} & \rescell{h4cal_bho_fpr_20} & \rescell{h4cal_bho_tpr_20} & \rescell{h4cal_bho_fpr_50} & \rescell{h4cal_bho_tpr_50} & \rescell{h4cal_bho_fpr_100} & \rescell{h4cal_bho_tpr_100} \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,11 @@
+\section{Discussion}
+\label{sec:discussion}
+
+\paragraph{Deploying \methodTT.}
+A deployment needs the frozen monitor, the probe trained on the synthetic set, and about 100 clean inputs of each source family to set the threshold; no injected inputs of the family are needed.
+A tighter false-alarm target needs proportionally more clean inputs, since the bound is $1/(n+1)$.
+The two forward passes take a median of \res{cost_spanfocus_ms}\,ms per input on one consumer GPU.
+
+\paragraph{Limits of the design.}
+Without weights, a view that carries no signal on a source adds noise to the sum, as on SEP; learning weights would need injected examples of each new family, which a defender usually lacks.
+\methodTT\ does not say which tokens carry the injection; where the span is needed, the span-based monitors of Sect.~\ref{sec:history} remain an option for inserted instructions.

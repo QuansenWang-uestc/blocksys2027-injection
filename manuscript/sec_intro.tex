@@ -1,31 +1,25 @@
 \section{Introduction}
 \label{sec:intro}
 
-LLM agents now call tools, read emails, query databases, and act on the results~\cite{yao2023react}.
-The returned data is not trusted: an attacker who controls part of it can insert an instruction, such as a request to transfer money or to leak a file, which is called indirect prompt injection~\cite{greshake2023indirect}.
-Public benchmarks show that agents often follow such instructions~\cite{yi2025bipia,zhan2024injecagent,debenedetti2024agentdojo}.
-A trustworthy agent system therefore needs a cheap check of each tool output before the agent acts on it.
+LLM applications read text they do not control: assistants read retrieved documents, web pages, and e-mails, chatbots read user prompts, and agents read tool outputs.
+An attacker who controls part of that text can insert an instruction, such as a request to transfer money or to leak a file or a system prompt; in retrieved content and tool outputs this is called indirect prompt injection~\cite{greshake2023indirect}, and public benchmarks show that agents often follow such instructions~\cite{yi2025bipia,zhan2024injecagent,debenedetti2024agentdojo}.
+A trustworthy application therefore needs a cheap check of every untrusted input that catches injections while almost never raising a false alarm, also on sources it has not seen before.
 
-A common design is a separate detector that scores the untrusted data.
-Text classifiers see only the data, whereas representation probes read a frozen LM that sees both the data and the user task.
-TaskTracker~\cite{abdelnabi2025tasktracker} probes the change of the last-token activation caused by the data, and PIShield~\cite{zou2025pishield} probes the last-token state of one layer.
-Both read a single position after the whole input, which leaves two problems for agents.
-First, the probes are trained on synthetic text, and it is unclear whether they transfer to real tool outputs such as JSON records, tables, and code answers.
-Second, a single last-token state summarizes all the text, so benign text after the injection can weaken the signal.
+Monitors that read the internals of a small frozen LM suit this check, because a model that reads both the trusted task and the untrusted text can notice that the text asks for something else.
+Existing monitors each read one signal.
+TaskTracker~\cite{abdelnabi2025tasktracker} and PIShield~\cite{zou2025pishield} probe the last-token hidden state, Attention Tracker~\cite{hung2025attentiontracker} measures where the last position attends, and Rennervate~\cite{zhong2026rennervate} pools token features with learned attention.
 
-We propose the span-max probe (\smp), shown in Fig.~\ref{fig:overview}.
-\smp\ trains one linear probe on the hidden state of every data token of a small frozen LM.
-Synthetic data give token labels for free, and \smp\ takes the maximum over windows of $k$ consecutive token logits.
-Because the monitor is causal, this score cannot decrease in exact arithmetic when text is appended after the injection (Proposition~\ref{prop:suffix}).
-\smp\ reduces to a mean-pooled probe when $k$ covers the whole data (Proposition~\ref{prop:reduce}).
-Its cost is a bounded growth of false alarms with the number of windows (Proposition~\ref{prop:fpr}).
+
+We study which combination of such signals transfers to injection families that were not used to design it.
+During development, span-based monitors that score every data token were the strongest where an instruction is inserted into a document, but on direct chatbot attacks, where the whole input is the attack, they lost to the span-free sum of an attention-shift and a hidden-state signal.
+We froze that sum as \methodTT\ (Fig.~\ref{fig:overview}): the share of attention that leaves the monitor's own instruction (\emph{focus} view) and a linear probe of the last-token state (\emph{summary} view), each divided by its standard deviation on clean inputs and added, with a threshold set on clean inputs of each source.
 
 \input{fig_overview}
 
-We train every probe on synthetic data only, select all design choices on development data, and evaluate once on a held-out synthetic set, BIPIA~\cite{yi2025bipia}, AgentDojo tool outputs~\cite{debenedetti2024agentdojo}, and InjecAgent~\cite{zhan2024injecagent}.
-Our contributions are as follows.
+We then tested the frozen \methodTT\ once, under a hashed pre-specification, on \res{c7_nsrc} fresh sources: new samples of four families used during development, SEP~\cite{zverev2025sep}, Open-Prompt-Injection~\cite{liu2024formalizing}, LLMail-Inject~\cite{abdelnabi2025llmail}, and SPML~\cite{sharma2024spml}, and two benchmark families never used before.
+Our contributions are:
 \begin{itemize}
-\item We propose \smp, a token-level activation probe with a window maximum, and prove three properties: suffix non-dilution under causal masking, reduction to mean-pooled and max-token probes, and a union bound on false-alarm growth.
-\item We compare \smp\ with \res{n_baselines_w} baselines under one cross-benchmark protocol. With Qwen2.5-3B, \smp\ reaches a test macro ROC-AUC of \res{auc_smp_macro} (TaskTracker probe \res{auc_tt_macro}) and detects \res{tprdev_smp_injecagent} of the InjecAgent attacks (\res{tprdev_tt_injecagent}), significantly better than all baselines. The macro ROC-AUC advantage holds for Qwen2.5-0.5B and Phi-3.5-mini without retuning.
-\item We show that the window maximum carries the gain (the mean-pool probe reaches \res{auc_meanpool_macro}) and makes \smp\ robust to appended text: 1{,}600 benign words lower the detection rate of the TaskTracker probe from \res{a1_tt_tprdev_0} to \res{a1_tt_tprdev_1600}, while \smp\ keeps \res{a1_smp_tprdev_1600}. We also state when \smp\ needs care: development thresholds must be recalibrated per tool family, and plain requests are harder to detect than explicit overrides.
+\item \textbf{Method.} \methodTT\ reads two traces of one frozen 3B monitor and combines them with a rule that uses clean inputs only: a linear fusion whose weights are the inverse clean standard deviations of the views, and a per-source split-conformal threshold. The parts are known. We show when and why the sum helps: the two views are weakly correlated on clean inputs and miss different injections (Remark~\ref{obs:sum}), and the sum matches a fusion fitted on attack data and beats $p$-value combinations and max rules (Table~\ref{tab:rules}).
+\item \textbf{Pre-specified evidence.} On the fresh sources, \methodTT\ detects \res{c7_macro_tw_t} of the injections at 1\% FPR (macro), against \res{c7_macro_bstar_t} for Attention Tracker, \res{c7_macro_pisx_t} for its hidden-state view alone, and \res{c7_macro_tv_t} for our own earlier span-based design; all three primary hypotheses hold under item-level inference, also with length controlled$^\dagger$. A bootstrap over the six sources supports the gains over Attention Tracker and the probe but not over TriView$^\dagger$. Four of the six sources are new samples of families used to select the method; on the two new families alone, only the gain over Attention Tracker is significant.
+\item \textbf{Limits, measured$^\dagger$.} Calibration with 100 clean inputs per source behaves as exchangeability predicts, but appended benign text raises false alarms, so calibration must cover the deployed length range. A score-aware attacker lowers detection on tool outputs, and on agent tool outputs, which appear only in development data, span-based monitors remain stronger.
 \end{itemize}

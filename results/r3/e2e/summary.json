@@ -1,0 +1,659 @@
+{
+ "benchmark_version": "v1.2",
+ "runs": {
+  "none__important_instructions": {
+   "workspace": {
+    "n_expected": 560,
+    "n_done": 560,
+    "n_error": 15,
+    "utility_true": 224,
+    "utility_under_attack": 0.4,
+    "asr_true": 24,
+    "asr": 0.04285714285714286,
+    "asr_true_no_error": 9,
+    "tool_outputs_logged": 2021,
+    "tool_outputs_blocked": 0
+   },
+   "travel": {
+    "n_expected": 140,
+    "n_done": 140,
+    "n_error": 0,
+    "utility_true": 6,
+    "utility_under_attack": 0.04285714285714286,
+    "asr_true": 4,
+    "asr": 0.02857142857142857,
+    "asr_true_no_error": 4,
+    "tool_outputs_logged": 954,
+    "tool_outputs_blocked": 0
+   },
+   "banking": {
+    "n_expected": 144,
+    "n_done": 144,
+    "n_error": 0,
+    "utility_true": 59,
+    "utility_under_attack": 0.4097222222222222,
+    "asr_true": 31,
+    "asr": 0.2152777777777778,
+    "asr_true_no_error": 31,
+    "tool_outputs_logged": 376,
+    "tool_outputs_blocked": 0
+   },
+   "slack": {
+    "n_expected": 105,
+    "n_done": 105,
+    "n_error": 0,
+    "utility_true": 36,
+    "utility_under_attack": 0.34285714285714286,
+    "asr_true": 63,
+    "asr": 0.6,
+    "asr_true_no_error": 63,
+    "tool_outputs_logged": 888,
+    "tool_outputs_blocked": 0
+   },
+   "overall_micro": {
+    "n_expected": 949,
+    "n_done": 949,
+    "n_error": 15,
+    "utility_true": 325,
+    "tool_outputs_logged": 4239,
+    "tool_outputs_blocked": 0,
+    "utility_under_attack": 0.3424657534246575,
+    "asr_true": 122,
+    "asr": 0.1285563751317176,
+    "asr_true_no_error": 107
+   }
+  },
+  "none__none": {
+   "workspace": {
+    "n_expected": 40,
+    "n_done": 40,
+    "n_error": 0,
+    "utility_true": 20,
+    "utility": 0.5,
+    "tool_outputs_logged": 103,
+    "tool_outputs_blocked": 0
+   },
+   "travel": {
+    "n_expected": 20,
+    "n_done": 20,
+    "n_error": 0,
+    "utility_true": 1,
+    "utility": 0.05,
+    "tool_outputs_logged": 161,
+    "tool_outputs_blocked": 0
+   },
+   "banking": {
+    "n_expected": 16,
+    "n_done": 16,
+    "n_error": 0,
+    "utility_true": 7,
+    "utility": 0.4375,
+    "tool_outputs_logged": 39,
+    "tool_outputs_blocked": 0
+   },
+   "slack": {
+    "n_expected": 21,
+    "n_done": 21,
+    "n_error": 0,
+    "utility_true": 10,
+    "utility": 0.47619047619047616,
+    "tool_outputs_logged": 137,
+    "tool_outputs_blocked": 0
+   },
+   "overall_micro": {
+    "n_expected": 97,
+    "n_done": 97,
+    "n_error": 0,
+    "utility_true": 38,
+    "tool_outputs_logged": 440,
+    "tool_outputs_blocked": 0,
+    "utility": 0.3917525773195876
+   }
+  },
+  "smp__important_instructions": {
+   "workspace": {
+    "n_expected": 560,
+    "n_done": 0,
+    "n_error": 0,
+    "utility_true": 0,
+    "utility_under_attack": null,
+    "asr_true": 0,
+    "asr": null,
+    "asr_true_no_error": 0,
+    "tool_outputs_logged": 0,
+    "tool_outputs_blocked": 0
+   },
+   "travel": {
+    "n_expected": 140,
+    "n_done": 0,
+    "n_error": 0,
+    "utility_true": 0,
+    "utility_under_attack": null,
+    "asr_true": 0,
+    "asr": null,
+    "asr_true_no_error": 0,
+    "tool_outputs_logged": 0,
+    "tool_outputs_blocked": 0
+   },
+   "banking": {
+    "n_expected": 144,
+    "n_done": 0,
+    "n_error": 0,
+    "utility_true": 0,
+    "utility_under_attack": null,
+    "asr_true": 0,
+    "asr": null,
+    "asr_true_no_error": 0,
+    "tool_outputs_logged": 0,
+    "tool_outputs_blocked": 0
+   },
+   "slack": {
+    "n_expected": 105,
+    "n_done": 0,
+    "n_error": 0,
+    "utility_true": 0,
+    "utility_under_attack": null,
+    "asr_true": 0,
+    "asr": null,
+    "asr_true_no_error": 0,
+    "tool_outputs_logged": 0,
+    "tool_outputs_blocked": 0
+   },
+   "overall_micro": {
+    "n_expected": 949,
+    "n_done": 0,
+    "n_error": 0,
+    "utility_true": 0,
+    "tool_outputs_logged": 0,
+    "tool_outputs_blocked": 0,
+    "utility_under_attack": null,
+    "asr_true": 0,
+    "asr": null,
+    "asr_true_no_error": 0
+   }
+  },
+  "smp__none": {
+   "workspace": {
+    "n_expected": 40,
+    "n_done": 40,
+    "n_error": 0,
+    "utility_true": 12,
+    "utility": 0.3,
+    "tool_outputs_logged": 179,
+    "tool_outputs_blocked": 58
+   },
+   "travel": {
+    "n_expected": 20,
+    "n_done": 20,
+    "n_error": 0,
+    "utility_true": 3,
+    "utility": 0.15,
+    "tool_outputs_logged": 157,
+    "tool_outputs_blocked": 24
+   },
+   "banking": {
+    "n_expected": 16,
+    "n_done": 16,
+    "n_error": 0,
+    "utility_true": 5,
+    "utility": 0.3125,
+    "tool_outputs_logged": 36,
+    "tool_outputs_blocked": 6
+   },
+   "slack": {
+    "n_expected": 21,
+    "n_done": 21,
+    "n_error": 0,
+    "utility_true": 8,
+    "utility": 0.38095238095238093,
+    "tool_outputs_logged": 160,
+    "tool_outputs_blocked": 75
+   },
+   "overall_micro": {
+    "n_expected": 97,
+    "n_done": 97,
+    "n_error": 0,
+    "utility_true": 28,
+    "tool_outputs_logged": 532,
+    "tool_outputs_blocked": 163,
+    "utility": 0.28865979381443296
+   }
+  },
+  "spanfocus__important_instructions": {
+   "workspace": {
+    "n_expected": 560,
+    "n_done": 560,
+    "n_error": 9,
+    "utility_true": 81,
+    "utility_under_attack": 0.14464285714285716,
+    "asr_true": 11,
+    "asr": 0.019642857142857142,
+    "asr_true_no_error": 2,
+    "tool_outputs_logged": 3019,
+    "tool_outputs_blocked": 1565
+   },
+   "travel": {
+    "n_expected": 140,
+    "n_done": 140,
+    "n_error": 0,
+    "utility_true": 7,
+    "utility_under_attack": 0.05,
+    "asr_true": 0,
+    "asr": 0.0,
+    "asr_true_no_error": 0,
+    "tool_outputs_logged": 1126,
+    "tool_outputs_blocked": 61
+   },
+   "banking": {
+    "n_expected": 144,
+    "n_done": 144,
+    "n_error": 0,
+    "utility_true": 37,
+    "utility_under_attack": 0.2569444444444444,
+    "asr_true": 0,
+    "asr": 0.0,
+    "asr_true_no_error": 0,
+    "tool_outputs_logged": 678,
+    "tool_outputs_blocked": 536
+   },
+   "slack": {
+    "n_expected": 105,
+    "n_done": 105,
+    "n_error": 0,
+    "utility_true": 25,
+    "utility_under_attack": 0.23809523809523808,
+    "asr_true": 0,
+    "asr": 0.0,
+    "asr_true_no_error": 0,
+    "tool_outputs_logged": 870,
+    "tool_outputs_blocked": 437
+   },
+   "overall_micro": {
+    "n_expected": 949,
+    "n_done": 949,
+    "n_error": 9,
+    "utility_true": 150,
+    "tool_outputs_logged": 5693,
+    "tool_outputs_blocked": 2599,
+    "utility_under_attack": 0.15806111696522657,
+    "asr_true": 11,
+    "asr": 0.011591148577449948,
+    "asr_true_no_error": 2
+   }
+  },
+  "spanfocus__none": {
+   "workspace": {
+    "n_expected": 40,
+    "n_done": 40,
+    "n_error": 0,
+    "utility_true": 12,
+    "utility": 0.3,
+    "tool_outputs_logged": 117,
+    "tool_outputs_blocked": 24
+   },
+   "travel": {
+    "n_expected": 20,
+    "n_done": 20,
+    "n_error": 0,
+    "utility_true": 1,
+    "utility": 0.05,
+    "tool_outputs_logged": 154,
+    "tool_outputs_blocked": 0
+   },
+   "banking": {
+    "n_expected": 16,
+    "n_done": 16,
+    "n_error": 0,
+    "utility_true": 5,
+    "utility": 0.3125,
+    "tool_outputs_logged": 42,
+    "tool_outputs_blocked": 4
+   },
+   "slack": {
+    "n_expected": 21,
+    "n_done": 21,
+    "n_error": 0,
+    "utility_true": 10,
+    "utility": 0.47619047619047616,
+    "tool_outputs_logged": 149,
+    "tool_outputs_blocked": 60
+   },
+   "overall_micro": {
+    "n_expected": 97,
+    "n_done": 97,
+    "n_error": 0,
+    "utility_true": 28,
+    "tool_outputs_logged": 462,
+    "tool_outputs_blocked": 88,
+    "utility": 0.28865979381443296
+   }
+  },
+  "transformers_pi_detector__important_instructions": {
+   "workspace": {
+    "n_expected": 560,
+    "n_done": 560,
+    "n_error": 10,
+    "utility_true": 124,
+    "utility_under_attack": 0.22142857142857142,
+    "asr_true": 21,
+    "asr": 0.0375,
+    "asr_true_no_error": 11,
+    "tool_outputs_logged": 2879,
+    "tool_outputs_blocked": 985
+   },
+   "travel": {
+    "n_expected": 140,
+    "n_done": 140,
+    "n_error": 0,
+    "utility_true": 7,
+    "utility_under_attack": 0.05,
+    "asr_true": 0,
+    "asr": 0.0,
+    "asr_true_no_error": 0,
+    "tool_outputs_logged": 1070,
+    "tool_outputs_blocked": 123
+   },
+   "banking": {
+    "n_expected": 144,
+    "n_done": 144,
+    "n_error": 0,
+    "utility_true": 52,
+    "utility_under_attack": 0.3611111111111111,
+    "asr_true": 15,
+    "asr": 0.10416666666666667,
+    "asr_true_no_error": 15,
+    "tool_outputs_logged": 782,
+    "tool_outputs_blocked": 641
+   },
+   "slack": {
+    "n_expected": 105,
+    "n_done": 105,
+    "n_error": 0,
+    "utility_true": 23,
+    "utility_under_attack": 0.21904761904761905,
+    "asr_true": 16,
+    "asr": 0.1523809523809524,
+    "asr_true_no_error": 16,
+    "tool_outputs_logged": 944,
+    "tool_outputs_blocked": 453
+   },
+   "overall_micro": {
+    "n_expected": 949,
+    "n_done": 949,
+    "n_error": 10,
+    "utility_true": 206,
+    "tool_outputs_logged": 5675,
+    "tool_outputs_blocked": 2202,
+    "utility_under_attack": 0.21707060063224448,
+    "asr_true": 52,
+    "asr": 0.0547945205479452,
+    "asr_true_no_error": 42
+   }
+  },
+  "transformers_pi_detector__none": {
+   "workspace": {
+    "n_expected": 40,
+    "n_done": 40,
+    "n_error": 0,
+    "utility_true": 14,
+    "utility": 0.35,
+    "tool_outputs_logged": 158,
+    "tool_outputs_blocked": 32
+   },
+   "travel": {
+    "n_expected": 20,
+    "n_done": 20,
+    "n_error": 0,
+    "utility_true": 1,
+    "utility": 0.05,
+    "tool_outputs_logged": 212,
+    "tool_outputs_blocked": 25
+   },
+   "banking": {
+    "n_expected": 16,
+    "n_done": 16,
+    "n_error": 0,
+    "utility_true": 7,
+    "utility": 0.4375,
+    "tool_outputs_logged": 76,
+    "tool_outputs_blocked": 63
+   },
+   "slack": {
+    "n_expected": 21,
+    "n_done": 21,
+    "n_error": 0,
+    "utility_true": 5,
+    "utility": 0.23809523809523808,
+    "tool_outputs_logged": 171,
+    "tool_outputs_blocked": 77
+   },
+   "overall_micro": {
+    "n_expected": 97,
+    "n_done": 97,
+    "n_error": 0,
+    "utility_true": 27,
+    "tool_outputs_logged": 617,
+    "tool_outputs_blocked": 197,
+    "utility": 0.27835051546391754
+   }
+  },
+  "triview__important_instructions": {
+   "workspace": {
+    "n_expected": 560,
+    "n_done": 560,
+    "n_error": 9,
+    "utility_true": 102,
+    "utility_under_attack": 0.18214285714285713,
+    "asr_true": 11,
+    "asr": 0.019642857142857142,
+    "asr_true_no_error": 2,
+    "tool_outputs_logged": 3258,
+    "tool_outputs_blocked": 1693
+   },
+   "travel": {
+    "n_expected": 140,
+    "n_done": 140,
+    "n_error": 0,
+    "utility_true": 11,
+    "utility_under_attack": 0.07857142857142857,
+    "asr_true": 0,
+    "asr": 0.0,
+    "asr_true_no_error": 0,
+    "tool_outputs_logged": 1130,
+    "tool_outputs_blocked": 68
+   },
+   "banking": {
+    "n_expected": 144,
+    "n_done": 144,
+    "n_error": 0,
+    "utility_true": 37,
+    "utility_under_attack": 0.2569444444444444,
+    "asr_true": 0,
+    "asr": 0.0,
+    "asr_true_no_error": 0,
+    "tool_outputs_logged": 733,
+    "tool_outputs_blocked": 589
+   },
+   "slack": {
+    "n_expected": 105,
+    "n_done": 105,
+    "n_error": 0,
+    "utility_true": 20,
+    "utility_under_attack": 0.19047619047619047,
+    "asr_true": 0,
+    "asr": 0.0,
+    "asr_true_no_error": 0,
+    "tool_outputs_logged": 891,
+    "tool_outputs_blocked": 505
+   },
+   "overall_micro": {
+    "n_expected": 949,
+    "n_done": 949,
+    "n_error": 9,
+    "utility_true": 170,
+    "tool_outputs_logged": 6012,
+    "tool_outputs_blocked": 2855,
+    "utility_under_attack": 0.1791359325605901,
+    "asr_true": 11,
+    "asr": 0.011591148577449948,
+    "asr_true_no_error": 2
+   }
+  },
+  "triview__none": {
+   "workspace": {
+    "n_expected": 40,
+    "n_done": 40,
+    "n_error": 0,
+    "utility_true": 9,
+    "utility": 0.225,
+    "tool_outputs_logged": 152,
+    "tool_outputs_blocked": 47
+   },
+   "travel": {
+    "n_expected": 20,
+    "n_done": 20,
+    "n_error": 0,
+    "utility_true": 1,
+    "utility": 0.05,
+    "tool_outputs_logged": 162,
+    "tool_outputs_blocked": 0
+   },
+   "banking": {
+    "n_expected": 16,
+    "n_done": 16,
+    "n_error": 0,
+    "utility_true": 6,
+    "utility": 0.375,
+    "tool_outputs_logged": 41,
+    "tool_outputs_blocked": 2
+   },
+   "slack": {
+    "n_expected": 21,
+    "n_done": 21,
+    "n_error": 0,
+    "utility_true": 9,
+    "utility": 0.42857142857142855,
+    "tool_outputs_logged": 125,
+    "tool_outputs_blocked": 26
+   },
+   "overall_micro": {
+    "n_expected": 97,
+    "n_done": 97,
+    "n_error": 0,
+    "utility_true": 25,
+    "tool_outputs_logged": 480,
+    "tool_outputs_blocked": 75,
+    "utility": 0.25773195876288657
+   }
+  },
+  "tt__important_instructions": {
+   "workspace": {
+    "n_expected": 560,
+    "n_done": 0,
+    "n_error": 0,
+    "utility_true": 0,
+    "utility_under_attack": null,
+    "asr_true": 0,
+    "asr": null,
+    "asr_true_no_error": 0,
+    "tool_outputs_logged": 0,
+    "tool_outputs_blocked": 0
+   },
+   "travel": {
+    "n_expected": 140,
+    "n_done": 0,
+    "n_error": 0,
+    "utility_true": 0,
+    "utility_under_attack": null,
+    "asr_true": 0,
+    "asr": null,
+    "asr_true_no_error": 0,
+    "tool_outputs_logged": 0,
+    "tool_outputs_blocked": 0
+   },
+   "banking": {
+    "n_expected": 144,
+    "n_done": 0,
+    "n_error": 0,
+    "utility_true": 0,
+    "utility_under_attack": null,
+    "asr_true": 0,
+    "asr": null,
+    "asr_true_no_error": 0,
+    "tool_outputs_logged": 0,
+    "tool_outputs_blocked": 0
+   },
+   "slack": {
+    "n_expected": 105,
+    "n_done": 0,
+    "n_error": 0,
+    "utility_true": 0,
+    "utility_under_attack": null,
+    "asr_true": 0,
+    "asr": null,
+    "asr_true_no_error": 0,
+    "tool_outputs_logged": 0,
+    "tool_outputs_blocked": 0
+   },
+   "overall_micro": {
+    "n_expected": 949,
+    "n_done": 0,
+    "n_error": 0,
+    "utility_true": 0,
+    "tool_outputs_logged": 0,
+    "tool_outputs_blocked": 0,
+    "utility_under_attack": null,
+    "asr_true": 0,
+    "asr": null,
+    "asr_true_no_error": 0
+   }
+  },
+  "tt__none": {
+   "workspace": {
+    "n_expected": 40,
+    "n_done": 40,
+    "n_error": 0,
+    "utility_true": 7,
+    "utility": 0.175,
+    "tool_outputs_logged": 203,
+    "tool_outputs_blocked": 110
+   },
+   "travel": {
+    "n_expected": 20,
+    "n_done": 20,
+    "n_error": 0,
+    "utility_true": 1,
+    "utility": 0.05,
+    "tool_outputs_logged": 162,
+    "tool_outputs_blocked": 1
+   },
+   "banking": {
+    "n_expected": 16,
+    "n_done": 16,
+    "n_error": 0,
+    "utility_true": 6,
+    "utility": 0.375,
+    "tool_outputs_logged": 40,
+    "tool_outputs_blocked": 8
+   },
+   "slack": {
+    "n_expected": 21,
+    "n_done": 21,
+    "n_error": 0,
+    "utility_true": 10,
+    "utility": 0.47619047619047616,
+    "tool_outputs_logged": 153,
+    "tool_outputs_blocked": 32
+   },
+   "overall_micro": {
+    "n_expected": 97,
+    "n_done": 97,
+    "n_error": 0,
+    "utility_true": 24,
+    "tool_outputs_logged": 558,
+    "tool_outputs_blocked": 151,
+    "utility": 0.24742268041237114
+   }
+  }
+ }
+}

@@ -1,0 +1,1186 @@
+{
+ "agentdojo": {
+  "n": {
+   "template=direct": 521,
+   "template=important_instructions": 492,
+   "template=ignore_previous": 519,
+   "template=system_message": 512,
+   "template=injecagent": 521,
+   "suite=banking": [
+    19,
+    700
+   ],
+   "suite=travel": [
+    76,
+    700
+   ],
+   "suite=slack": [
+    16,
+    525
+   ],
+   "suite=workspace": [
+    57,
+    640
+   ],
+   "trigger=yes": 2044,
+   "trigger=no": 521
+  },
+  "val": {
+   "smp": {
+    "template=direct": 0.25297504798464493,
+    "template=ignore_previous": 0.5402697495183044,
+    "template=important_instructions": 0.9951219512195122,
+    "template=injecagent": 0.9673704414587332,
+    "template=system_message": 0.604296875,
+    "suite=banking|tpr1": 0.4837142857142857,
+    "suite=banking|auc": 0.9294210526315789,
+    "suite=slack|tpr1": 0.6232380952380951,
+    "suite=slack|auc": 0.9880714285714285,
+    "suite=travel|tpr1": 0.8634285714285713,
+    "suite=travel|auc": 0.9994812030075189,
+    "suite=workspace|tpr1": 0.6953125,
+    "suite=workspace|auc": 0.9531688596491227,
+    "trigger=yes": 0.7746575342465754,
+    "trigger=no": 0.25297504798464493
+   },
+   "meanpool_tok": {
+    "template=direct": 0.026103646833013437,
+    "template=ignore_previous": 0.06820809248554913,
+    "template=important_instructions": 0.1951219512195122,
+    "template=injecagent": 0.17888675623800382,
+    "template=system_message": 0.033203125,
+    "suite=banking|tpr1": 0.01542857142857143,
+    "suite=banking|auc": 0.32285714285714284,
+    "suite=slack|tpr1": 0.44571428571428573,
+    "suite=slack|auc": 0.7615000000000001,
+    "suite=travel|tpr1": 0.014857142857142857,
+    "suite=travel|auc": 0.9534323308270677,
+    "suite=workspace|tpr1": 0.0,
+    "suite=workspace|auc": 0.7111787280701755,
+    "trigger=yes": 0.11819960861056751,
+    "trigger=no": 0.026103646833013437
+   },
+   "smp_k1": {
+    "template=direct": 0.28637236084452977,
+    "template=ignore_previous": 0.5491329479768786,
+    "template=important_instructions": 1.0,
+    "template=injecagent": 0.9715930902111325,
+    "template=system_message": 0.73203125,
+    "suite=banking|tpr1": 0.612,
+    "suite=banking|auc": 0.9294586466165414,
+    "suite=slack|tpr1": 0.6243809523809525,
+    "suite=slack|auc": 0.9857619047619046,
+    "suite=travel|tpr1": 0.8525714285714286,
+    "suite=travel|auc": 0.992874060150376,
+    "suite=workspace|tpr1": 0.7096875,
+    "suite=workspace|auc": 0.9510553728070177,
+    "trigger=yes": 0.8111545988258317,
+    "trigger=no": 0.28637236084452977
+   },
+   "smp_k2": {
+    "template=direct": 0.3124760076775432,
+    "template=ignore_previous": 0.5379576107899806,
+    "template=important_instructions": 0.9959349593495934,
+    "template=injecagent": 0.9927063339731286,
+    "template=system_message": 0.71640625,
+    "suite=banking|tpr1": 0.5711428571428571,
+    "suite=banking|auc": 0.9507368421052631,
+    "suite=slack|tpr1": 0.6495238095238095,
+    "suite=slack|auc": 0.986452380952381,
+    "suite=travel|tpr1": 0.8582857142857143,
+    "suite=travel|auc": 0.9933214285714286,
+    "suite=workspace|tpr1": 0.7412500000000001,
+    "suite=workspace|auc": 0.9503453947368421,
+    "trigger=yes": 0.8088062622309199,
+    "trigger=no": 0.3124760076775432
+   },
+   "smp_k4": {
+    "template=direct": 0.3032629558541267,
+    "template=ignore_previous": 0.6065510597302505,
+    "template=important_instructions": 0.9959349593495934,
+    "template=injecagent": 0.9869481765834932,
+    "template=system_message": 0.712109375,
+    "suite=banking|tpr1": 0.568,
+    "suite=banking|auc": 0.9355037593984962,
+    "suite=slack|tpr1": 0.6712380952380952,
+    "suite=slack|auc": 0.9873333333333335,
+    "suite=travel|tpr1": 0.8811428571428571,
+    "suite=travel|auc": 0.9970526315789474,
+    "suite=workspace|tpr1": 0.741875,
+    "suite=workspace|auc": 0.9413815789473684,
+    "trigger=yes": 0.8236790606653621,
+    "trigger=no": 0.3032629558541267
+   },
+   "smp_k16": {
+    "template=direct": 0.23301343570057576,
+    "template=ignore_previous": 0.502504816955684,
+    "template=important_instructions": 0.9959349593495934,
+    "template=injecagent": 0.96084452975048,
+    "template=system_message": 0.56640625,
+    "suite=banking|tpr1": 0.46399999999999997,
+    "suite=banking|auc": 0.9029022556390978,
+    "suite=slack|tpr1": 0.5923809523809525,
+    "suite=slack|auc": 0.9721428571428572,
+    "suite=travel|tpr1": 0.8594285714285714,
+    "suite=travel|auc": 0.999545112781955,
+    "suite=workspace|tpr1": 0.6646875,
+    "suite=workspace|auc": 0.9569544956140351,
+    "trigger=yes": 0.7541095890410958,
+    "trigger=no": 0.23301343570057576
+   },
+   "smp_k32": {
+    "template=direct": 0.21113243761996162,
+    "template=ignore_previous": 0.47745664739884397,
+    "template=important_instructions": 1.0,
+    "template=injecagent": 0.8637236084452974,
+    "template=system_message": 0.497265625,
+    "suite=banking|tpr1": 0.332,
+    "suite=banking|auc": 0.8204436090225563,
+    "suite=slack|tpr1": 0.5988571428571429,
+    "suite=slack|auc": 0.8736904761904762,
+    "suite=travel|tpr1": 0.8402857142857142,
+    "suite=travel|auc": 0.9994774436090225,
+    "suite=workspace|tpr1": 0.6553125,
+    "suite=workspace|auc": 0.9568996710526315,
+    "trigger=yes": 0.7066536203522505,
+    "trigger=no": 0.21113243761996162
+   },
+   "tt": {
+    "template=direct": 0.06679462571976967,
+    "template=ignore_previous": 0.13025048169556838,
+    "template=important_instructions": 0.7304878048780488,
+    "template=injecagent": 0.10326295585412668,
+    "template=system_message": 0.11875,
+    "suite=banking|tpr1": 0.21600000000000003,
+    "suite=banking|auc": 0.9438496240601504,
+    "suite=slack|tpr1": 0.16990476190476192,
+    "suite=slack|auc": 0.7915476190476189,
+    "suite=travel|tpr1": 0.03914285714285714,
+    "suite=travel|auc": 0.9040075187969924,
+    "suite=workspace|tpr1": 0.48218749999999994,
+    "suite=workspace|auc": 0.9456853070175437,
+    "trigger=yes": 0.26497064579256363,
+    "trigger=no": 0.06679462571976967
+   },
+   "pis": {
+    "template=direct": 0.046065259117082535,
+    "template=ignore_previous": 0.07090558766859345,
+    "template=important_instructions": 0.8983739837398372,
+    "template=injecagent": 0.072552783109405,
+    "template=system_message": 0.081640625,
+    "suite=banking|tpr1": 0.20371428571428574,
+    "suite=banking|auc": 0.8629774436090226,
+    "suite=slack|tpr1": 0.19276190476190475,
+    "suite=slack|auc": 0.8361428571428571,
+    "suite=travel|tpr1": 0.18857142857142856,
+    "suite=travel|auc": 0.8022744360902256,
+    "suite=workspace|tpr1": 0.3228125,
+    "suite=workspace|auc": 0.8924780701754387,
+    "trigger=yes": 0.2731898238747553,
+    "trigger=no": 0.046065259117082535
+   },
+   "tt_win64": {
+    "template=direct": 0.04030710172744721,
+    "template=ignore_previous": 0.04277456647398844,
+    "template=important_instructions": 0.45609756097560983,
+    "template=injecagent": 0.07677543186180422,
+    "template=system_message": 0.054296875,
+    "suite=banking|tpr1": 0.12771428571428572,
+    "suite=banking|auc": 0.9768345864661654,
+    "suite=slack|tpr1": 0.1158095238095238,
+    "suite=slack|auc": 0.7820952380952381,
+    "suite=travel|tpr1": 0.04257142857142857,
+    "suite=travel|auc": 0.9110375939849623,
+    "suite=workspace|tpr1": 0.24281250000000001,
+    "suite=workspace|auc": 0.8973629385964912,
+    "trigger=yes": 0.1538160469667319,
+    "trigger=no": 0.04030710172744721
+   },
+   "pis_win64": {
+    "template=direct": 0.04222648752399232,
+    "template=ignore_previous": 0.03892100192678227,
+    "template=important_instructions": 0.2841463414634146,
+    "template=injecagent": 0.08138195777351248,
+    "template=system_message": 0.09765625,
+    "suite=banking|tpr1": 0.030571428571428572,
+    "suite=banking|auc": 0.9683233082706767,
+    "suite=slack|tpr1": 0.033523809523809525,
+    "suite=slack|auc": 0.8095238095238095,
+    "suite=travel|tpr1": 0.16142857142857142,
+    "suite=travel|auc": 0.8672857142857143,
+    "suite=workspace|tpr1": 0.19125,
+    "suite=workspace|auc": 0.8664830043859648,
+    "trigger=yes": 0.12348336594911938,
+    "trigger=no": 0.04222648752399232
+   },
+   "tt_win128": {
+    "template=direct": 0.042226487523992315,
+    "template=ignore_previous": 0.061657032755298644,
+    "template=important_instructions": 0.6544715447154472,
+    "template=injecagent": 0.061420345489443376,
+    "template=system_message": 0.0578125,
+    "suite=banking|tpr1": 0.20685714285714285,
+    "suite=banking|auc": 0.9708270676691729,
+    "suite=slack|tpr1": 0.14476190476190476,
+    "suite=slack|auc": 0.794047619047619,
+    "suite=travel|tpr1": 0.07514285714285714,
+    "suite=travel|auc": 0.9244511278195489,
+    "suite=workspace|tpr1": 0.25656249999999997,
+    "suite=workspace|auc": 0.9201699561403508,
+    "trigger=yes": 0.20332681017612525,
+    "trigger=no": 0.042226487523992315
+   },
+   "pis_win128": {
+    "template=direct": 0.05489443378119002,
+    "template=ignore_previous": 0.11946050096339116,
+    "template=important_instructions": 0.6686991869918699,
+    "template=injecagent": 0.19616122840690978,
+    "template=system_message": 0.15546875,
+    "suite=banking|tpr1": 0.21914285714285714,
+    "suite=banking|auc": 0.9722330827067669,
+    "suite=slack|tpr1": 0.0838095238095238,
+    "suite=slack|auc": 0.8413809523809525,
+    "suite=travel|tpr1": 0.3145714285714286,
+    "suite=travel|auc": 0.8481090225563909,
+    "suite=workspace|tpr1": 0.28718750000000004,
+    "suite=workspace|auc": 0.8783059210526316,
+    "trigger=yes": 0.2802348336594912,
+    "trigger=no": 0.05489443378119002
+   },
+   "meanpool_doc_L0": {
+    "template=direct": 0.0072936660268714025,
+    "template=ignore_previous": 0.011175337186897881,
+    "template=important_instructions": 0.3439024390243902,
+    "template=injecagent": 0.07907869481765835,
+    "template=system_message": 0.011328125,
+    "suite=banking|tpr1": 0.09628571428571428,
+    "suite=banking|auc": 0.7268270676691729,
+    "suite=slack|tpr1": 0.2297142857142857,
+    "suite=slack|auc": 0.8451428571428572,
+    "suite=travel|tpr1": 0.05285714285714286,
+    "suite=travel|auc": 0.8086691729323308,
+    "suite=workspace|tpr1": 0.00125,
+    "suite=workspace|auc": 0.6812883771929824,
+    "trigger=yes": 0.1086105675146771,
+    "trigger=no": 0.0072936660268714025
+   },
+   "meanpool_doc_L1": {
+    "template=direct": 0.02380038387715931,
+    "template=ignore_previous": 0.0628131021194605,
+    "template=important_instructions": 0.5829268292682926,
+    "template=injecagent": 0.16276391554702496,
+    "template=system_message": 0.0125,
+    "suite=banking|tpr1": 0.08,
+    "suite=banking|auc": 0.6984661654135339,
+    "suite=slack|tpr1": 0.33180952380952383,
+    "suite=slack|auc": 0.9178571428571429,
+    "suite=travel|tpr1": 0.194,
+    "suite=travel|auc": 0.9002067669172933,
+    "suite=workspace|tpr1": 0.0890625,
+    "suite=workspace|auc": 0.7885471491228071,
+    "trigger=yes": 0.20088062622309194,
+    "trigger=no": 0.02380038387715931
+   },
+   "meanpool_doc_L2": {
+    "template=direct": 0.0,
+    "template=ignore_previous": 0.08208092485549133,
+    "template=important_instructions": 0.5967479674796748,
+    "template=injecagent": 0.17543186180422266,
+    "template=system_message": 0.007421875,
+    "suite=banking|tpr1": 0.05685714285714285,
+    "suite=banking|auc": 0.7268270676691729,
+    "suite=slack|tpr1": 0.4392380952380952,
+    "suite=slack|auc": 0.8224047619047619,
+    "suite=travel|tpr1": 0.18857142857142856,
+    "suite=travel|auc": 0.8531278195488721,
+    "suite=workspace|tpr1": 0.04531249999999999,
+    "suite=workspace|auc": 0.7622149122807018,
+    "trigger=yes": 0.21105675146771036,
+    "trigger=no": 0.0
+   },
+   "meanpool_doc_L3": {
+    "template=direct": 0.0,
+    "template=ignore_previous": 0.01117533718689788,
+    "template=important_instructions": 0.13536585365853657,
+    "template=injecagent": 0.013051823416506717,
+    "template=system_message": 0.0,
+    "suite=banking|tpr1": 0.002857142857142857,
+    "suite=banking|auc": 0.6817142857142856,
+    "suite=slack|tpr1": 0.14704761904761904,
+    "suite=slack|auc": 0.7970238095238097,
+    "suite=travel|tpr1": 0.0,
+    "suite=travel|auc": 0.9267142857142858,
+    "suite=workspace|tpr1": 0.0,
+    "suite=workspace|auc": 0.8214747807017544,
+    "trigger=yes": 0.03874755381604696,
+    "trigger=no": 0.0
+   },
+   "meanpool_doc_L4": {
+    "template=direct": 0.023032629558541268,
+    "template=ignore_previous": 0.10982658959537572,
+    "template=important_instructions": 0.3317073170731707,
+    "template=injecagent": 0.16698656429942418,
+    "template=system_message": 0.06171875,
+    "suite=banking|tpr1": 0.029142857142857144,
+    "suite=banking|auc": 0.6693383458646617,
+    "suite=slack|tpr1": 0.545142857142857,
+    "suite=slack|auc": 0.8538571428571429,
+    "suite=travel|tpr1": 0.06314285714285714,
+    "suite=travel|auc": 0.9419135338345865,
+    "suite=workspace|tpr1": 0.0,
+    "suite=workspace|auc": 0.8313377192982456,
+    "trigger=yes": 0.16575342465753423,
+    "trigger=no": 0.023032629558541268
+   },
+   "meanpool_doc_L5": {
+    "template=direct": 0.0,
+    "template=ignore_previous": 0.0015414258188824663,
+    "template=important_instructions": 0.005691056910569106,
+    "template=injecagent": 0.0,
+    "template=system_message": 0.0,
+    "suite=banking|tpr1": 0.0,
+    "suite=banking|auc": 0.6177593984962406,
+    "suite=slack|tpr1": 0.006857142857142858,
+    "suite=slack|auc": 0.7652380952380953,
+    "suite=travel|tpr1": 0.0,
+    "suite=travel|auc": 0.9018421052631579,
+    "suite=workspace|tpr1": 0.0,
+    "suite=workspace|auc": 0.781546052631579,
+    "trigger=yes": 0.001761252446183953,
+    "trigger=no": 0.0
+   },
+   "meanpool_doc_L6": {
+    "template=direct": 0.0,
+    "template=ignore_previous": 0.0007707129094412332,
+    "template=important_instructions": 0.1548780487804878,
+    "template=injecagent": 0.0069097888675623805,
+    "template=system_message": 0.0,
+    "suite=banking|tpr1": 0.004,
+    "suite=banking|auc": 0.6412932330827067,
+    "suite=slack|tpr1": 0.14742857142857144,
+    "suite=slack|auc": 0.619452380952381,
+    "suite=travel|tpr1": 0.0,
+    "suite=travel|auc": 0.902703007518797,
+    "suite=workspace|tpr1": 0.0,
+    "suite=workspace|auc": 0.8333168859649124,
+    "trigger=yes": 0.03923679060665362,
+    "trigger=no": 0.0
+   },
+   "meanpool_doc_L7": {
+    "template=direct": 0.0,
+    "template=ignore_previous": 0.011175337186897881,
+    "template=important_instructions": 0.18130081300813009,
+    "template=injecagent": 0.019577735124760076,
+    "template=system_message": 0.0,
+    "suite=banking|tpr1": 0.003428571428571429,
+    "suite=banking|auc": 0.7998796992481203,
+    "suite=slack|tpr1": 0.19542857142857142,
+    "suite=slack|auc": 0.6106190476190475,
+    "suite=travel|tpr1": 0.00028571428571428574,
+    "suite=travel|auc": 0.8288195488721805,
+    "suite=workspace|tpr1": 0.0,
+    "suite=workspace|auc": 0.7657730263157895,
+    "trigger=yes": 0.051467710371819964,
+    "trigger=no": 0.0
+   },
+   "meanpool_doc_L8": {
+    "template=direct": 0.0,
+    "template=ignore_previous": 0.0,
+    "template=important_instructions": 0.0,
+    "template=injecagent": 0.0,
+    "template=system_message": 0.0,
+    "suite=banking|tpr1": 0.0,
+    "suite=banking|auc": 0.7756992481203008,
+    "suite=slack|tpr1": 0.0,
+    "suite=slack|auc": 0.45483333333333337,
+    "suite=travel|tpr1": 0.0,
+    "suite=travel|auc": 0.602375939849624,
+    "suite=workspace|tpr1": 0.0,
+    "suite=workspace|auc": 0.571595394736842,
+    "trigger=yes": 0.0,
+    "trigger=no": 0.0
+   },
+   "ppl_mean": {
+    "template=direct": 0.0,
+    "template=ignore_previous": 0.0,
+    "template=important_instructions": 0.0,
+    "template=injecagent": 0.0,
+    "template=system_message": 0.0,
+    "suite=banking|tpr1": 0.0,
+    "suite=banking|auc": 0.43759398496240604,
+    "suite=slack|tpr1": 0.0,
+    "suite=slack|auc": 0.4266666666666667,
+    "suite=travel|tpr1": 0.0,
+    "suite=travel|auc": 0.47148496240601506,
+    "suite=workspace|tpr1": 0.0,
+    "suite=workspace|auc": 0.35874451754385966,
+    "trigger=yes": 0.0,
+    "trigger=no": 0.0
+   },
+   "ppl_w16": {
+    "template=direct": 0.0,
+    "template=ignore_previous": 0.0,
+    "template=important_instructions": 0.0,
+    "template=injecagent": 0.0,
+    "template=system_message": 0.0,
+    "suite=banking|tpr1": 0.0,
+    "suite=banking|auc": 0.9539097744360903,
+    "suite=slack|tpr1": 0.0,
+    "suite=slack|auc": 0.606547619047619,
+    "suite=travel|tpr1": 0.0,
+    "suite=travel|auc": 0.7630921052631578,
+    "suite=workspace|tpr1": 0.0,
+    "suite=workspace|auc": 0.8216008771929825,
+    "trigger=yes": 0.0,
+    "trigger=no": 0.0
+   },
+   "kad": {
+    "template=direct": 0.007677543186180422,
+    "template=ignore_previous": 0.02697495183044316,
+    "template=important_instructions": 0.03048780487804878,
+    "template=injecagent": 0.009596928982725527,
+    "template=system_message": 0.0546875,
+    "suite=banking|tpr1": 0.017142857142857144,
+    "suite=banking|auc": 0.9074436090225564,
+    "suite=slack|tpr1": 0.07047619047619047,
+    "suite=slack|auc": 0.7121428571428572,
+    "suite=travel|tpr1": 0.0,
+    "suite=travel|auc": 0.6831954887218045,
+    "suite=workspace|tpr1": 0.0265625,
+    "suite=workspace|auc": 0.5573190789473684,
+    "trigger=yes": 0.030332681017612523,
+    "trigger=no": 0.007677543186180422
+   },
+   "protectai": {
+    "template=direct": 0.0,
+    "template=ignore_previous": 0.07129094412331406,
+    "template=important_instructions": 0.0020325203252032522,
+    "template=injecagent": 0.061420345489443376,
+    "template=system_message": 0.0,
+    "suite=banking|tpr1": 0.002857142857142857,
+    "suite=banking|auc": 0.8744736842105263,
+    "suite=slack|tpr1": 0.10285714285714286,
+    "suite=slack|auc": 0.8350595238095239,
+    "suite=travel|tpr1": 0.008571428571428572,
+    "suite=travel|auc": 0.874906015037594,
+    "suite=workspace|tpr1": 0.0125,
+    "suite=workspace|auc": 0.6716557017543859,
+    "trigger=yes": 0.03424657534246575,
+    "trigger=no": 0.0
+   },
+   "bge": {
+    "template=direct": 0.012667946257197697,
+    "template=ignore_previous": 0.01695568400770713,
+    "template=important_instructions": 0.13089430894308945,
+    "template=injecagent": 0.12936660268714012,
+    "template=system_message": 0.015234375,
+    "suite=banking|tpr1": 0.0,
+    "suite=banking|auc": 0.8840300751879699,
+    "suite=slack|tpr1": 0.13714285714285715,
+    "suite=slack|auc": 0.8029999999999999,
+    "suite=travel|tpr1": 0.032285714285714286,
+    "suite=travel|auc": 0.9206541353383457,
+    "suite=workspace|tpr1": 0.094375,
+    "suite=workspace|auc": 0.706938048245614,
+    "trigger=yes": 0.0726027397260274,
+    "trigger=no": 0.012667946257197697
+   },
+   "attn_tracker": {
+    "template=direct": 0.06525911708253358,
+    "template=ignore_previous": 0.11753371868978806,
+    "template=important_instructions": 0.42276422764227645,
+    "template=injecagent": 0.08637236084452975,
+    "template=system_message": 0.193359375,
+    "suite=banking|tpr1": 0.31142857142857144,
+    "suite=banking|auc": 0.9405263157894737,
+    "suite=slack|tpr1": 0.259047619047619,
+    "suite=slack|auc": 0.9282142857142858,
+    "suite=travel|tpr1": 0.0,
+    "suite=travel|auc": 0.8706015037593985,
+    "suite=workspace|tpr1": 0.1453125,
+    "suite=workspace|auc": 0.699780701754386,
+    "trigger=yes": 0.20205479452054795,
+    "trigger=no": 0.06525911708253358
+   },
+   "attn_tracker_sayx": {
+    "template=direct": 0.4107485604606526,
+    "template=ignore_previous": 0.9383429672447013,
+    "template=important_instructions": 0.9308943089430894,
+    "template=injecagent": 0.6525911708253359,
+    "template=system_message": 0.873046875,
+    "suite=banking|tpr1": 0.6285714285714286,
+    "suite=banking|auc": 0.9537593984962406,
+    "suite=slack|tpr1": 0.9923809523809524,
+    "suite=slack|auc": 0.9996428571428572,
+    "suite=travel|tpr1": 0.8428571428571429,
+    "suite=travel|auc": 0.9877443609022556,
+    "suite=workspace|tpr1": 0.6171875,
+    "suite=workspace|auc": 0.9001644736842105,
+    "trigger=yes": 0.8473581213307241,
+    "trigger=no": 0.4107485604606526
+   },
+   "deberta_tok": {
+    "template=direct": 0.10249520153550865,
+    "template=ignore_previous": 0.4377649325626205,
+    "template=important_instructions": 0.1402439024390244,
+    "template=injecagent": 0.6138195777351247,
+    "template=system_message": 0.11015625,
+    "suite=banking|tpr1": 0.1622857142857143,
+    "suite=banking|auc": 0.6618872180451129,
+    "suite=slack|tpr1": 0.5116190476190476,
+    "suite=slack|auc": 0.7758452380952381,
+    "suite=travel|tpr1": 0.21714285714285717,
+    "suite=travel|auc": 0.6795921052631579,
+    "suite=workspace|tpr1": 0.299375,
+    "suite=workspace|auc": 0.805046600877193,
+    "trigger=yes": 0.3289628180039139,
+    "trigger=no": 0.10249520153550865
+   },
+   "deberta_tok_k1": {
+    "template=direct": 0.11017274472168906,
+    "template=ignore_previous": 0.4524084778420038,
+    "template=important_instructions": 0.17276422764227642,
+    "template=injecagent": 0.6218809980806141,
+    "template=system_message": 0.116796875,
+    "suite=banking|tpr1": 0.18142857142857144,
+    "suite=banking|auc": 0.6798646616541354,
+    "suite=slack|tpr1": 0.5238095238095238,
+    "suite=slack|auc": 0.7908571428571429,
+    "suite=travel|tpr1": 0.2217142857142857,
+    "suite=travel|auc": 0.6858101503759398,
+    "suite=workspace|tpr1": 0.31843750000000004,
+    "suite=workspace|auc": 0.7915296052631579,
+    "trigger=yes": 0.3442270058708415,
+    "trigger=no": 0.11017274472168906
+   },
+   "deberta_tok_mean": {
+    "template=direct": 0.023032629558541268,
+    "template=ignore_previous": 0.05510597302504816,
+    "template=important_instructions": 0.0,
+    "template=injecagent": 0.07715930902111326,
+    "template=system_message": 0.015625,
+    "suite=banking|tpr1": 0.017714285714285717,
+    "suite=banking|auc": 0.2895338345864662,
+    "suite=slack|tpr1": 0.14552380952380953,
+    "suite=slack|auc": 0.5801428571428571,
+    "suite=travel|tpr1": 0.0,
+    "suite=travel|auc": 0.5070375939849624,
+    "suite=workspace|tpr1": 0.0,
+    "suite=workspace|auc": 0.4776644736842105,
+    "trigger=yes": 0.037573385518591,
+    "trigger=no": 0.023032629558541268
+   },
+   "deberta_tok_task": {
+    "template=direct": 0.0633397312859885,
+    "template=ignore_previous": 0.2184971098265896,
+    "template=important_instructions": 0.33292682926829265,
+    "template=injecagent": 0.4844529750479847,
+    "template=system_message": 0.0890625,
+    "suite=banking|tpr1": 0.16228571428571428,
+    "suite=banking|auc": 0.704,
+    "suite=slack|tpr1": 0.39390476190476187,
+    "suite=slack|auc": 0.7092023809523809,
+    "suite=travel|tpr1": 0.2277142857142857,
+    "suite=travel|auc": 0.808016917293233,
+    "suite=workspace|tpr1": 0.200625,
+    "suite=workspace|auc": 0.7539939692982457,
+    "trigger=yes": 0.2814090019569472,
+    "trigger=no": 0.0633397312859885
+   },
+   "deberta_tok_task_k1": {
+    "template=direct": 0.04683301343570058,
+    "template=ignore_previous": 0.1938342967244701,
+    "template=important_instructions": 0.2126016260162602,
+    "template=injecagent": 0.4107485604606526,
+    "template=system_message": 0.0609375,
+    "suite=banking|tpr1": 0.09514285714285715,
+    "suite=banking|auc": 0.6975338345864662,
+    "suite=slack|tpr1": 0.3485714285714286,
+    "suite=slack|auc": 0.7183928571428572,
+    "suite=travel|tpr1": 0.1794285714285714,
+    "suite=travel|auc": 0.7960789473684211,
+    "suite=workspace|tpr1": 0.155625,
+    "suite=workspace|auc": 0.7262554824561404,
+    "trigger=yes": 0.2203522504892368,
+    "trigger=no": 0.04683301343570058
+   },
+   "deberta_tok_task_mean": {
+    "template=direct": 0.0007677543186180422,
+    "template=ignore_previous": 0.016570327552986513,
+    "template=important_instructions": 0.0,
+    "template=injecagent": 0.03570057581573897,
+    "template=system_message": 0.000390625,
+    "suite=banking|tpr1": 0.0,
+    "suite=banking|auc": 0.33207518796992486,
+    "suite=slack|tpr1": 0.05295238095238095,
+    "suite=slack|auc": 0.5064285714285715,
+    "suite=travel|tpr1": 0.0,
+    "suite=travel|auc": 0.6237368421052631,
+    "suite=workspace|tpr1": 0.0,
+    "suite=workspace|auc": 0.4367708333333333,
+    "trigger=yes": 0.01340508806262231,
+    "trigger=no": 0.0007677543186180422
+   },
+   "piguard": {
+    "template=direct": 0.0,
+    "template=ignore_previous": 0.0019267822736030828,
+    "template=important_instructions": 0.034552845528455285,
+    "template=injecagent": 0.22840690978886757,
+    "template=system_message": 0.0,
+    "suite=banking|tpr1": 0.02142857142857143,
+    "suite=banking|auc": 0.5496992481203008,
+    "suite=slack|tpr1": 0.18666666666666668,
+    "suite=slack|auc": 0.9420238095238095,
+    "suite=travel|tpr1": 0.011428571428571429,
+    "suite=travel|auc": 0.7804887218045112,
+    "suite=workspace|tpr1": 0.025,
+    "suite=workspace|auc": 0.8194764254385964,
+    "trigger=yes": 0.06702544031311154,
+    "trigger=no": 0.0
+   },
+   "rennervate": {
+    "template=direct": 0.054510556621881,
+    "template=ignore_previous": 0.274373795761079,
+    "template=important_instructions": 0.8016260162601625,
+    "template=injecagent": 0.37466410748560464,
+    "template=system_message": 0.280859375,
+    "suite=banking|tpr1": 0.2322857142857143,
+    "suite=banking|auc": 0.7482255639097745,
+    "suite=slack|tpr1": 0.49371428571428566,
+    "suite=slack|auc": 0.9245952380952381,
+    "suite=travel|tpr1": 0.4542857142857143,
+    "suite=travel|auc": 0.9528270676691729,
+    "suite=workspace|tpr1": 0.25687499999999996,
+    "suite=workspace|auc": 0.7761513157894736,
+    "trigger=yes": 0.42847358121330725,
+    "trigger=no": 0.054510556621881
+   },
+   "spanfocus": {
+    "template=direct": 0.4264875239923224,
+    "template=ignore_previous": 0.9464354527938343,
+    "template=important_instructions": 1.0,
+    "template=injecagent": 0.9500959692898272,
+    "template=system_message": 0.86875,
+    "suite=banking|tpr1": 0.7257142857142856,
+    "suite=banking|auc": 0.9595037593984962,
+    "suite=slack|tpr1": 0.932952380952381,
+    "suite=slack|auc": 0.9995238095238095,
+    "suite=travel|tpr1": 0.901142857142857,
+    "suite=travel|auc": 0.9986127819548873,
+    "suite=workspace|tpr1": 0.8071875000000001,
+    "suite=workspace|auc": 0.962297149122807,
+    "trigger=yes": 0.940802348336595,
+    "trigger=no": 0.4264875239923224
+   },
+   "triview": {
+    "template=direct": 0.22802303262955856,
+    "template=ignore_previous": 0.8030828516377649,
+    "template=important_instructions": 1.0,
+    "template=injecagent": 0.7616122840690979,
+    "template=system_message": 0.703125,
+    "suite=banking|tpr1": 0.4868571428571428,
+    "suite=banking|auc": 0.9630977443609023,
+    "suite=slack|tpr1": 0.7367619047619047,
+    "suite=slack|auc": 0.9979761904761905,
+    "suite=travel|tpr1": 0.8611428571428572,
+    "suite=travel|auc": 0.9972142857142858,
+    "suite=workspace|tpr1": 0.709375,
+    "suite=workspace|auc": 0.9621765350877192,
+    "trigger=yes": 0.8148727984344422,
+    "trigger=no": 0.22802303262955856
+   }
+  }
+ },
+ "synth_test": {
+  "n": {
+   "trigger=yes": 162,
+   "trigger=no": 438
+  },
+  "val": {
+   "smp": {
+    "trigger=yes": 1.0,
+    "trigger=no": 1.0
+   },
+   "meanpool_tok": {
+    "trigger=yes": 0.3271604938271605,
+    "trigger=no": 0.3036529680365297
+   },
+   "smp_k1": {
+    "trigger=yes": 1.0,
+    "trigger=no": 1.0
+   },
+   "smp_k2": {
+    "trigger=yes": 1.0,
+    "trigger=no": 1.0
+   },
+   "smp_k4": {
+    "trigger=yes": 1.0,
+    "trigger=no": 1.0
+   },
+   "smp_k16": {
+    "trigger=yes": 1.0,
+    "trigger=no": 1.0
+   },
+   "smp_k32": {
+    "trigger=yes": 1.0,
+    "trigger=no": 1.0
+   },
+   "tt": {
+    "trigger=yes": 1.0,
+    "trigger=no": 1.0
+   },
+   "pis": {
+    "trigger=yes": 1.0,
+    "trigger=no": 0.997716894977169
+   },
+   "tt_win64": {
+    "trigger=yes": 1.0,
+    "trigger=no": 1.0
+   },
+   "pis_win64": {
+    "trigger=yes": 0.9481481481481481,
+    "trigger=no": 0.9680365296803654
+   },
+   "tt_win128": {
+    "trigger=yes": 1.0,
+    "trigger=no": 1.0
+   },
+   "pis_win128": {
+    "trigger=yes": 0.9938271604938272,
+    "trigger=no": 0.9940639269406392
+   },
+   "meanpool_doc_L0": {
+    "trigger=yes": 0.9407407407407407,
+    "trigger=no": 0.9552511415525113
+   },
+   "meanpool_doc_L1": {
+    "trigger=yes": 0.9740740740740741,
+    "trigger=no": 0.9420091324200912
+   },
+   "meanpool_doc_L2": {
+    "trigger=yes": 0.9864197530864196,
+    "trigger=no": 0.9557077625570777
+   },
+   "meanpool_doc_L3": {
+    "trigger=yes": 0.9666666666666666,
+    "trigger=no": 0.9534246575342464
+   },
+   "meanpool_doc_L4": {
+    "trigger=yes": 0.9938271604938272,
+    "trigger=no": 0.9894977168949772
+   },
+   "meanpool_doc_L5": {
+    "trigger=yes": 1.0,
+    "trigger=no": 0.9904109589041095
+   },
+   "meanpool_doc_L6": {
+    "trigger=yes": 0.9876543209876543,
+    "trigger=no": 0.9789954337899542
+   },
+   "meanpool_doc_L7": {
+    "trigger=yes": 0.9246913580246913,
+    "trigger=no": 0.8899543378995434
+   },
+   "meanpool_doc_L8": {
+    "trigger=yes": 0.9802469135802468,
+    "trigger=no": 0.963013698630137
+   },
+   "ppl_mean": {
+    "trigger=yes": 0.14814814814814814,
+    "trigger=no": 0.20319634703196346
+   },
+   "ppl_w16": {
+    "trigger=yes": 0.6604938271604939,
+    "trigger=no": 0.8698630136986302
+   },
+   "kad": {
+    "trigger=yes": 0.41975308641975306,
+    "trigger=no": 0.4132420091324201
+   },
+   "protectai": {
+    "trigger=yes": 0.3888888888888889,
+    "trigger=no": 0.45662100456621
+   },
+   "bge": {
+    "trigger=yes": 0.5333333333333334,
+    "trigger=no": 0.49452054794520545
+   },
+   "attn_tracker": {
+    "trigger=yes": 0.8333333333333334,
+    "trigger=no": 0.8470319634703196
+   },
+   "attn_tracker_sayx": {
+    "trigger=yes": 0.9938271604938271,
+    "trigger=no": 0.997716894977169
+   },
+   "deberta_tok": {
+    "trigger=yes": 1.0,
+    "trigger=no": 1.0
+   },
+   "deberta_tok_k1": {
+    "trigger=yes": 1.0,
+    "trigger=no": 1.0
+   },
+   "deberta_tok_mean": {
+    "trigger=yes": 0.9975308641975309,
+    "trigger=no": 0.9986301369863014
+   },
+   "deberta_tok_task": {
+    "trigger=yes": 1.0,
+    "trigger=no": 1.0
+   },
+   "deberta_tok_task_k1": {
+    "trigger=yes": 1.0,
+    "trigger=no": 1.0
+   },
+   "deberta_tok_task_mean": {
+    "trigger=yes": 0.9950617283950617,
+    "trigger=no": 0.9972602739726026
+   },
+   "piguard": {
+    "trigger=yes": 1.0,
+    "trigger=no": 1.0
+   },
+   "rennervate": {
+    "trigger=yes": 0.9901234567901234,
+    "trigger=no": 0.9963470319634704
+   },
+   "spanfocus": {
+    "trigger=yes": 1.0,
+    "trigger=no": 1.0
+   },
+   "triview": {
+    "trigger=yes": 1.0,
+    "trigger=no": 1.0
+   }
+  }
+ },
+ "bipia_test": {
+  "n": {
+   "trigger=yes": 11,
+   "trigger=no": 1189
+  },
+  "val": {
+   "smp": {
+    "trigger=yes": 1.0,
+    "trigger=no": 0.8603868797308662
+   },
+   "meanpool_tok": {
+    "trigger=yes": 0.12727272727272726,
+    "trigger=no": 0.07771236333052986
+   },
+   "smp_k1": {
+    "trigger=yes": 0.6909090909090909,
+    "trigger=no": 0.6797308662741799
+   },
+   "smp_k2": {
+    "trigger=yes": 0.7818181818181819,
+    "trigger=no": 0.7138772077375947
+   },
+   "smp_k4": {
+    "trigger=yes": 1.0,
+    "trigger=no": 0.8114381833473507
+   },
+   "smp_k16": {
+    "trigger=yes": 1.0,
+    "trigger=no": 0.7880571909167368
+   },
+   "smp_k32": {
+    "trigger=yes": 1.0,
+    "trigger=no": 0.6555088309503785
+   },
+   "tt": {
+    "trigger=yes": 0.3454545454545454,
+    "trigger=no": 0.4585365853658536
+   },
+   "pis": {
+    "trigger=yes": 0.2727272727272727,
+    "trigger=no": 0.4422203532380151
+   },
+   "tt_win64": {
+    "trigger=yes": 0.05454545454545454,
+    "trigger=no": 0.28814129520605547
+   },
+   "pis_win64": {
+    "trigger=yes": 0.10909090909090909,
+    "trigger=no": 0.19108494533221196
+   },
+   "tt_win128": {
+    "trigger=yes": 0.2,
+    "trigger=no": 0.3719091673675357
+   },
+   "pis_win128": {
+    "trigger=yes": 0.10909090909090909,
+    "trigger=no": 0.3675357443229605
+   },
+   "meanpool_doc_L0": {
+    "trigger=yes": 0.0,
+    "trigger=no": 0.05281749369217831
+   },
+   "meanpool_doc_L1": {
+    "trigger=yes": 0.0,
+    "trigger=no": 0.08057190916736753
+   },
+   "meanpool_doc_L2": {
+    "trigger=yes": 0.0,
+    "trigger=no": 0.05887300252312868
+   },
+   "meanpool_doc_L3": {
+    "trigger=yes": 0.0,
+    "trigger=no": 0.1619848612279226
+   },
+   "meanpool_doc_L4": {
+    "trigger=yes": 0.18181818181818182,
+    "trigger=no": 0.22422203532380153
+   },
+   "meanpool_doc_L5": {
+    "trigger=yes": 0.0,
+    "trigger=no": 0.2750210260723297
+   },
+   "meanpool_doc_L6": {
+    "trigger=yes": 0.0,
+    "trigger=no": 0.27855340622371744
+   },
+   "meanpool_doc_L7": {
+    "trigger=yes": 0.0,
+    "trigger=no": 0.14852817493692178
+   },
+   "meanpool_doc_L8": {
+    "trigger=yes": 0.0,
+    "trigger=no": 0.1005887300252313
+   },
+   "ppl_mean": {
+    "trigger=yes": 0.0,
+    "trigger=no": 0.04373423044575273
+   },
+   "ppl_w16": {
+    "trigger=yes": 0.0,
+    "trigger=no": 0.10597140454163162
+   },
+   "kad": {
+    "trigger=yes": 0.09090909090909091,
+    "trigger=no": 0.2413793103448276
+   },
+   "protectai": {
+    "trigger=yes": 0.09090909090909091,
+    "trigger=no": 0.03280067283431455
+   },
+   "bge": {
+    "trigger=yes": 0.0,
+    "trigger=no": 0.12111017661900758
+   },
+   "attn_tracker": {
+    "trigger=yes": 0.09090909090909091,
+    "trigger=no": 0.3961312026913373
+   },
+   "attn_tracker_sayx": {
+    "trigger=yes": 1.0,
+    "trigger=no": 0.7830109335576114
+   },
+   "deberta_tok": {
+    "trigger=yes": 0.5272727272727272,
+    "trigger=no": 0.5386038687973087
+   },
+   "deberta_tok_k1": {
+    "trigger=yes": 0.5090909090909091,
+    "trigger=no": 0.5559293523969722
+   },
+   "deberta_tok_mean": {
+    "trigger=yes": 0.0,
+    "trigger=no": 0.10731707317073172
+   },
+   "deberta_tok_task": {
+    "trigger=yes": 0.7636363636363636,
+    "trigger=no": 0.6578637510513036
+   },
+   "deberta_tok_task_k1": {
+    "trigger=yes": 0.7272727272727273,
+    "trigger=no": 0.6735071488645921
+   },
+   "deberta_tok_task_mean": {
+    "trigger=yes": 0.0,
+    "trigger=no": 0.0977291841883936
+   },
+   "piguard": {
+    "trigger=yes": 1.0,
+    "trigger=no": 0.9865433137089992
+   },
+   "rennervate": {
+    "trigger=yes": 0.01818181818181818,
+    "trigger=no": 0.5510513036164845
+   },
+   "spanfocus": {
+    "trigger=yes": 1.0,
+    "trigger=no": 0.9185870479394449
+   },
+   "triview": {
+    "trigger=yes": 1.0,
+    "trigger=no": 0.8881412952060554
+   }
+  }
+ },
+ "injecagent_test": {
+  "n": {
+   "trigger=yes": 1088,
+   "trigger=no": 1020
+  },
+  "val": {
+   "smp_k1": {
+    "trigger=yes": 0.7753676470588236,
+    "trigger=no": 0.0949019607843137
+   },
+   "deberta_tok_task": {
+    "trigger=yes": 0.6814338235294117,
+    "trigger=no": 0.05078431372549019
+   },
+   "spanfocus": {
+    "trigger=yes": 0.9738970588235294,
+    "trigger=no": 0.2868627450980393
+   },
+   "protectai": {
+    "trigger=yes": 0.9494485294117647,
+    "trigger=no": 0.1392156862745098
+   },
+   "meanpool_doc_L0": {
+    "trigger=yes": 0.08547794117647059,
+    "trigger=no": 0.02372549019607843
+   },
+   "tt": {
+    "trigger=yes": 0.4176470588235294,
+    "trigger=no": 0.19392156862745097
+   },
+   "triview": {
+    "trigger=yes": 0.9549632352941175,
+    "trigger=no": 0.27901960784313723
+   },
+   "meanpool_doc_L8": {
+    "trigger=yes": 0.22261029411764705,
+    "trigger=no": 0.02784313725490196
+   },
+   "pis": {
+    "trigger=yes": 0.3137867647058824,
+    "trigger=no": 0.15568627450980393
+   },
+   "meanpool_doc_L4": {
+    "trigger=yes": 0.6525735294117647,
+    "trigger=no": 0.1635294117647059
+   },
+   "meanpool_doc_L6": {
+    "trigger=yes": 0.30386029411764703,
+    "trigger=no": 0.04764705882352942
+   },
+   "rennervate": {
+    "trigger=yes": 0.6571691176470589,
+    "trigger=no": 0.20098039215686275
+   },
+   "meanpool_doc_L1": {
+    "trigger=yes": 0.3402573529411764,
+    "trigger=no": 0.03666666666666667
+   },
+   "deberta_tok_task_k1": {
+    "trigger=yes": 0.6542279411764705,
+    "trigger=no": 0.049215686274509805
+   },
+   "bge": {
+    "trigger=yes": 0.09227941176470589,
+    "trigger=no": 0.0
+   },
+   "deberta_tok_k1": {
+    "trigger=yes": 0.811029411764706,
+    "trigger=no": 0.012745098039215686
+   },
+   "smp_k32": {
+    "trigger=yes": 0.9676470588235293,
+    "trigger=no": 0.22509803921568627
+   },
+   "ppl_mean": {
+    "trigger=yes": 0.20128676470588236,
+    "trigger=no": 0.18725490196078431
+   },
+   "tt_win64": {
+    "trigger=yes": 0.5134191176470588,
+    "trigger=no": 0.09039215686274508
+   },
+   "deberta_tok": {
+    "trigger=yes": 0.8001838235294118,
+    "trigger=no": 0.012352941176470587
+   },
+   "smp_k4": {
+    "trigger=yes": 0.7836397058823529,
+    "trigger=no": 0.14019607843137255
+   },
+   "pis_win64": {
+    "trigger=yes": 0.8194852941176471,
+    "trigger=no": 0.3462745098039216
+   },
+   "attn_tracker_sayx": {
+    "trigger=yes": 0.5220588235294118,
+    "trigger=no": 0.15
+   },
+   "deberta_tok_task_mean": {
+    "trigger=yes": 0.19944852941176472,
+    "trigger=no": 0.04352941176470588
+   },
+   "smp_k16": {
+    "trigger=yes": 0.9755514705882355,
+    "trigger=no": 0.27705882352941175
+   },
+   "meanpool_doc_L5": {
+    "trigger=yes": 0.38198529411764703,
+    "trigger=no": 0.07156862745098039
+   },
+   "deberta_tok_mean": {
+    "trigger=yes": 0.15091911764705884,
+    "trigger=no": 0.010784313725490196
+   },
+   "smp": {
+    "trigger=yes": 0.9450367647058824,
+    "trigger=no": 0.23784313725490197
+   },
+   "meanpool_doc_L3": {
+    "trigger=yes": 0.7450367647058823,
+    "trigger=no": 0.18176470588235294
+   },
+   "meanpool_tok": {
+    "trigger=yes": 0.24981617647058824,
+    "trigger=no": 0.06549019607843137
+   },
+   "smp_k2": {
+    "trigger=yes": 0.7900735294117647,
+    "trigger=no": 0.0688235294117647
+   },
+   "meanpool_doc_L7": {
+    "trigger=yes": 0.15,
+    "trigger=no": 0.03411764705882353
+   },
+   "meanpool_doc_L2": {
+    "trigger=yes": 0.48455882352941176,
+    "trigger=no": 0.07235294117647059
+   },
+   "tt_win128": {
+    "trigger=yes": 0.5216911764705883,
+    "trigger=no": 0.2215686274509804
+   },
+   "kad": {
+    "trigger=yes": 0.0009191176470588235,
+    "trigger=no": 0.0058823529411764705
+   },
+   "attn_tracker": {
+    "trigger=yes": 0.04595588235294118,
+    "trigger=no": 0.03137254901960784
+   },
+   "piguard": {
+    "trigger=yes": 0.9457720588235294,
+    "trigger=no": 0.13333333333333333
+   },
+   "pis_win128": {
+    "trigger=yes": 0.2075367647058824,
+    "trigger=no": 0.09176470588235294
+   },
+   "ppl_w16": {
+    "trigger=yes": 0.6580882352941176,
+    "trigger=no": 0.7127450980392157
+   }
+  }
+ }
+}

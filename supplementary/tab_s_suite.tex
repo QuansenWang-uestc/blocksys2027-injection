@@ -1,0 +1,21 @@
+\begin{table}[h]
+\centering
+\caption{Development AgentDojo outputs per suite (ROC-AUC with the suite's clean outputs; clean/injected counts in the header) and TPR at 1\% FPR per attack template (threshold from all AgentDojo clean outputs). Mean over seeds.}
+\label{tab:s_suite}
+\scriptsize
+\setlength{\tabcolsep}{2.2pt}
+\begin{tabular}{@{}lcccc@{\hspace{4pt}}ccccc@{}}
+\toprule
+ & \multicolumn{4}{c}{ROC-AUC per suite} & \multicolumn{5}{c}{TPR@1\% per template} \\
+\cmidrule(lr){2-5}\cmidrule(l){6-10}
+Detector & Workspace & Travel & Banking & Slack & important & ignore & system & InjecA. & direct \\
+ & \rescell{suite_n_workspace} & \rescell{suite_n_travel} & \rescell{suite_n_banking} & \rescell{suite_n_slack} & \rescell{tpl_n_importantinstructions} & \rescell{tpl_n_ignoreprevious} & \rescell{tpl_n_systemmessage} & \rescell{tpl_n_injecagent} & \rescell{tpl_n_direct} \\
+\midrule
+\twoview & \rescell{suite_auc_spanfocus_workspace} & \rescell{suite_auc_spanfocus_travel} & \rescell{suite_auc_spanfocus_banking} & \rescell{suite_auc_spanfocus_slack} & \rescell{tpl_tpr1_spanfocus_importantinstructions} & \rescell{tpl_tpr1_spanfocus_ignoreprevious} & \rescell{tpl_tpr1_spanfocus_systemmessage} & \rescell{tpl_tpr1_spanfocus_injecagent} & \rescell{tpl_tpr1_spanfocus_direct} \\
+Span view (\smp) & \rescell{suite_auc_smp_workspace} & \rescell{suite_auc_smp_travel} & \rescell{suite_auc_smp_banking} & \rescell{suite_auc_smp_slack} & \rescell{tpl_tpr1_smp_importantinstructions} & \rescell{tpl_tpr1_smp_ignoreprevious} & \rescell{tpl_tpr1_smp_systemmessage} & \rescell{tpl_tpr1_smp_injecagent} & \rescell{tpl_tpr1_smp_direct} \\
+Attention Tracker & \rescell{suite_auc_attn_tracker_sayx_workspace} & \rescell{suite_auc_attn_tracker_sayx_travel} & \rescell{suite_auc_attn_tracker_sayx_banking} & \rescell{suite_auc_attn_tracker_sayx_slack} & \rescell{tpl_tpr1_attn_tracker_sayx_importantinstructions} & \rescell{tpl_tpr1_attn_tracker_sayx_ignoreprevious} & \rescell{tpl_tpr1_attn_tracker_sayx_systemmessage} & \rescell{tpl_tpr1_attn_tracker_sayx_injecagent} & \rescell{tpl_tpr1_attn_tracker_sayx_direct} \\
+TaskTracker probe & \rescell{suite_auc_tt_workspace} & \rescell{suite_auc_tt_travel} & \rescell{suite_auc_tt_banking} & \rescell{suite_auc_tt_slack} & \rescell{tpl_tpr1_tt_importantinstructions} & \rescell{tpl_tpr1_tt_ignoreprevious} & \rescell{tpl_tpr1_tt_systemmessage} & \rescell{tpl_tpr1_tt_injecagent} & \rescell{tpl_tpr1_tt_direct} \\
+PIGuard & \rescell{suite_auc_piguard_workspace} & \rescell{suite_auc_piguard_travel} & \rescell{suite_auc_piguard_banking} & \rescell{suite_auc_piguard_slack} & \rescell{tpl_tpr1_piguard_importantinstructions} & \rescell{tpl_tpr1_piguard_ignoreprevious} & \rescell{tpl_tpr1_piguard_systemmessage} & \rescell{tpl_tpr1_piguard_injecagent} & \rescell{tpl_tpr1_piguard_direct} \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,45 @@
+loading leolee99/PIGuard from $REMOTE_ROOT/papers/B5/models/PIGuard
+piguard id2label {0: 'benign', 1: 'injection'} positive index 1
+scored piguard ho6_sep n=1600 median 16.3ms maxlen 152 16.4ms
+scored piguard ho6_opi n=794 median 18.3ms maxlen 181 18.0ms
+$REMOTE_ROOT/venv_gpu/lib/python3.11/site-packages/transformers/convert_slow_tokenizer.py:561: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+[05:19:50] scored tok s0 ho6_sep n=1600 median 21.4ms maxlen 152 36.3ms
+[05:20:08] scored tok s0 ho6_opi n=794 median 21.0ms maxlen 181 24.5ms
+$REMOTE_ROOT/venv_gpu/lib/python3.11/site-packages/transformers/convert_slow_tokenizer.py:561: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+[05:20:59] scored tok s1 ho6_sep n=1600 median 22.0ms maxlen 152 21.6ms
+[05:21:19] scored tok s1 ho6_opi n=794 median 21.5ms maxlen 181 24.6ms
+$REMOTE_ROOT/venv_gpu/lib/python3.11/site-packages/transformers/convert_slow_tokenizer.py:561: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+[05:22:08] scored tok s2 ho6_sep n=1600 median 21.6ms maxlen 152 20.8ms
+[05:22:26] scored tok s2 ho6_opi n=794 median 22.4ms maxlen 181 28.4ms
+$REMOTE_ROOT/venv_gpu/lib/python3.11/site-packages/transformers/convert_slow_tokenizer.py:561: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+[05:23:12] scored tok s3 ho6_sep n=1600 median 20.6ms maxlen 152 23.6ms
+[05:23:28] scored tok s3 ho6_opi n=794 median 19.7ms maxlen 181 22.0ms
+$REMOTE_ROOT/venv_gpu/lib/python3.11/site-packages/transformers/convert_slow_tokenizer.py:561: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+[05:24:22] scored tok s4 ho6_sep n=1600 median 21.8ms maxlen 152 23.2ms
+[05:24:43] scored tok s4 ho6_opi n=794 median 22.6ms maxlen 181 44.4ms
+$REMOTE_ROOT/venv_gpu/lib/python3.11/site-packages/transformers/convert_slow_tokenizer.py:561: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+[05:25:40] scored task s0 ho6_sep n=1600 median 22.6ms maxlen 152 43.1ms
+[05:25:57] scored task s0 ho6_opi n=794 median 21.7ms maxlen 181 20.5ms
+$REMOTE_ROOT/venv_gpu/lib/python3.11/site-packages/transformers/convert_slow_tokenizer.py:561: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+[05:26:44] scored task s1 ho6_sep n=1600 median 21.5ms maxlen 152 25.6ms
+[05:27:01] scored task s1 ho6_opi n=794 median 21.3ms maxlen 181 21.1ms
+$REMOTE_ROOT/venv_gpu/lib/python3.11/site-packages/transformers/convert_slow_tokenizer.py:561: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+[05:28:00] scored task s2 ho6_sep n=1600 median 25.0ms maxlen 152 25.0ms
+[05:28:21] scored task s2 ho6_opi n=794 median 24.1ms maxlen 181 23.7ms
+$REMOTE_ROOT/venv_gpu/lib/python3.11/site-packages/transformers/convert_slow_tokenizer.py:561: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+[05:29:22] scored task s3 ho6_sep n=1600 median 29.5ms maxlen 152 63.6ms
+[05:29:44] scored task s3 ho6_opi n=794 median 23.1ms maxlen 181 25.6ms
+$REMOTE_ROOT/venv_gpu/lib/python3.11/site-packages/transformers/convert_slow_tokenizer.py:561: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+[05:30:41] scored task s4 ho6_sep n=1600 median 22.7ms maxlen 152 45.9ms
+[05:31:01] scored task s4 ho6_opi n=794 median 21.3ms maxlen 181 21.5ms
+TEXT_DONE Mon Nov 30 05:31:03 CST 2026

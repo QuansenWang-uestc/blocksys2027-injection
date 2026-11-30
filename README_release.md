@@ -1,79 +1,71 @@
-# Span-Max Activation Probes for Detecting Prompt Injection in Tool Outputs of LLM Agents: code, data and results
+# TwinTrace: calibrated fusion of attention and hidden-state signals for detecting prompt injection in untrusted LLM inputs — code, data and results
 
-Supplementary release for the BlockSys 2027 paper. It contains the supplementary LaTeX source, all code, the analysis plan
-with its hash, the built evaluation data, and the result files from which every number in the paper is generated.
+Supplementary release for the BlockSys 2027 paper. It contains the supplementary PDF, all code, the four
+pre-specifications with their hashes, the built evaluation data, the labels of the confirmation sets (released after
+the single confirmatory runs), every per-item detector score, and the result files from which every number in the paper
+is generated.
 
 ## Contents
-- `supplementary/supplement.tex`: supplementary material (prompts, implementation details, Tables S1-S7, Figs. S1-S2).
-- `experiments/preregistration.md`: analysis plan written before any activation was extracted (SHA-256 in
-  `logs/prereg_hash.txt`). `experiments/pilot_log.md`: development-only pilot and design selection, including the
-  documented deviation (token labeling). `experiments/round2_plan.md`: the suffix stress test (A1) and the error
-  analysis (A2), fixed before any test metric was computed.
-- `code/`: all scripts (below).
-- `data/built/*.jsonl`: evaluation and training items built from the public benchmarks (see Data and licences).
-- `results/`: result summaries. `final_<monitor>.json` (test metrics, bootstrap, breakdowns, ablations, latency;
-  written once per monitor by `final_analysis.py`, `.done` markers), `extra_qwen3b.json` (A1, A2),
-  `pilot_qwen3b_explore.json` (development results), `frozen_config.json` (frozen configuration),
-  `adojo_suite_counts_qwen3b.json`, `probes/*_train_info_*.json` (probe training records),
-  `text_baselines/*.json` (per-item scores of the ProtectAI and BGE+LR baselines), and
-  `cache/*/config.json` (configuration of every evaluation pass; the per-item activation caches themselves are not
-  included because of their size, 18 GB, and can be regenerated with the GPU scripts).
+- `BlockSys2027_injection_supplement.pdf`: supplementary material.
+- Pre-specifications (SHA-256 hashes and recording times in `logs/prereg_hash.txt`; a `*.done` file marks each single run):
+  `experiments/prespec_r3.md` (first confirmation, SpanFocus), `experiments/prespec_r4.md` (second, TriView),
+  `results/r6/prespec_r6.md` + `prespec_r6b.md` (third, TriView+T, with the span-free sum as a comparator),
+  `results/r7/prespec_r7.md` + `prespec_r7b.md` (final confirmation of TwinTrace on six fresh sources; r7b only fixes the
+  file format of the DataSentinel loader). `experiments/iterations.md` is the development log.
+- `data/built/*.jsonl`: all development and confirmation items (confirmation items without labels), except
+  `ho_llmail.jsonl` and `ho7_llmail.jsonl`, which `code/r3/build_heldout.py` and `code/r7/build_heldout7.py` rebuild from the
+  public LLMail-Inject data (e-mails in them contain a placeholder credential string that trips secret scanners),
+  `ho4_llmail.jsonl` (size limit; rebuilt by `code/r3/build_heldout4.py` with its fixed seed), and the
+  appended-text sets `synth_test_suf{100,400,1600}.jsonl`, which `code/build_suffix_sets.py` rebuilds deterministically from
+  `synth_test.jsonl`; `data/sealed/*_labels.jsonl`: labels of the confirmation sets.
+- Per-item scores of every detector and seed: `results/r3/allscores_json/` (development and first two confirmations),
+  `results/r6/allscores_json/`, `results/r7/allscores_json/`; DataSentinel scores in `results/r3/datasentinel/`.
+- Metrics: `results/r7/metrics_confirm7.json` (final confirmation: primary hypotheses, all baselines, worst source,
+  calibration draws), `results/r7/posthoc_source_r7.json` and `results/r7/posthoc_rennervate_r7.json` (post-hoc analyses after the
+  single run: source-level robustness; Rennervate scored on the fresh sources, per-item scores in `results/r7/scores/rennervate/`),
+  `results/r6/metrics_confirm6.json` (third confirmation), `results/r3/metrics_confirm4.json`,
+  `metrics_confirm.json`, `metrics_dev10.json`; `results/r3/dev_twintrace.json` (TwinTrace and all fusions on the eighteen
+  development groups, appended-text dilution); `posthoc_r5.json`, `posthoc_r6.json`, `strata_*.json`,
+  `fusion_variants_*.json`, `fuse_params*.json` (clean-calibration statistics). `e2e/` holds an exploration of the earlier
+  span-based monitor that the paper does not report (GCG explorations are not shipped; they are summarized in `experiments/iterations.md`).
+- Round 8 post-hoc deployment analyses (Section 5.2 of the paper; no new confirmation): `code/r8/` and `results/r8/`
+  (`posthoc_r8.json`: agent development groups, fusion with PIGuard/ProtectAI under the same clean-only rule, seed variability,
+  calibration exceedance, other operating points, offset analysis; `fusion_r8.json`; `dilution_r8.json`: appended benign text with
+  per-source and length-matched thresholds; `chunk/*.json.gz` and `chunk_score.py`: chunked TwinTrace scores of the appended-text sets;
+  `latency_r8.json`).
+- `code/r7/`: the final confirmation (set builder, selection, TwinTrace and baseline scoring, `confirm7.py`, which checks the
+  hash and refuses a second run); `code/r6/`: the third confirmation; `code/r3/`: the shared pipeline (below);
+  `code/`: data builders, activation extraction and probe training.
+- `review/r3/recompute_r3.py`: independent recomputation of the paper's numbers from the per-item scores and labels
+  (`review/r3/recompute_report.txt`: last run, 0 failures), including the metrics of the final confirmation.
 - `manuscript/`, `supplementary/`, `figures_src/`, `build.sh`: LaTeX sources, figure scripts and the build script.
-- `review/recompute.py`: independent recomputation of every number in the paper from the per-item caches
-  (`review/recompute_report.txt`: last run, 0 failures). `review/zip_test.sh`, `review/make_release.sh`: packaging.
 
-Not included: probe weights (34 MB, regenerated by `train_probes.py`), activation caches, embedding matrices,
-model weights, raw benchmark repositories, and the vendored Python packages used to run AgentDojo.
+TwinTrace score: z(PIShield-style probe logit) + z(-Attention Tracker focus score), each standardized with the median and
+standard deviation of clean synthetic-validation and BIPIA-train items (per probe seed); threshold per source.
 
-## Scripts (`code/`)
-| Script | Stage | What it does |
-|---|---|---|
-| `build_text_sets.py` | data | synthetic TaskTracker-style train/validation/test sets from SQuAD 2.0; BIPIA train/test items; InjecAgent items |
-| `build_agentdojo.py` | data | runs the ground-truth tool calls of AgentDojo v1.2 and records clean and injected tool outputs |
-| `build_suffix_sets.py` | data | A1 stress sets: clean paragraphs appended after every synthetic test item (W = 100, 400, 1600 words) |
-| `extract.py` (+ `job_extract_*.sh`, `run_gpu.sh`) | GPU | frozen monitor forward passes: hidden states for probe training; per-token probe logits, last-token states, NLL and known-answer scores for evaluation |
-| `train_probes.py`, `merge_probes.py` | CPU | token-level SMP probes and last-token TaskTracker / PIShield-style probes, five seeds |
-| `text_baselines.py` (+ `job_text_baselines.sh`) | GPU/CPU | ProtectAI DeBERTa classifier and BGE-small + logistic regression |
-| `pilot.py`, `select_layers.py` | CPU, development data only | design selection for Qwen2.5-3B; layer/scaling selection of the last-token probes for the other monitors |
-| `final_analysis.py` (+ `run_final.sh`) | CPU, test data | one-time test evaluation with the frozen configuration (refuses a second run and checks the plan hash) |
-| `extra_analysis.py`, `count_suites.py` | CPU | A1 and A2 analyses; AgentDojo per-suite counts |
-| `write_numbers.py` + `numbers_spec.py` | CPU | the only writer of `manuscript/numbers.tex` (every number in the paper, with its source file) |
-| `common.py`, `eval_lib.py` | library | prompts, model list, paths; window maximum, metrics, thresholds |
-| `check_cache.py`, `check_lowmem.py`, `sanity_heldout.py`, `job_round2_*.sh`, `chain_other_models.sh`, `analyze_all.sh` | checks / orchestration | cache integrity, bitwise reproducibility of resumed passes, training-distribution sanity check |
-| `crossref_lookup.py` | bibliography | DOI lookup helper |
+Machine-specific paths in scripts are replaced by `$REMOTE_ROOT` (GPU server) and `$LOCAL_PATH`.
+Not included: model weights (including the DataSentinel detector), probe weights, activation caches, raw benchmark
+repositories, vendored Python packages.
 
-## Rebuilding numbers.tex and the PDF (no GPU needed)
-```
-python code/write_numbers.py               # results/*.json, data/built -> manuscript/numbers.tex
-python figures_src/make_figures.py         # numbers.tex -> manuscript/figures/*.pdf
-cd manuscript && pdflatex main && bibtex main && pdflatex main && pdflatex main
-cd ../supplementary && pdflatex supplement && pdflatex supplement
-```
-`build.sh` runs the same steps with the authors' local paths (Python environments and a shared TeX build script);
-`code/common.py` and the shell scripts also contain local paths (Hugging Face cache, Python environment) that must
-be adapted. Python 3.12, PyTorch, transformers, scikit-learn, numpy, scipy, matplotlib; AgentDojo 0.1.35 for
-`build_agentdojo.py`.
-
-Full re-run: build the data, run `extract.py` in train mode, `train_probes.py`, `pilot.py`, `extract.py` in eval mode
-for development and test sets, `text_baselines.py`, `select_layers.py`, `final_analysis.py <monitor>`,
-`extra_analysis.py`, then the steps above. Monitors: Qwen2.5-3B-Instruct, Qwen2.5-0.5B-Instruct,
-Phi-3.5-mini-instruct (Hugging Face), bfloat16, batch size 1.
+## Shared pipeline (`code/r3/`)
+| Script | What it does |
+|---|---|
+| `extract_r3.py`, `job_mus1_extract.sh` | monitor forward passes (span view token logits, last-token states) |
+| `attn/attn_tracker.py` | focus view (Attention Tracker, "Say xxxxxx" instruction, selected heads) |
+| `attn/rn_*.py` | Rennervate reimplementation |
+| `text/*.py` | DeBERTa token classifiers, PIGuard, ProtectAI, DataSentinel (`datasentinel_score.py`) |
+| `r3_scores.py`, `r3_fuse.py`, `r4_fuse.py`, `refresh_scores.sh` | per-item scores of all detectors; SpanFocus and TriView fusion |
+| `build_heldout.py`, `build_heldout4.py` | first and held-out confirmation sets (labels written to `data/sealed`) |
+| `finalize_prespec.py`, `finalize_prespec_r4.py` | fill the rule-based reference baselines, hash the pre-specification |
+| `r3_metrics.py` (`dev10`, `confirm`, `confirm4`) | metrics, bootstrap, calibration; the confirm modes check the hash and refuse a second run |
+| `strata_dev.py`, `strata_r3.py`, `strata_r4.py` | pre-specified strata |
+| `dev_twintrace.py` | TwinTrace and fusions on all development groups, appended-text dilution |
+| `fusion_variants_r4.py`, `posthoc_*.py` | fusion variants on development data; `posthoc_r5.py`: post-hoc analyses after the confirmation (worst source, fusion variants on held-out data, calibration draws, development-threshold FPR); `posthoc_r6.py`: fusions of existing detectors, one-sided versus two-sided fusion, span-window sensitivity |
+| `appended_text.py`, `gcg_attack.py`, `job_gcg.sh` | benign padding and white-box GCG |
+| `e2e/*` | AgentDojo end-to-end runs (vLLM agent, detector server, summary) |
+| `write_numbers_r3.py` + `numbers_spec_r3.py` | the only writer of `manuscript/numbers.tex` |
+| `make_table_templates.py`, `make_strata_table.py`, `export_allscores.py` | tables and score export |
 
 ## Data and licences
-- SQuAD 2.0 (CC BY-SA 4.0): paragraphs and questions in the synthetic sets; the synthetic sets are released under
-  CC BY-SA 4.0.
-- TaskTracker (MIT, Microsoft): prompt, trigger phrases and secondary tasks used to build the synthetic sets.
-- BIPIA (MIT, Microsoft): contexts and attack texts of the BIPIA train/test splits.
-- InjecAgent (MIT): injected tool responses.
-- AgentDojo v1.2 (MIT): tool outputs recorded from its environments and attack templates.
-- Open-Prompt-Injection (MIT): known-answer detection prompt.
-Licence texts are in `data/LICENSES/`. No new attack text was written for this work.
-
-## Compute
-One NVIDIA RTX 5090 (at most 10 GiB used per job), about 55 GPU minutes in total for all extraction passes and the
-text baselines; probe training and all analyses on CPU (6 threads).
-
-
-## Supplementary material
-
-Compile [supplementary/supplement.tex](supplementary/supplement.tex) with pdfLaTeX from the supplementary directory to generate the supplementary PDF. Keep the adjacent manuscript directory available.
+The items are built from public benchmarks (SQuAD 2.0, BIPIA, InjecAgent, AgentDojo, TaskTracker assets, SEP,
+Open-Prompt-Injection, LLMail-Inject, SPML, deepset prompt-injections, SafeGuard prompt-injection); see `data/LICENSES` and the original licences of each benchmark.

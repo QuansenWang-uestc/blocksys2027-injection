@@ -1,0 +1,22 @@
+\begin{table}[h]
+\centering
+\caption{Provenance of the detectors. Released: the published model or detector, used unchanged. Reimplemented: our code after the official code or paper, run on our monitor. Trained by us: same recipe as the original method, but trained on our synthetic set, so not the original released detector.}
+\label{tab:s_prov}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}p{3.1cm}p{2.2cm}p{6.4cm}@{}}
+\toprule
+Detector & Provenance & Training data and check \\
+\midrule
+PIGuard, ProtectAI v2 & released & off the shelf; windows of 510 tokens \\
+DataSentinel & released & released detector and LoRA adapter, official prompt \\
+Attention Tracker (focus view) & reimplemented & training-free; heads by the official rule on 30 synthetic pairs. Check: the official code (commit d92bf08) on our monitor and heads gives focus scores with Pearson \res{oat_pear_syn} / \res{oat_pear_ad} to ours on \res{oat_n_syn} synthetic and \res{oat_n_ad} AgentDojo items; ROC-AUC \res{oat_aucoff_syn} vs \res{oat_aucours_syn} and \res{oat_aucoff_ad} vs \res{oat_aucours_ad} (official vs ours) \\
+Rennervate & reimplemented & official detector architecture, trained by us on our token labels \\
+PIShield-style probe (summary view) & trained by us & PIShield recipe (last-token linear probe), our synthetic set; the official PIShield detector was not evaluated \\
+TaskTracker probe & trained by us & TaskTracker recipe and assets, our synthetic set \\
+DeBERTa token classifiers, BGE & trained by us & our synthetic set and token labels \\
+Perplexity, known-answer detection & reimplemented & no training \\
+Prompt Guard~2 & not evaluated & gated model; access refused (HTTP 403) \\
+\bottomrule
+\end{tabular}
+\end{table}

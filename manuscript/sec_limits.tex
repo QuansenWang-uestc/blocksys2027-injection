@@ -1,21 +1,9 @@
-\section{Discussion}
-\label{sec:discussion}
-
-\paragraph{Deployment guidance.}
-Our results suggest four rules for using \smp\ as a monitor of tool outputs.
-First, calibrate the threshold per tool family on clean outputs, which are cheap to collect.
-Second, use a short window: 2 to 16 tokens reached \res{abl_k_short_min} to \res{abl_k_short_max} test macro ROC-AUC.
-Third, take the layer from development data: the development layer was also the best test layer (\res{abl_layer_smp_max}, other layers \res{abl_layer_other_min} to \res{abl_layer_other_max}).
-Fourth, treat a low score as weak evidence for plain requests that imitate the surrounding data, and combine \smp\ with a policy check on the requested action for high-impact tools~\cite{debenedetti2025camel}.
-
-\subsection{Limitations}
+\section{Limitations}
 \label{sec:limits}
-Our study has five main limitations.
-First, we only test the attacks contained in the public benchmarks.
-An adaptive attacker who knows the probe could optimize the injected text to lower the token logits.
-Proposition~\ref{prop:suffix} rules out one evasion strategy, appending text after the injection, but not this one.
-Second, our labels mark whether injected text is present, not whether the agent would follow it.
-Third, the AgentDojo tool outputs come from the ground-truth tool calls of each task, not from live agent runs, and the clean AgentDojo set is small (\res{n_adojo_clean} items).
-InjecAgent provides no clean tool responses, so we can only report its detection rate.
-Fourth, all probes are trained on one synthetic recipe, and all data are in English.
-Fifth, we test monitors with at most 3.8B parameters.
+\methodTT\ was chosen after its development results were known (Sect.~\ref{sec:setup}); four of the six fresh sources are new samples of development families, and the bootstrap treats the sources as fixed.
+The pre-specification hashes are self-recorded, not lodged with a public registry (timeline in the supplementary material).
+The final test contains no agent tool outputs, and on the agent groups of the development data span-based monitors are stronger (supplementary Table~S17). For direct prompts, the task is a fixed generic string, which we did not vary and which makes benign task prompts look like injections (SafeGuard).
+Calibration is per family and assumes exchangeable clean inputs (Remark~\ref{obs:conformal}). The threshold breaks under length drift, an attacker who can append benign text can force false alarms, a calibration set that contains undetected injections raises it, and a deployer of a multi-tool agent must decide what counts as one family.
+Our adaptive attacker is a random search that does not check attack success; gradient attacks on the open monitor remain untested.
+Because the weights are not fitted to attacks, a detector that carries no signal on a source adds noise to the sum, and \methodTT\ does not localize the injected tokens.
+All numbers use one monitor model (Qwen2.5-3B-Instruct), and the text is mostly English.

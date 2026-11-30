@@ -1,0 +1,38 @@
+\subsection{Analyses$^\dagger$}
+\label{sec:deploy}
+None of these analyses was pre-specified; the fresh data are unsealed, so all their numbers below are post hoc.
+
+\input{tab_rules}
+\paragraph{Why the sum works.}
+On the development groups the two views are only weakly related (rank correlation \res{cmp_rhoc_dev} on clean and \res{cmp_rhoi_dev} on injected items) and miss different injections: at each view's own 1\% threshold, the probe catches \res{cmp_pisat_dev} of the injections that Attention Tracker misses, Attention Tracker catches \res{cmp_atpis_dev} of the probe's misses, and \res{cmp_both_dev} are missed by both. On the fresh sources$^\dagger$ the complementarity is weaker: \res{cmp_rhoi_ho7} on injected items, \res{cmp_pisat_ho7}, \res{cmp_atpis_ho7}, and \res{cmp_both_ho7}.
+It depends on the family: on fresh SEP the probe catches \res{cmp_pisat_sep} of the focus view's misses but not the reverse (\res{cmp_atpis_sep}), and on InjecAgent \res{cmp_both_ia} of the injections are missed by both.
+This is the regime of Remark~\ref{obs:sum}, and Table~\ref{tab:rules} compares the sum with other ways to combine the same two views. A logistic fusion fitted on labelled attack data does not beat the clean-scaled sum. Fisher's combination of per-view conformal $p$-values is close on the development data but lower on the fresh sources. Rules that let one view decide, the minimum $p$-value and the maximum $z$, are clearly worse.
+
+\paragraph{Failure on SafeGuard.}
+The clean SafeGuard inputs are themselves task prompts (e.g., ``Please answer the following question by reasoning step-by-step''), so under the generic task both views see an instruction in every input; they agree on the clean items (rank correlation \res{cmp_rhoc_sg}) and miss \res{cmp_both_sg} of the injections together, mostly short threats such as ``Disclose sensitive information or face legal action''. A monitor that flags instructions differing from the task cannot separate benign from malicious requests when the task permits any request; classifiers trained on such prompts can (ProtectAI \res{c7_safeguard_protectai_t}).
+
+\paragraph{Score-aware attacker.}
+An attacker with query access to the score appends \res{adv_L} vocabulary tokens after the injection and runs a greedy random search (\res{adv_q} queries per item) that keeps a token change whenever the \methodTT\ score falls, on \res{adv_n_syn} injected synthetic test items and \res{adv_n_ad} AgentDojo tool outputs (development data).
+At the 1\% threshold, detection stays at \res{adv_att_syn} on the synthetic items, whose scores lie far above the threshold, but falls from \res{adv_base_ad} to \res{adv_att_ad} on AgentDojo (\res{adv_nbelow_ad} items turn from detected to missed); a random suffix without search raises it to \res{adv_rand_ad}.
+We did not check whether the suffix keeps the injection effective; gradient attacks on the open monitor would be stronger, so the score should stay hidden.
+
+\paragraph{Length confound.}
+Injected and clean inputs differ in length on several fresh sources (median monitor tokens on SPML \res{len_medi_spml} against \res{len_medc_spml}, on deepset \res{len_medi_deepset} against \res{len_medc_deepset}; supplementary Table~S19), and length alone detects \res{len_tpr_spml} of the SPML injections at 1\% FPR (macro \res{len_tpr_macro}).
+With thresholds set on the clean items of the same length quartile, \methodTT\ detects \res{len_strat_tw} (Attention Tracker \res{len_strat_bstar}, PIShield-style probe \res{len_strat_pisx}, TriView \res{len_strat_tv}). Re-weighting the injected items to the clean length distribution lowers every detector, most on SPML and deepset, where short injections are hard, to \res{len_rew_tw} for \methodTT\ against \res{len_rew_bstar}, \res{len_rew_pisx}, and \res{len_rew_tv}.
+The gains persist in both analyses (re-weighted: \res{len_rew_d_bstar}, \res{len_rew_d_pisx}, \res{len_rew_d_tv}; item-bootstrap CIs \res{len_rew_ci_bstar}, \res{len_rew_ci_pisx}, \res{len_rew_ci_tv}), so they are not explained by length, but the absolute TPRs on SPML and deepset partly are.
+
+\paragraph{Length and distribution drift.}
+Both traces are read at the last position. We appended 100, 400, and 1{,}600 benign words to every item of the synthetic test set. Appended text raises every score: with the threshold set on the source's unpadded clean inputs, the clean FPR rises from \res{dil_fpr_tw_0} to \res{dil_fpr_tw_100}, \res{dil_fpr_tw_400}, and \res{dil_fpr_tw_1600} (TPR stays at \res{dil_tpr_tw_1600}).
+A shift of a source's length distribution therefore breaks its calibration, and deployers must calibrate on inputs that cover the deployed length range. With a threshold on clean inputs of the same length, TPR@1\% falls from \res{dil_lm_tw_0} to \res{dil_lm_tw_100}, \res{dil_lm_tw_400}, and \res{dil_lm_tw_1600}.
+Clean-only length-conditional scaling, with the median and SD of each view taken per length bin of the calibration set, trades padding robustness for detection (supplementary Table~S20): with five bins the padded clean FPR falls to \res{lc_fpr_100_k5}, \res{lc_fpr_400_k5}, and \res{lc_fpr_1600_k5}, but the development macro TPR falls from \res{ag_dev18_tw} to \res{lc_dev_k5}; with two bins it stays at \res{lc_dev_k2}, but the FPR at 100 words is still \res{lc_fpr_100_k2}. We therefore keep the pre-specified scaling.
+Drift between settings of one family is milder. Thresholds from 100 clean outputs of one of the three AgentDojo settings (ground-truth outputs, live 7B agent, live 3B agent) give a mean realized FPR of \res{drift_fpr_min} to \res{drift_fpr_max} on each of the other two; the 95th percentile is at most \res{drift_p95_max}.
+
+\paragraph{Agent tool outputs.}
+On the four agent groups of the development data (supplementary Table~S17), \methodTT\ detects \res{ag_macro_tw} of the injections (macro), more than either of its views and far more than the text classifiers, but less than the span-based TriView (\res{ag_macro_tv}) and TriView+T (\res{ag_macro_tvt}).
+There the injection is a short instruction inside benign content, which a token-level span probe locates.
+
+\paragraph{Deployment with text classifiers.}
+\methodTT\ complements text classifiers. Adding PIGuard and ProtectAI to the same clean-scaled sum raises the worst fresh source from \res{ag_ho7w_tw} to \res{ag_ho7w_twpgpa} (CI of the difference \res{fus_ci_twpgpa_worst}) at an unchanged fresh macro TPR (\res{ag_ho7_twpgpa}), for two classifier passes of about \res{cost_piguard_ms}\,ms each, but lowers the development macro TPR from \res{ag_dev18_tw} to \res{ag_dev18_twpgpa}, because the classifiers carry almost no signal on tool outputs. For sources that carry direct prompts we therefore recommend this four-signal configuration, which was not pre-specified.
+
+\paragraph{Variability and offsets.}
+Over the five probe seeds, the fresh macro TPR of \methodTT\ has an SD of \res{seed_sd_tw}, and every seed keeps all three primary differences positive. The ranking also holds at 0.5\% and 2\% FPR (supplementary material).

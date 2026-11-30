@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\caption{White-box GCG against each detector (20 inserted tokens, 60 steps, 30 development injections). Share of attacked items whose score ends at or below the development threshold, with Wilson 95\% intervals.}
+\label{tab:gcg}
+\scriptsize
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Detector attacked & Suffix (after injection) & Prefix (before injection) \\
+\midrule
+\ifcsname res@gcg_evade_triview_suffix\endcsname \method & \rescell{gcg_evade_triview_suffix}\% \rescell{gcg_ci_triview_suffix} & \rescell{gcg_evade_triview_prefix}\% \rescell{gcg_ci_triview_prefix} \\ \fi
+\ifcsname res@gcg_evade_spanfocus_suffix\endcsname \twoview\ (span + focus) & \rescell{gcg_evade_spanfocus_suffix}\% \rescell{gcg_ci_spanfocus_suffix} & \rescell{gcg_evade_spanfocus_prefix}\% \rescell{gcg_ci_spanfocus_prefix} \\ \fi
+\ifcsname res@gcg_evade_smp_suffix\endcsname \smp\ (span view) & \rescell{gcg_evade_smp_suffix}\% \rescell{gcg_ci_smp_suffix} & \rescell{gcg_evade_smp_prefix}\% \rescell{gcg_ci_smp_prefix} \\ \fi
+\ifcsname res@gcg_evade_tt_suffix\endcsname TaskTracker probe & \rescell{gcg_evade_tt_suffix}\% \rescell{gcg_ci_tt_suffix} & \rescell{gcg_evade_tt_prefix}\% \rescell{gcg_ci_tt_prefix} \\ \fi
+\bottomrule
+\end{tabular}
+\end{table}

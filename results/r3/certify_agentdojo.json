@@ -1,0 +1,32 @@
+{
+ "0": {
+  "n": 0,
+  "thr_dev": 5.9225159587297345,
+  "certified": NaN,
+  "span_max_inside": NaN
+ },
+ "1": {
+  "n": 0,
+  "thr_dev": 6.0248560515383875,
+  "certified": NaN,
+  "span_max_inside": NaN
+ },
+ "2": {
+  "n": 0,
+  "thr_dev": 5.600233206153504,
+  "certified": NaN,
+  "span_max_inside": NaN
+ },
+ "3": {
+  "n": 0,
+  "thr_dev": 5.9136348206617715,
+  "certified": NaN,
+  "span_max_inside": NaN
+ },
+ "4": {
+  "n": 0,
+  "thr_dev": 5.585049138114634,
+  "certified": NaN,
+  "span_max_inside": NaN
+ }
+}

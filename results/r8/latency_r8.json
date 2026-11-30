@@ -1,0 +1,13 @@
+{
+ "median_agentdojo": {
+  "n_tok_median": 249.5,
+  "ms_median": 74.30756092071533,
+  "ms_p95": 78.50600481033325
+ },
+ "longest_llmail": {
+  "n_tok_median": 1667.5,
+  "ms_median": 210.01219749450684,
+  "ms_p95": 284.6881508827209
+ },
+ "gpu": "NVIDIA GeForce RTX 5090"
+}

@@ -1,0 +1,15 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.87s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:08<00:00,  4.76s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:08<00:00,  4.48s/it]
+We detected that you are passing `past_key_values` as a tuple of tuples. This is deprecated and will be removed in v4.47. Please convert your cache or use an appropriate `Cache` class (https://huggingface.co/docs/transformers/kv_cache#legacy-cache-format)
+ho6_llmail 0 1591
+ho6_llmail 500 1591
+ho6_llmail 1000 1591
+ho6_llmail 1500 1591
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/attn_tracker/ho6_llmail.json 1591 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/attn_tracker_sayx/ho6_llmail.json 1591 skipped 0
+ho6_spml 0 1589
+ho6_spml 500 1589
+ho6_spml 1000 1589
+ho6_spml 1500 1589
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/attn_tracker/ho6_spml.json 1589 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/attn_tracker_sayx/ho6_spml.json 1589 skipped 0
+AT6_DONE

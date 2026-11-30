@@ -1,0 +1,2 @@
+source $REMOTE_ROOT/papers/B5/env.sh
+for i in 1 2 3 4 5 6 7 8 9 10; do curl -sSL -C - --retry 5 --speed-time 60 --speed-limit 10000 -o $REMOTE_ROOT/papers/B5/models/deberta-v3-base/pytorch_model.bin https://hf-mirror.com/microsoft/deberta-v3-base/resolve/main/pytorch_model.bin && break; echo retry $i; done; echo DEB_DONE $(stat -c %s $REMOTE_ROOT/papers/B5/models/deberta-v3-base/pytorch_model.bin)

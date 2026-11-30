@@ -10,8 +10,9 @@ from transformers import AutoTokenizer, AutoModelForSequenceClassification, Auto
 from sklearn.linear_model import LogisticRegression
 
 OUT = ROOT / 'results/text_baselines'; OUT.mkdir(parents=True, exist_ok=True)
-SETS = ['synth_train', 'synth_val', 'bipia_dev', 'synth_test', 'bipia_test', 'agentdojo', 'injecagent_test']
-torch.set_num_threads(3)
+SETS = ['synth_train', 'synth_val', 'bipia_dev', 'synth_test', 'bipia_test', 'agentdojo', 'injecagent_test'] + \
+    [x for x in os.environ.get('EXTRA_SETS', '').split(',') if x]   # round 3: held-out sets (scores only)
+torch.set_num_threads(int(os.environ.get("TB_THREADS", 3)))
 DEV = 'cuda' if torch.cuda.is_available() else 'cpu'
 if DEV == 'cuda':
     torch.cuda.set_per_process_memory_fraction(0.30)

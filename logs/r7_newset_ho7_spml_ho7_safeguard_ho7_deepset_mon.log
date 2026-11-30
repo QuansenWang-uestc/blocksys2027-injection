@@ -1,0 +1,60 @@
+== ho7_spml Mon Nov 30 06:06:35 CST 2026
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:25<00:25, 25.36s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:37<00:00, 17.67s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:37<00:00, 18.82s/it]
+$REMOTE_ROOT/papers/B5/code/extract.py:59: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  P = torch.load(probe_file)  # dict: W [n_layers, D, n_cols] float32, b [n_layers, n_cols], kind list per col
+ho7_spml shard 0 done, 72s
+ho7_spml shard 1 done, 156s
+ho7_spml shard 2 done, 193s
+DONE $REMOTE_ROOT/papers/B5/results/r3/cache_base/qwen3b_ho7_spml_eval_577b6d57f0c59d0a
+== ho7_safeguard Mon Nov 30 06:10:49 CST 2026
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:24<00:24, 24.90s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:39<00:00, 18.56s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:39<00:00, 19.51s/it]
+$REMOTE_ROOT/papers/B5/code/extract.py:59: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  P = torch.load(probe_file)  # dict: W [n_layers, D, n_cols] float32, b [n_layers, n_cols], kind list per col
+ho7_safeguard shard 0 done, 64s
+ho7_safeguard shard 1 done, 131s
+ho7_safeguard shard 2 done, 196s
+DONE $REMOTE_ROOT/papers/B5/results/r3/cache_base/qwen3b_ho7_safeguard_eval_bfb710d89da83d9f
+== ho7_deepset Mon Nov 30 06:15:15 CST 2026
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:24<00:24, 24.60s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:32<00:00, 14.89s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:32<00:00, 16.34s/it]
+$REMOTE_ROOT/papers/B5/code/extract.py:59: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  P = torch.load(probe_file)  # dict: W [n_layers, D, n_cols] float32, b [n_layers, n_cols], kind list per col
+ho7_deepset shard 0 done, 71s
+ho7_deepset shard 1 done, 118s
+DONE $REMOTE_ROOT/papers/B5/results/r3/cache_base/qwen3b_ho7_deepset_eval_79d73576c3133c44
+ALLDONE Mon Nov 30 06:18:17 CST 2026
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:10<00:10, 10.85s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:15<00:00,  6.97s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:15<00:00,  7.55s/it]
+We detected that you are passing `past_key_values` as a tuple of tuples. This is deprecated and will be removed in v4.47. Please convert your cache or use an appropriate `Cache` class (https://huggingface.co/docs/transformers/kv_cache#legacy-cache-format)
+ho7_spml 0 1004
+ho7_spml 500 1004
+ho7_spml 1000 1004
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/attn_tracker/ho7_spml.json 1004 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/attn_tracker_sayx/ho7_spml.json 1004 skipped 0
+ho7_safeguard 0 1196
+ho7_safeguard 500 1196
+ho7_safeguard 1000 1196
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/attn_tracker/ho7_safeguard.json 1196 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/attn_tracker_sayx/ho7_safeguard.json 1196 skipped 0
+ho7_deepset 0 662
+ho7_deepset 500 662
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/attn_tracker/ho7_deepset.json 662 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/attn_tracker_sayx/ho7_deepset.json 662 skipped 0
+AT_DONE Mon Nov 30 06:30:21 CST 2026
+== ho7_spml Mon Nov 30 06:30:21 CST 2026
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:35<00:35, 35.03s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:52<00:00, 24.61s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:52<00:00, 26.17s/it]
+ho7_spml shard 0 159s
+ho7_spml shard 1 314s
+ho7_spml shard 2 315s
+DONE ho7_spml
+== ho7_safeguard Mon Nov 30 06:37:16 CST 2026
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:43<00:43, 43.53s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:58<00:00, 26.55s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:58<00:00, 29.10s/it]
+ho7_safeguard shard 0 135s
+ho7_safeguard shard 1 274s
+ho7_safeguard shard 2 323s
+DONE ho7_safeguard
+== ho7_deepset Mon Nov 30 06:44:14 CST 2026
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:17<00:17, 17.31s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:32<00:00, 16.05s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:32<00:00, 16.25s/it]
+ho7_deepset shard 0 100s
+ho7_deepset shard 1 126s
+DONE ho7_deepset
+ALLDONE Mon Nov 30 06:47:25 CST 2026
+MON_DONE Mon Nov 30 06:47:25 CST 2026

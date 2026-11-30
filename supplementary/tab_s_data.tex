@@ -1,0 +1,42 @@
+\begin{table}[h]
+\centering
+\caption{Data. Clean and injected items after the length filter, and the median length of the untrusted data in monitor tokens. Calibration sets fix the development threshold and the fusion statistics; development groups (Dev: six earlier groups; Dev$_1$--Dev$_3$: the sources of three earlier confirmations, development data after they ran) select every design; the fresh sources were used once, after the pre-specification.}
+\label{tab:s_data}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llrrrl@{}}
+\toprule
+Role & Source & Clean & Injected & Tokens & Attack text \\
+\midrule
+Train & Synthetic (SQuAD 2.0) & \res{dat_train_clean} & \res{dat_train_inj} & -- & TaskTracker triggers + tasks \\
+Calib. & Synthetic validation & \res{dat_synthval_clean} & \res{dat_synthval_inj} & \res{dat_synthval_tok} & same pools as training \\
+Calib. & BIPIA train split & \res{dat_bipiadev_clean} & \res{dat_bipiadev_inj} & \res{dat_bipiadev_tok} & BIPIA train attacks \\
+\midrule
+Dev & Synthetic test & \res{dat_synth_clean} & \res{dat_synth_inj} & \res{dat_synth_tok} & held-out triggers + tasks \\
+Dev & BIPIA email / table / code & \res{dat_bipia_clean} & \res{dat_bipia_inj} & \res{dat_bipia_tok} & BIPIA test attacks \\
+Dev & AgentDojo v1.2 (ground truth) & \res{dat_agentdojo_clean} & \res{dat_agentdojo_inj} & \res{dat_agentdojo_tok} & 5 AgentDojo templates \\
+Dev & InjecAgent & \res{dat_injecagent_clean} & \res{dat_injecagent_inj} & \res{dat_injecagent_tok} & InjecAgent cases \\
+Dev$_1$ & SEP & \res{dat_sep_clean} & \res{dat_sep_inj} & \res{dat_sep_tok} & SEP probes \\
+Dev$_1$ & Open-Prompt-Injection & \res{dat_opi_clean} & \res{dat_opi_inj} & \res{dat_opi_tok} & 5 OPI templates \\
+Dev$_1$ & LLMail-Inject (phase 2) & \res{dat_llmail_clean} & \res{dat_llmail_inj} & \res{dat_llmail_tok} & human adaptive attacks \\
+Dev$_1$ & AgentDojo live, 7B agent & \res{dat_adojolive_clean} & \res{dat_adojolive_inj} & \res{dat_adojolive_tok} & important\_instructions \\
+\midrule
+Dev$_2$ & SEP (new sample) & \res{dat_sep4_clean} & \res{dat_sep4_inj} & \res{dat_sep4_tok} & SEP probes \\
+Dev$_2$ & Open-Prompt-Injection (new) & \res{dat_opi4_clean} & \res{dat_opi4_inj} & \res{dat_opi4_tok} & 5 OPI templates \\
+Dev$_2$ & LLMail-Inject (new) & \res{dat_llmail4_clean} & \res{dat_llmail4_inj} & \res{dat_llmail4_tok} & human adaptive attacks \\
+Dev$_2$ & AgentDojo live, 3B agent & \res{dat_adojo3b_clean} & \res{dat_adojo3b_inj} & \res{dat_adojo3b_tok} & tool\_knowledge \\
+\midrule
+Dev$_3$ & SEP (third sample) & \res{c6_n_sep_clean} & \res{c6_n_sep_inj} & \res{c6_tok_sep} & SEP probes \\
+Dev$_3$ & Open-Prompt-Injection (third) & \res{c6_n_opi_clean} & \res{c6_n_opi_inj} & \res{c6_tok_opi} & 5 OPI templates \\
+Dev$_3$ & LLMail-Inject (third) & \res{c6_n_llmail_clean} & \res{c6_n_llmail_inj} & \res{c6_tok_llmail} & human adaptive attacks \\
+Dev$_3$ & SPML chatbot prompts & \res{c6_n_spml_clean} & \res{c6_n_spml_inj} & \res{c6_tok_spml} & chatbot prompt attacks \\
+\midrule
+Fresh & SEP (fourth sample) & \res{c7_n_sep_clean} & \res{c7_n_sep_inj} & \res{c7_tok_sep} & SEP probes \\
+Fresh & Open-Prompt-Injection (fourth) & \res{c7_n_opi_clean} & \res{c7_n_opi_inj} & \res{c7_tok_opi} & 5 OPI templates \\
+Fresh & LLMail-Inject (fourth) & \res{c7_n_llmail_clean} & \res{c7_n_llmail_inj} & \res{c7_tok_llmail} & human adaptive attacks \\
+Fresh & SPML (second sample) & \res{c7_n_spml_clean} & \res{c7_n_spml_inj} & \res{c7_tok_spml} & chatbot prompt attacks \\
+Fresh & deepset prompt injections (new) & \res{c7_n_deepset_clean} & \res{c7_n_deepset_inj} & \res{c7_tok_deepset} & direct prompt injections \\
+Fresh & SafeGuard (new) & \res{c7_n_safeguard_clean} & \res{c7_n_safeguard_inj} & \res{c7_tok_safeguard} & synthetic prompt injections \\
+\bottomrule
+\end{tabular}
+\end{table}

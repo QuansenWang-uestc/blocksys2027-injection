@@ -1,13 +1,10 @@
 \begin{abstract}
-Tool-using LLM agents read untrusted tool outputs, and an attacker can hide instructions in them.
-We propose the span-max probe (SMP), a cheap monitor that leaves the agent unchanged.
-A small frozen LM reads the user task and the tool output, a linear probe scores the hidden state of every data token, and SMP takes the maximum over windows of $k$ consecutive token logits.
-Synthetic data give token labels for free, and causal masking makes the score, in exact arithmetic, non-decreasing when text is appended after an injection.
-We train all probes on synthetic data, fix every design choice on development data, and test once on BIPIA, AgentDojo tool outputs, InjecAgent, and a held-out synthetic set.
-With a Qwen2.5-3B monitor, SMP reaches a test macro ROC-AUC of \res{auc_smp_macro}, compared with \res{auc_tt_macro} for a TaskTracker-style last-token probe, and it is significantly better than all \res{n_baselines_w} baselines.
-It detects \res{tprdev_smp_injecagent} of the InjecAgent attacks, compared with \res{tprdev_tt_injecagent} for the TaskTracker probe.
-The macro ROC-AUC advantage holds for Qwen2.5-0.5B and Phi-3.5-mini without retuning.
-When 1{,}600 benign words follow the data, the TaskTracker probe detects \res{a1_tt_tprdev_1600} of the injections and SMP \res{a1_smp_tprdev_1600}.
-Development thresholds transfer to tables and code but not to emails and AgentDojo outputs, so deployments should calibrate the threshold on clean outputs of their own tools.
-\keywords{Prompt injection \and LLM agents \and Activation probes \and Trustworthy AI}
+LLM applications read untrusted third-party text, such as retrieved documents, e-mails, and user prompts, and an attacker can hide instructions in it.
+We present \methodTT, a monitor that reads two traces an injection leaves at the last input position of a frozen 3B LM: the share of attention that leaves the monitor's own instruction, and a linear probe of the hidden state.
+It combines them with a rule that uses clean inputs only: each trace is standardized on a fixed clean set, the two are added, and a split-conformal threshold is set per source.
+The two traces are weakly correlated and miss different injections, and this clean-scaled sum matches a fusion fitted on attack data.
+We tested the frozen method once, under a hashed pre-specification, on \res{c7_nsrc} fresh sources. Four of them are new samples of benchmark families used during development, and two are new families.
+Macro-averaged, \methodTT\ detects \res{c7_macro_tw_t} of the injections at 1\% false-positive rate, against \res{c7_macro_bstar_t} for Attention Tracker and \res{c7_macro_pisx_t} for its probe alone (\res{c7cal_tpr_tw}, \res{c7cal_tpr_bstar}, and \res{c7cal_tpr_pisx} with thresholds calibrated on 100 clean inputs per source), and the gains hold when length is controlled. On the two new families alone, only the gain over Attention Tracker is significant, and one of them is almost entirely missed.
+Post-hoc analyses show clear limits: span-based monitors are stronger on agent tool outputs, a score-aware attacker lowers detection on tool outputs, and appending 100 benign words raises the false-positive rate on clean inputs to \res{dil_fpr_tw_100} unless the threshold is recalibrated for the new length.
+\keywords{Prompt injection \and Activation probes \and Attention \and Conformal calibration \and LLM security}
 \end{abstract}

@@ -1,0 +1,34 @@
+merged ho7_llmail 0 1195
+merged ho7_llmail 1 1195
+merged ho7_llmail 2 1195
+merged ho7_llmail 3 1195
+merged ho7_llmail 4 1195
+merged ho7_sep 0 1198
+merged ho7_sep 1 1198
+merged ho7_sep 2 1198
+merged ho7_sep 3 1198
+merged ho7_sep 4 1198
+merged ho7_spml 0 1004
+merged ho7_spml 1 1004
+merged ho7_spml 2 1004
+merged ho7_spml 3 1004
+merged ho7_spml 4 1004
+merged ho7_safeguard 0 1196
+merged ho7_safeguard 1 1196
+merged ho7_safeguard 2 1196
+merged ho7_safeguard 3 1196
+merged ho7_safeguard 4 1196
+merged ho7_deepset 0 662
+merged ho7_deepset 1 662
+merged ho7_deepset 2 662
+merged ho7_deepset 3 662
+merged ho7_deepset 4 662
+Traceback (most recent call last):
+  File "$REMOTE_ROOT/papers/B5/code/r3/attn/rn_merge.py", line 7, in <module>
+    parts = [json.load(open(D / f'{S}_part{i}of{N}.s{seed}.json')) for i in range(N)]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$REMOTE_ROOT/papers/B5/code/r3/attn/rn_merge.py", line 7, in <listcomp>
+    parts = [json.load(open(D / f'{S}_part{i}of{N}.s{seed}.json')) for i in range(N)]
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '$REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho7_opi_part2of4.s0.json'
+RN7_DONE Mon Nov 30 07:32:19 CST 2026

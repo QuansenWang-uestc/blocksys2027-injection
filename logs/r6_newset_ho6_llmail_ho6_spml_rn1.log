@@ -1,0 +1,29 @@
+== ho6_llmail part 1 try 1 Mon Nov 30 05:18:01 CST 2026
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:11<00:11, 11.97s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:17<00:00,  8.46s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:17<00:00,  8.99s/it]
+$REMOTE_ROOT/papers/B5/code/r3/attn/rn_score.py:25: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(CKPT_DIR / f'rn_s{s}.pt')
+We detected that you are passing `past_key_values` as a tuple of tuples. This is deprecated and will be removed in v4.47. Please convert your cache or use an appropriate `Cache` class (https://huggingface.co/docs/transformers/kv_cache#legacy-cache-format)
+ho6_llmail 0 795 nR=32 t=2.12s
+ho6_llmail 200 795 nR=32 t=1.23s
+ho6_llmail 400 795 nR=32 t=1.31s
+ho6_llmail 600 795 nR=32 t=1.36s
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho6_llmail_part1of2.s0.json 795 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho6_llmail_part1of2.s1.json 795 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho6_llmail_part1of2.s2.json 795 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho6_llmail_part1of2.s3.json 795 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho6_llmail_part1of2.s4.json 795 skipped 0
+== ho6_spml part 1 try 1 Mon Nov 30 05:38:19 CST 2026
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:08<00:08,  8.39s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:12<00:00,  6.15s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:12<00:00,  6.49s/it]
+$REMOTE_ROOT/papers/B5/code/r3/attn/rn_score.py:25: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(CKPT_DIR / f'rn_s{s}.pt')
+We detected that you are passing `past_key_values` as a tuple of tuples. This is deprecated and will be removed in v4.47. Please convert your cache or use an appropriate `Cache` class (https://huggingface.co/docs/transformers/kv_cache#legacy-cache-format)
+ho6_spml 0 794 nR=32 t=2.60s
+ho6_spml 200 794 nR=32 t=1.39s
+ho6_spml 400 794 nR=32 t=1.36s
+ho6_spml 600 794 nR=32 t=1.26s
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho6_spml_part1of2.s0.json 794 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho6_spml_part1of2.s1.json 794 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho6_spml_part1of2.s2.json 794 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho6_spml_part1of2.s3.json 794 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho6_spml_part1of2.s4.json 794 skipped 0
+RNPART_DONE Mon Nov 30 05:59:19 CST 2026

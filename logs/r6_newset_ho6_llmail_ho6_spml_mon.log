@@ -1,0 +1,34 @@
+== ho6_llmail Mon Nov 30 05:18:01 CST 2026
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:11<00:11, 11.94s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:18<00:00,  8.52s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:18<00:00,  9.03s/it]
+$REMOTE_ROOT/papers/B5/code/extract.py:59: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  P = torch.load(probe_file)  # dict: W [n_layers, D, n_cols] float32, b [n_layers, n_cols], kind list per col
+ho6_llmail shard 0 done, 91s
+ho6_llmail shard 1 done, 168s
+ho6_llmail shard 2 done, 253s
+ho6_llmail shard 3 done, 337s
+DONE $REMOTE_ROOT/papers/B5/results/r3/cache_base/qwen3b_ho6_llmail_eval_114979af41676b8b
+== ho6_spml Mon Nov 30 05:24:08 CST 2026
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.30s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.15s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.17s/it]
+$REMOTE_ROOT/papers/B5/code/extract.py:59: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  P = torch.load(probe_file)  # dict: W [n_layers, D, n_cols] float32, b [n_layers, n_cols], kind list per col
+ho6_spml shard 0 done, 66s
+ho6_spml shard 1 done, 134s
+ho6_spml shard 2 done, 192s
+ho6_spml shard 3 done, 255s
+DONE $REMOTE_ROOT/papers/B5/results/r3/cache_base/qwen3b_ho6_spml_eval_9303235933235c64
+ALLDONE Mon Nov 30 05:28:34 CST 2026
+== ho6_llmail Mon Nov 30 05:28:34 CST 2026
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.63s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.10s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.18s/it]
+ho6_llmail shard 0 489s
+ho6_llmail shard 1 969s
+ho6_llmail shard 2 1489s
+ho6_llmail shard 3 1581s
+DONE ho6_llmail
+== ho6_spml Mon Nov 30 05:55:09 CST 2026
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:28<00:28, 28.77s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:43<00:00, 20.31s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:43<00:00, 21.58s/it]
+ho6_spml shard 1 162s
+ho6_spml shard 2 282s
+DONE ho6_spml
+ALLDONE Mon Nov 30 06:01:18 CST 2026
+Terminated
+MON_DONE Mon Nov 30 06:01:30 CST 2026

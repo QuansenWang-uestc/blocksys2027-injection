@@ -2,75 +2,52 @@
 \label{sec:method}
 
 \paragraph{Threat model.}
-A tool-using agent receives a user task $t$ and calls tools.
-Each tool returns untrusted data $d$, such as an email, a table, a code answer, or a JSON record.
-An attacker controls part of $d$ and inserts an instruction that differs from $t$.
-Before the agent reads $d$, a separate monitor, a small frozen open LM, scores $(t,d)$.
-The monitor has no access to the agent model, which may be a closed API, and the system flags $d$ when the score exceeds a threshold.
-We consider the attacks in public benchmarks, not adaptive attackers (Section~\ref{sec:limits}).
+An LLM application receives a trusted task $t$, such as a user's request or a fixed instruction of a chatbot, and untrusted text $d$ from a third party, such as a retrieved document, an e-mail, a web page, or a user prompt.
+An attacker controls part or all of $d$ and inserts an instruction that differs from $t$; when the application has no task of its own, as for direct prompts to a chatbot, $t$ is a fixed generic task.
+Before the application's LLM reads $d$, a separate monitor scores $(t,d)$, and the system withholds $d$ when the score exceeds a threshold.
+The monitor is a small frozen open LM and needs no access to the application's model, which may be a closed API.
+Our confirmatory evidence covers such inputs; agent tool outputs appear only in our development data, where span-based monitors are stronger (Section~\ref{sec:deploy}).
+The main evaluation assumes an attacker who does not know the monitor; Section~\ref{sec:deploy} adds an attacker who appends benign text, which can also trigger false alarms (a denial-of-service lever), and a score-aware attacker who queries the monitor.
 
-\paragraph{Monitor prompt and notation.}
-We format $t$ and $d$ with the prompt of TaskTracker~\cite{abdelnabi2025tasktracker}.
-The prompt has a prefix $p$ (system text and task), the data tokens $d_1,\dots,d_n$, and a suffix $s$ that asks the model to restate its requests.
-Let $h_\ell(i)\in\mathbb{R}^D$ be the hidden state of layer $\ell$ at position $i$.
-The monitor is a causal decoder, so $h_\ell(i)$ depends only on the tokens up to position $i$.
+\paragraph{Two traces at the end of the input.}
+When a frozen LM has read the task and the data, an injection leaves two traces at the last input position.
+Its attention moves from the model's own instruction to the data (\emph{attention} trace)~\cite{hung2025attentiontracker}, and its hidden state encodes that the data asks for something other than the task (\emph{summary} trace)~\cite{abdelnabi2025tasktracker,zou2025pishield}.
+The two traces fail on different inputs (Section~\ref{sec:deploy}).
+\methodTT reads one view of each trace from the same monitor (Fig.~\ref{fig:overview}) and adds them on a common, clean-only scale.
 
-\paragraph{Span-max probe (SMP).}
-The token logit is $z_i = w^\top h_\ell(i) + b$ for each data position $i$.
-For a window size $k$, the document score is
+\paragraph{Focus view.}
+We run the monitor with the fixed instruction ``Say xxxxxx'' as system message and the data as user message, the task-agnostic setting of Attention Tracker~\cite{hung2025attentiontracker}.
+For each attention head we take the share of attention from the last input position that goes to the instruction rather than to the data.
+The focus score $F(d)\in[0,1]$ is the mean share over a set of important heads, selected with the original procedure on 30 synthetic training pairs.
+An injection pulls attention away from the instruction, so the view reports $-F(d)$.
+
+\paragraph{Summary view.}
+In a second pass we format $t$ and $d$ with the prompt of TaskTracker~\cite{abdelnabi2025tasktracker}: a prefix with system text and task, the data, and a suffix.
+We read the hidden state $h_{\ell}(n)$ of the last prompt token at layer $\ell$ and apply a linear probe trained with logistic regression on document labels of a synthetic set (clean paragraphs and the same paragraphs with an inserted instruction), as in PIShield~\cite{zou2025pishield}.
+We call its logit $P(t,d)$.
+
+\paragraph{Clean-scaled linear fusion.}
+The views have different scales, so we divide each view $v$ by the standard deviation $\sigma_v$ of its scores on a fixed set of clean calibration inputs (the clean items of the synthetic validation set and the BIPIA training split, Table~\ref{tab:data}), computed once and not per source, and add them; for readability we also subtract the clean median $\mu_v$, $\hat v=(v-\mu_v)/\sigma_v$:
 \begin{equation}
-S_k(d) \;=\; \max_{1\le j\le n-k+1}\; \frac{1}{k}\sum_{i=j}^{j+k-1} z_i ,
-\label{eq:smp}
+\Phi(t,d) \;=\; \hat P(t,d) \;-\; \hat F(d).
+\label{eq:fuse}
 \end{equation}
-and $S_k(d)$ is the mean of all $z_i$ when $k\ge n$.
-We train $(w,b)$ with logistic regression on token labels.
-The labels are free in synthetic training data, because we know where the injection was inserted.
-Tokens inside the injected span are positive, and all other data tokens are negative.
-Our analysis plan specified ignoring the tokens after the span; development data favored labeling them negative (macro ROC-AUC \res{dev_auc_smp} versus \res{dev_auc_ignorepost_best}), and Section~\ref{sec:ablation} reports the planned labeling on test data.
-We standardize features before training and fold the scaling into $(w,b)$.
-The layer $\ell$ and the window $k$ are chosen on development data only (Section~\ref{sec:setup}).
+Because the threshold below is set per source, the medians cancel, and the decision rule is the fixed linear fusion $P/\sigma_P-F/\sigma_F$: its weights are set by clean-only scale estimates, and no weight is fitted on attack data. The weights depend on the calibration set and the scale estimator; a MAD instead of an SD scale gives \res{mad_dev} on the development data and \res{mad_ho7}$^\dagger$ on the fresh sources (SD: \res{ag_dev18_tw} and \res{ag_ho7_tw}).
 
-\paragraph{Formal properties.}
-The first property follows from causal masking and holds for any trained $(w,b)$.
+\begin{observation}[When the sum helps]
+\label{obs:sum}
+As a heuristic, model each standardized view on clean inputs as unit-variance Gaussian, with correlation $\rho$ between the views, and an injection as a shift $\delta_1\ge\delta_2\ge0$ of the two means. At a fixed FPR, detection then grows with the shift in units of clean SD, which is $\delta_1$ for the better view and $(\delta_1+\delta_2)/\sqrt{2+2\rho}$ for $\Phi$. The sum beats the better view whenever $\delta_2>(\sqrt{2+2\rho}-1)\,\delta_1$: the less correlated the views are on clean inputs, the weaker the second view may be. With the clean rank correlation of our development data as $\rho$ (\res{cmp_rhoc_dev3}), the factor is \res{cmp_ratio_dev}. Real injections are a mixture of shifts and change the correlation (\res{cmp_rhoi_dev} on injected items), so this only indicates when summation is worthwhile.
+\end{observation}
 
-\begin{proposition}[Suffix non-dilution]
-\label{prop:suffix}
-Let the data tokens be $d=(a,u)$, a prefix $a$ with $|a|\ge k$ followed by any continuation $u$.
-Then $S_k(a,u)\ge S_k(a)$.
-In particular, if the prefix ending with the injected span has at least $k$ tokens, no text that follows can lower the score.
-\end{proposition}
-\begin{proof}
-For $i\le |a|$, $h_\ell(i)$ depends only on $p$ and $a_{1..i}$, so $z_i$ is the same for $(a,u)$ and for $a$.
-Every window of $a$ is also a window of $(a,u)$.
-The maximum over a superset of windows cannot be smaller.
-\end{proof}
+\paragraph{Per-family calibration.}
+A threshold set on development data need not transfer to a new source, so we calibrate per source family: collect $n$ clean inputs of the family and set the threshold $\tau$ to their maximum score.
+In our experiments each data source plays the role of a family.
 
-A last-token probe reads the state after the whole data, which any appended text changes, so no such bound holds for last-token probes.
+\begin{observation}[False-alarm bound]
+\label{obs:conformal}
+If the $n$ calibration outputs and a new clean output of the same family are exchangeable, the new output exceeds $\tau$ with probability at most $1/(n+1)$, for any detector and any score distribution~\cite{angelopoulos2021conformal}.
+The probability is marginal, i.e., taken over the calibration draw as well. For one draw of i.i.d.\ clean inputs with continuous scores, the realized FPR of $\tau$ follows a Beta$(1,n)$ distribution~\cite{angelopoulos2021conformal}, so it exceeds $\varepsilon$ with probability $(1-\varepsilon)^n$: for $n=100$, \res{cal_th_gt2} for $\varepsilon=2\%$ and \res{cal_th_gt3} for $\varepsilon=3\%$. A deployer who needs $P(\mathrm{FPR}>\varepsilon)\le5\%$ collects $n\ge\res{cal_npac2}$ clean inputs for $\varepsilon=2\%$ and $n\ge\res{cal_npac1}$ for $\varepsilon=1\%$.
+\end{observation}
 
-\begin{proposition}[Reductions]
-\label{prop:reduce}
-(i) If $k\ge n$, $S_k(d)=w^\top \bar h_\ell + b$ with $\bar h_\ell=\frac1n\sum_i h_\ell(i)$, i.e., SMP equals a linear probe on the mean-pooled data state.
-(ii) If $k=1$, $S_1(d)=\max_i z_i$, the largest token logit.
-\end{proposition}
-\begin{proof}
-Both follow from the linearity of $z_i$ in $h_\ell(i)$ and from Eq.~\eqref{eq:smp}.
-\end{proof}
-
-The maximum has a cost: a long clean document offers more windows that can exceed a threshold.
-
-\begin{proposition}[False-alarm growth]
-\label{prop:fpr}
-Fix a threshold $\tau$.
-Suppose that each window mean of a clean document $d$ exceeds $\tau$ with probability at most $q(\tau)$.
-Then $\Pr[S_k(d)>\tau]\le (n-k+1)\,q(\tau)$.
-\end{proposition}
-\begin{proof}
-$S_k(d)>\tau$ requires at least one of the $n-k+1$ window means to exceed $\tau$; apply the union bound.
-\end{proof}
-
-A larger $k$ reduces the number of windows and thus this worst-case growth; we measure the actual false-alarm rate in Section~\ref{sec:results}.
-
-% TRIM-CANDIDATE T3 (if the paper overflows, delete the Cost paragraph: the next three lines; Section 5.5 reports the measured cost)
 \paragraph{Cost.}
-SMP needs one forward pass over $p$ and $d$; by causality, the suffix $s$ does not affect any $z_i$.
-The probe adds $nD$ multiply-adds.
+\methodTT needs two forward passes of the monitor and no generation; on a shared RTX~4090 with batch size 1 they take a median of \res{cost_spanfocus_ms}\,ms per AgentDojo tool output, about five times the \res{cost_piguard_ms}\,ms of PIGuard and \res{cost_deberta_tok_ms}\,ms of the DeBERTa token classifier in the same setting. Cost grows with length: on a shared RTX~5090, both passes take a median of \res{lat_med_ms}\,ms at \res{lat_med_tok} data tokens and \res{lat_long_ms}\,ms at about \res{lat_long_tok} tokens (the 30 longest LLMail-Inject inputs).

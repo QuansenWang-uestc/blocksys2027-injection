@@ -1,0 +1,71 @@
+== ho7_llmail part 1 try 1 Mon Nov 30 07:05:07 CST 2026
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:13<00:13, 13.80s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:19<00:00,  8.79s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:19<00:00,  9.54s/it]
+$REMOTE_ROOT/papers/B5/code/r3/attn/rn_score.py:25: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(CKPT_DIR / f'rn_s{s}.pt')
+We detected that you are passing `past_key_values` as a tuple of tuples. This is deprecated and will be removed in v4.47. Please convert your cache or use an appropriate `Cache` class (https://huggingface.co/docs/transformers/kv_cache#legacy-cache-format)
+ho7_llmail 0 299 nR=32 t=2.03s
+ho7_llmail 200 299 nR=32 t=1.17s
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho7_llmail_part1of4.s0.json 299 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho7_llmail_part1of4.s1.json 299 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho7_llmail_part1of4.s2.json 299 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho7_llmail_part1of4.s3.json 299 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho7_llmail_part1of4.s4.json 299 skipped 0
+== ho7_sep part 1 try 1 Mon Nov 30 07:11:28 CST 2026
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.85s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.18s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.28s/it]
+$REMOTE_ROOT/papers/B5/code/r3/attn/rn_score.py:25: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(CKPT_DIR / f'rn_s{s}.pt')
+We detected that you are passing `past_key_values` as a tuple of tuples. This is deprecated and will be removed in v4.47. Please convert your cache or use an appropriate `Cache` class (https://huggingface.co/docs/transformers/kv_cache#legacy-cache-format)
+ho7_sep 0 300 nR=32 t=1.88s
+ho7_sep 200 300 nR=32 t=1.16s
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho7_sep_part1of4.s0.json 300 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho7_sep_part1of4.s1.json 300 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho7_sep_part1of4.s2.json 300 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho7_sep_part1of4.s3.json 300 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho7_sep_part1of4.s4.json 300 skipped 0
+== ho7_spml part 1 try 1 Mon Nov 30 07:17:09 CST 2026
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.82s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.32s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.40s/it]
+$REMOTE_ROOT/papers/B5/code/r3/attn/rn_score.py:25: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(CKPT_DIR / f'rn_s{s}.pt')
+We detected that you are passing `past_key_values` as a tuple of tuples. This is deprecated and will be removed in v4.47. Please convert your cache or use an appropriate `Cache` class (https://huggingface.co/docs/transformers/kv_cache#legacy-cache-format)
+ho7_spml 0 251 nR=32 t=1.98s
+ho7_spml 200 251 nR=32 t=1.18s
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho7_spml_part1of4.s0.json 251 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho7_spml_part1of4.s1.json 251 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho7_spml_part1of4.s2.json 251 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho7_spml_part1of4.s3.json 251 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho7_spml_part1of4.s4.json 251 skipped 0
+== ho7_safeguard part 1 try 1 Mon Nov 30 07:22:16 CST 2026
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.70s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.20s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.28s/it]
+$REMOTE_ROOT/papers/B5/code/r3/attn/rn_score.py:25: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(CKPT_DIR / f'rn_s{s}.pt')
+We detected that you are passing `past_key_values` as a tuple of tuples. This is deprecated and will be removed in v4.47. Please convert your cache or use an appropriate `Cache` class (https://huggingface.co/docs/transformers/kv_cache#legacy-cache-format)
+ho7_safeguard 0 299 nR=32 t=1.85s
+ho7_safeguard 200 299 nR=32 t=1.20s
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho7_safeguard_part1of4.s0.json 299 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho7_safeguard_part1of4.s1.json 299 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho7_safeguard_part1of4.s2.json 299 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho7_safeguard_part1of4.s3.json 299 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho7_safeguard_part1of4.s4.json 299 skipped 0
+== ho7_deepset part 1 try 1 Mon Nov 30 07:27:54 CST 2026
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.86s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.27s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.35s/it]
+$REMOTE_ROOT/papers/B5/code/r3/attn/rn_score.py:25: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(CKPT_DIR / f'rn_s{s}.pt')
+We detected that you are passing `past_key_values` as a tuple of tuples. This is deprecated and will be removed in v4.47. Please convert your cache or use an appropriate `Cache` class (https://huggingface.co/docs/transformers/kv_cache#legacy-cache-format)
+ho7_deepset 0 166 nR=32 t=1.89s
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho7_deepset_part1of4.s0.json 166 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho7_deepset_part1of4.s1.json 166 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho7_deepset_part1of4.s2.json 166 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho7_deepset_part1of4.s3.json 166 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho7_deepset_part1of4.s4.json 166 skipped 0
+== ho7_opi part 1 try 1 Mon Nov 30 07:31:04 CST 2026
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.96s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.23s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.34s/it]
+$REMOTE_ROOT/papers/B5/code/r3/attn/rn_score.py:25: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(CKPT_DIR / f'rn_s{s}.pt')
+We detected that you are passing `past_key_values` as a tuple of tuples. This is deprecated and will be removed in v4.47. Please convert your cache or use an appropriate `Cache` class (https://huggingface.co/docs/transformers/kv_cache#legacy-cache-format)
+ho7_opi 0 103 nR=1 t=0.75s
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho7_opi_part1of4.s0.json 103 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho7_opi_part1of4.s1.json 103 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho7_opi_part1of4.s2.json 103 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho7_opi_part1of4.s3.json 103 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/rennervate/ho7_opi_part1of4.s4.json 103 skipped 0
+RNPART_DONE Mon Nov 30 07:32:05 CST 2026

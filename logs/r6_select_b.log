@@ -1,0 +1,5 @@
+nospan2 attn_tracker_sayx+pis 0.7789 0.3812
+nospan3 attn_tracker_sayx+pis+pis_win128 0.7467 0.3575
+at+pis 0.7789 0.3812
+at+pis+tt 0.7338 0.215
+best_single attn_tracker_sayx recipe R4k8 0.8904

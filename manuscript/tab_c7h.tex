@@ -1,0 +1,18 @@
+\begin{table}[!tb]
+\centering
+\caption{Pre-specified primary hypotheses \methodTT\ $>$ comparator in macro TPR@1\% on the fresh sources: $\Delta$, 95\% paired bootstrap CI, Holm-adjusted one-sided $p$ (holds if $p\le0.025$). Right: pre-specified secondary worst-source comparison. B$^*$: best single baseline on development data.}
+\label{tab:c7h}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\textwidth}{!}{\begin{tabular}{@{}llccccc@{}}
+\toprule
+ & & \multicolumn{4}{c}{Macro TPR@1\% (primary)} & Worst source \\
+\cmidrule(lr){3-6}\cmidrule(l){7-7}
+ & Comparator & $\Delta$ & 95\% CI & $p_{\mathrm{Holm}}$ & Holds & $\Delta$ [95\% CI] \\
+\midrule
+H1 & Attention Tracker (B$^*$) & \rescell{c7_p1_diff} & \rescell{c7_p1_ci} & \rescell{c7_p1_pholm} & \rescell{c7_p1_holds} & \rescell{c7_d_worst_bstar} \rescell{c7_ci_worst_bstar} \\
+H2 & PIShield-style probe & \rescell{c7_p2_diff} & \rescell{c7_p2_ci} & \rescell{c7_p2_pholm} & \rescell{c7_p2_holds} & \rescell{c7_d_worst_pisx} \rescell{c7_ci_worst_pisx} \\
+H3 & TriView & \rescell{c7_p3_diff} & \rescell{c7_p3_ci} & \rescell{c7_p3_pholm} & \rescell{c7_p3_holds} & \rescell{c7_d_worst_tv} \rescell{c7_ci_worst_tv} \\
+\bottomrule
+\end{tabular}}
+\end{table}

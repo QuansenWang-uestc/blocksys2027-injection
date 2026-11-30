@@ -30,3 +30,12 @@ zhang2025asb	OK	1.00	arXiv(DataCite)	2024	Agent Security Bench (ASB): Formalizin
 dong2026ipi	OK	1.00	arXiv(DataCite)	2026	Your Agentic LLMs Secretly Encode Indirect Prompt-Injection Exposure in Hidden States	
 blocksys2025survey	OK	1.00	Crossref-DOI	2026	A Survey on Trustworthy Systems in ChatGPT-Like Large-Scale Generative AI Models: Security, Interpretability, 	
 blocksys2025spam	OK	1.00	Crossref-DOI	2026	A Spam Detection Model With Federated Learning and Large Language Model	
+zverev2025sep	OK	1.00	arXiv(DataCite)	2024	Can LLMs Separate Instructions From Data? And What Do We Even Mean By That?	
+abdelnabi2025llmail	OK	1.00	arXiv(DataCite)	2025	LLMail-Inject: A Dataset from a Realistic Adaptive Prompt Injection Challenge	
+zou2023gcg	OK	1.00	arXiv(DataCite)	2023	Universal and Transferable Adversarial Attacks on Aligned Language Models	
+li2025piguard	OK	1.00	arXiv(DataCite)	2024	InjecGuard: Benchmarking and Mitigating Over-defense in Prompt Injection Guardrail Models	
+chennabasappa2025llamafirewall	OK	1.00	arXiv(DataCite)	2025	LlamaFirewall: An open source guardrail system for building secure AI agents	
+angelopoulos2021conformal	OK	1.00	arXiv(DataCite)	2021	A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification	
+jia2025promptlocate	OK	1.00	arXiv(DataCite)	2025	PromptLocate: Localizing Prompt Injection Attacks	
+zhu2025melon	OK	1.00	arXiv(DataCite)	2025	MELON: Provable Defense Against Indirect Prompt Injection Attacks in AI Agents	
+sharma2024spml	OK	1.00	arXiv(DataCite)	2024	SPML: A DSL for Defending Language Models Against Prompt Attacks	

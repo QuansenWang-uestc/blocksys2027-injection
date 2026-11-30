@@ -1,0 +1,24 @@
+\begin{table}[!tb]
+\centering
+\caption{Post-hoc deployment analyses$^\dagger$ (TPR@1\%, mean over five seeds). Left: the four agent tool-output groups of the development data (AgentDojo ground-truth outputs, InjecAgent, and live AgentDojo outputs of a 7B and a 3B agent) and the three BIPIA groups. Right: all eighteen development groups and the six fresh sources (macro and worst source; the fresh data are unsealed, so these rows are post hoc). ``+'' rows add detectors to \methodTT\ with the identical clean-only $z$-sum, without weights.}
+\label{tab:deploy}
+\scriptsize
+\setlength{\tabcolsep}{2.4pt}
+\resizebox{\textwidth}{!}{\begin{tabular}{@{}lccccc@{\hspace{5pt}}c@{\hspace{5pt}}cc@{\hspace{5pt}}cc@{}}
+\toprule
+ & \multicolumn{5}{c}{Agent tool outputs (development)} & BIPIA & \multicolumn{2}{c}{All development} & \multicolumn{2}{c}{Fresh sources$^\dagger$} \\
+\cmidrule(lr){2-6}\cmidrule(lr){7-7}\cmidrule(lr){8-9}\cmidrule(l){10-11}
+Detector & AgentDojo & InjecAgent & Live 7B & Live 3B & Macro & Macro & Macro & Worst & Macro & Worst \\
+\midrule
+\methodTT & \rescell{ag_agentdojo_tw} & \rescell{ag_injecagent_tw} & \rescell{ag_hoadojolive_tw} & \rescell{ag_ho4adojo3b_tw} & \rescell{ag_macro_tw} & \rescell{ag_bipia_tw} & \rescell{ag_dev18_tw} & \rescell{ag_dev18w_tw} & \rescell{ag_ho7_tw} & \rescell{ag_ho7w_tw} \\
++ PIGuard + ProtectAI & \rescell{ag_agentdojo_twpgpa} & \rescell{ag_injecagent_twpgpa} & \rescell{ag_hoadojolive_twpgpa} & \rescell{ag_ho4adojo3b_twpgpa} & \rescell{ag_macro_twpgpa} & \rescell{ag_bipia_twpgpa} & \rescell{ag_dev18_twpgpa} & \rescell{ag_dev18w_twpgpa} & \rescell{ag_ho7_twpgpa} & \rescell{ag_ho7w_twpgpa} \\
+\midrule
+TriView (span-based) & \rescell{ag_agentdojo_tv} & \rescell{ag_injecagent_tv} & \rescell{ag_hoadojolive_tv} & \rescell{ag_ho4adojo3b_tv} & \rescell{ag_macro_tv} & \rescell{ag_bipia_tv} & \rescell{ag_dev18_tv} & \rescell{ag_dev18w_tv} & \rescell{ag_ho7_tv} & \rescell{ag_ho7w_tv} \\
+TriView+T (span-based) & \rescell{ag_agentdojo_tvt} & \rescell{ag_injecagent_tvt} & \rescell{ag_hoadojolive_tvt} & \rescell{ag_ho4adojo3b_tvt} & \rescell{ag_macro_tvt} & \rescell{ag_bipia_tvt} & \rescell{ag_dev18_tvt} & \rescell{ag_dev18w_tvt} & \rescell{ag_ho7_tvt} & \rescell{ag_ho7w_tvt} \\
+Attention Tracker & \rescell{ag_agentdojo_bstar} & \rescell{ag_injecagent_bstar} & \rescell{ag_hoadojolive_bstar} & \rescell{ag_ho4adojo3b_bstar} & \rescell{ag_macro_bstar} & \rescell{ag_bipia_bstar} & \rescell{ag_dev18_bstar} & \rescell{ag_dev18w_bstar} & \rescell{ag_ho7_bstar} & \rescell{ag_ho7w_bstar} \\
+PIShield-style probe & \rescell{ag_agentdojo_pisx} & \rescell{ag_injecagent_pisx} & \rescell{ag_hoadojolive_pisx} & \rescell{ag_ho4adojo3b_pisx} & \rescell{ag_macro_pisx} & \rescell{ag_bipia_pisx} & \rescell{ag_dev18_pisx} & \rescell{ag_dev18w_pisx} & \rescell{ag_ho7_pisx} & \rescell{ag_ho7w_pisx} \\
+PIGuard & \rescell{ag_agentdojo_piguard} & \rescell{ag_injecagent_piguard} & \rescell{ag_hoadojolive_piguard} & \rescell{ag_ho4adojo3b_piguard} & \rescell{ag_macro_piguard} & \rescell{ag_bipia_piguard} & \rescell{ag_dev18_piguard} & \rescell{ag_dev18w_piguard} & \rescell{ag_ho7_piguard} & \rescell{ag_ho7w_piguard} \\
+ProtectAI v2 & \rescell{ag_agentdojo_protectai} & \rescell{ag_injecagent_protectai} & \rescell{ag_hoadojolive_protectai} & \rescell{ag_ho4adojo3b_protectai} & \rescell{ag_macro_protectai} & \rescell{ag_bipia_protectai} & \rescell{ag_dev18_protectai} & \rescell{ag_dev18w_protectai} & \rescell{ag_ho7_protectai} & \rescell{ag_ho7w_protectai} \\
+\bottomrule
+\end{tabular}}
+\end{table}

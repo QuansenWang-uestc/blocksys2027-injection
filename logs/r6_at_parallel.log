@@ -1,0 +1,24 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/2 [00:08<?, ?it/s]
+Traceback (most recent call last):
+  File "$REMOTE_ROOT/papers/B5/code/r3/attn/attn_tracker.py", line 125, in <module>
+    tok, model = load_lm()
+                 ^^^^^^^^^
+  File "$REMOTE_ROOT/papers/B5/code/r3/attn/attn_common.py", line 52, in load_lm
+    model = AutoModelForCausalLM.from_pretrained(HF_ID, torch_dtype=torch.bfloat16, device_map=device,
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$REMOTE_ROOT/venv_gpu/lib/python3.11/site-packages/transformers/models/auto/auto_factory.py", line 564, in from_pretrained
+    return model_class.from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$REMOTE_ROOT/venv_gpu/lib/python3.11/site-packages/transformers/modeling_utils.py", line 4264, in from_pretrained
+    ) = cls._load_pretrained_model(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$REMOTE_ROOT/venv_gpu/lib/python3.11/site-packages/transformers/modeling_utils.py", line 4777, in _load_pretrained_model
+    new_error_msgs, offload_index, state_dict_index = _load_state_dict_into_meta_model(
+                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$REMOTE_ROOT/venv_gpu/lib/python3.11/site-packages/transformers/modeling_utils.py", line 942, in _load_state_dict_into_meta_model
+    set_module_tensor_to_device(model, param_name, param_device, **set_module_kwargs)
+  File "$REMOTE_ROOT/venv_gpu/lib/python3.11/site-packages/accelerate/utils/modeling.py", line 329, in set_module_tensor_to_device
+    new_value = value.to(device)
+                ^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 44.00 MiB. GPU 0 has a total capacity of 23.65 GiB of which 19.25 MiB is free. Process 3075936 has 9.89 GiB memory in use. Process 2482435 has 9.98 GiB memory in use. Including non-PyTorch memory, this process has 3.73 GiB memory in use. Of the allocated memory 3.35 GiB is allocated by PyTorch, and 10.25 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+AT6_DONE

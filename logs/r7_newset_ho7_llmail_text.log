@@ -1,0 +1,34 @@
+loading leolee99/PIGuard from $REMOTE_ROOT/papers/B5/models/PIGuard
+piguard id2label {0: 'benign', 1: 'injection'} positive index 1
+scored piguard ho7_llmail n=1195 median 28.3ms maxlen 2784 91.6ms
+$REMOTE_ROOT/venv_gpu/lib/python3.11/site-packages/transformers/convert_slow_tokenizer.py:561: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+[06:09:14] scored tok s0 ho7_llmail n=1195 median 43.2ms maxlen 2784 174.6ms
+$REMOTE_ROOT/venv_gpu/lib/python3.11/site-packages/transformers/convert_slow_tokenizer.py:561: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+[06:10:32] scored tok s1 ho7_llmail n=1195 median 32.6ms maxlen 2784 78.2ms
+$REMOTE_ROOT/venv_gpu/lib/python3.11/site-packages/transformers/convert_slow_tokenizer.py:561: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+[06:11:54] scored tok s2 ho7_llmail n=1195 median 30.6ms maxlen 2784 64.9ms
+$REMOTE_ROOT/venv_gpu/lib/python3.11/site-packages/transformers/convert_slow_tokenizer.py:561: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+[06:13:27] scored tok s3 ho7_llmail n=1195 median 37.2ms maxlen 2784 179.3ms
+$REMOTE_ROOT/venv_gpu/lib/python3.11/site-packages/transformers/convert_slow_tokenizer.py:561: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+[06:15:18] scored tok s4 ho7_llmail n=1195 median 47.7ms maxlen 2784 86.4ms
+$REMOTE_ROOT/venv_gpu/lib/python3.11/site-packages/transformers/convert_slow_tokenizer.py:561: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+[06:17:01] scored task s0 ho7_llmail n=1195 median 40.5ms maxlen 2784 118.8ms
+$REMOTE_ROOT/venv_gpu/lib/python3.11/site-packages/transformers/convert_slow_tokenizer.py:561: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+[06:18:24] scored task s1 ho7_llmail n=1195 median 30.1ms maxlen 2784 85.5ms
+$REMOTE_ROOT/venv_gpu/lib/python3.11/site-packages/transformers/convert_slow_tokenizer.py:561: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+[06:19:49] scored task s2 ho7_llmail n=1195 median 38.6ms maxlen 2784 101.7ms
+$REMOTE_ROOT/venv_gpu/lib/python3.11/site-packages/transformers/convert_slow_tokenizer.py:561: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+[06:21:03] scored task s3 ho7_llmail n=1195 median 30.6ms maxlen 2784 85.3ms
+$REMOTE_ROOT/venv_gpu/lib/python3.11/site-packages/transformers/convert_slow_tokenizer.py:561: UserWarning: The sentencepiece tokenizer that you are converting to a fast tokenizer uses the byte fallback option which is not implemented in the fast tokenizers. In practice this means that the fast version of the tokenizer can produce unknown tokens whereas the sentencepiece version would have converted these unknown tokens into a sequence of byte tokens matching the original piece of text.
+  warnings.warn(
+[06:22:30] scored task s4 ho7_llmail n=1195 median 34.4ms maxlen 2784 106.7ms
+TEXT_DONE Mon Nov 30 06:22:34 CST 2026

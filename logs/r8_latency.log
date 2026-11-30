@@ -1,0 +1,5 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.54s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.14s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.20s/it]
+CHUNK_DONE ['none'] 2026-11-30 12:00:57
+median_agentdojo {'n_tok_median': 249.5, 'ms_median': 74.30756092071533, 'ms_p95': 78.50600481033325}
+longest_llmail {'n_tok_median': 1667.5, 'ms_median': 210.01219749450684, 'ms_p95': 284.6881508827209}

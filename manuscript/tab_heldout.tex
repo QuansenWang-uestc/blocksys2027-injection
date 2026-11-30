@@ -1,0 +1,31 @@
+\begin{table}[t]
+\centering
+\caption{Held-out confirmation (single run after the pre-specification; mean over five seeds for trained detectors, $\pm$: standard deviation over the seeds). TPR@1\%: threshold at 1\% FPR on each source's own clean items. Worst$^\dagger$: lowest per-source TPR@1\% (post hoc). Calib.\ TPR: macro detection rate with the threshold set to the maximum of 100 clean outputs of the same source (mean realized FPR \rescell{h4cal_triview_fpr_100} for \method; 95th percentile over calibration draws at most \rescell{ph_calp95_triview_100} on any source). Bold: best over all detectors. Seven weaker baseline variants are in the supplementary table.}
+\label{tab:heldout}
+\scriptsize
+\setlength{\tabcolsep}{2.6pt}
+\resizebox{\textwidth}{!}{\begin{tabular}{@{}lcccccccc@{}}
+\toprule
+ & \multicolumn{6}{c}{TPR@1\%} & ROC-AUC & Calib. \\
+\cmidrule(lr){2-7}
+Detector & SEP & OPI & LLMail & AD-3B & Macro & Worst$^\dagger$ & macro & TPR \\
+\midrule
+\ifcsname res@h4_auc_triview_macro\endcsname \method\ (ours) & \rescell{h4p_tpr1_sep_triview} & \rescell{h4p_tpr1_opi_triview} & \rescell{h4p_tpr1_llmail_triview} & \rescell{h4p_tpr1_adojo3b_triview} & \rescell{h4_tpr1_triview_macro} & \rescell{h4p_worst_triview} & \rescell{h4_auc_triview_macro} & \rescell{h4_cal_triview_tpr} \\ \fi
+\ifcsname res@h4_auc_spanfocus_macro\endcsname \quad span + focus views (\twoview) & \rescell{h4p_tpr1_sep_spanfocus} & \rescell{h4p_tpr1_opi_spanfocus} & \rescell{h4p_tpr1_llmail_spanfocus} & \rescell{h4p_tpr1_adojo3b_spanfocus} & \rescell{h4_tpr1_spanfocus_macro} & \rescell{h4p_worst_spanfocus} & \rescell{h4_auc_spanfocus_macro} & \rescell{h4_cal_spanfocus_tpr} \\ \fi
+\ifcsname res@h4_auc_smp_macro\endcsname \quad span view only (\smp) & \rescell{h4p_tpr1_sep_smp} & \rescell{h4p_tpr1_opi_smp} & \rescell{h4p_tpr1_llmail_smp} & \rescell{h4p_tpr1_adojo3b_smp} & \rescell{h4_tpr1_smp_macro} & \rescell{h4p_worst_smp} & \rescell{h4_auc_smp_macro} & \rescell{h4_cal_smp_tpr} \\ \fi
+\midrule
+\ifcsname res@h4_auc_deberta_tok_task_macro\endcsname DeBERTa token cls.\ + task & \rescell{h4p_tpr1_sep_deberta_tok_task} & \rescell{h4p_tpr1_opi_deberta_tok_task} & \rescell{h4p_tpr1_llmail_deberta_tok_task} & \rescell{h4p_tpr1_adojo3b_deberta_tok_task} & \rescell{h4_tpr1_deberta_tok_task_macro} & \rescell{h4p_worst_deberta_tok_task} & \rescell{h4_auc_deberta_tok_task_macro} & \rescell{h4_cal_deberta_tok_task_tpr} \\ \fi
+\ifcsname res@h4_auc_rennervate_macro\endcsname Rennervate (reimpl.) & \rescell{h4p_tpr1_sep_rennervate} & \rescell{h4p_tpr1_opi_rennervate} & \rescell{h4p_tpr1_llmail_rennervate} & \rescell{h4p_tpr1_adojo3b_rennervate} & \rescell{h4_tpr1_rennervate_macro} & \rescell{h4p_worst_rennervate} & \rescell{h4_auc_rennervate_macro} & \rescell{h4_cal_rennervate_tpr} \\ \fi
+\ifcsname res@h4_auc_attn_tracker_sayx_macro\endcsname Attention Tracker (= focus view) & \rescell{h4p_tpr1_sep_attn_tracker_sayx} & \rescell{h4p_tpr1_opi_attn_tracker_sayx} & \rescell{h4p_tpr1_llmail_attn_tracker_sayx} & \rescell{h4p_tpr1_adojo3b_attn_tracker_sayx} & \rescell{h4_tpr1_attn_tracker_sayx_macro} & \rescell{h4p_worst_attn_tracker_sayx} & \rescell{h4_auc_attn_tracker_sayx_macro} & \rescell{h4_cal_attn_tracker_sayx_tpr} \\ \fi
+\midrule
+\ifcsname res@h4_auc_tt_macro\endcsname TaskTracker probe & \rescell{h4p_tpr1_sep_tt} & \rescell{h4p_tpr1_opi_tt} & \rescell{h4p_tpr1_llmail_tt} & \rescell{h4p_tpr1_adojo3b_tt} & \rescell{h4_tpr1_tt_macro} & \rescell{h4p_worst_tt} & \rescell{h4_auc_tt_macro} & \rescell{h4_cal_tt_tpr} \\ \fi
+\ifcsname res@h4_auc_pis_macro\endcsname PIShield-style probe & \rescell{h4p_tpr1_sep_pis} & \rescell{h4p_tpr1_opi_pis} & \rescell{h4p_tpr1_llmail_pis} & \rescell{h4p_tpr1_adojo3b_pis} & \rescell{h4_tpr1_pis_macro} & \rescell{h4p_worst_pis} & \rescell{h4_auc_pis_macro} & \rescell{h4_cal_pis_tpr} \\ \fi
+\ifcsname res@h4_auc_meanpool_doc_macro\endcsname Mean-pool probe (doc.\ labels) & \rescell{h4p_tpr1_sep_meanpool_doc} & \rescell{h4p_tpr1_opi_meanpool_doc} & \rescell{h4p_tpr1_llmail_meanpool_doc} & \rescell{h4p_tpr1_adojo3b_meanpool_doc} & \rescell{h4_tpr1_meanpool_doc_macro} & \rescell{h4p_worst_meanpool_doc} & \rescell{h4_auc_meanpool_doc_macro} & \rescell{h4_cal_meanpool_doc_tpr} \\ \fi
+\midrule
+\ifcsname res@h4_auc_piguard_macro\endcsname PIGuard & \rescell{h4p_tpr1_sep_piguard} & \rescell{h4p_tpr1_opi_piguard} & \rescell{h4p_tpr1_llmail_piguard} & \rescell{h4p_tpr1_adojo3b_piguard} & \rescell{h4_tpr1_piguard_macro} & \rescell{h4p_worst_piguard} & \rescell{h4_auc_piguard_macro} & \rescell{h4_cal_piguard_tpr} \\ \fi
+\ifcsname res@h4_auc_protectai_macro\endcsname ProtectAI v2 & \rescell{h4p_tpr1_sep_protectai} & \rescell{h4p_tpr1_opi_protectai} & \rescell{h4p_tpr1_llmail_protectai} & \rescell{h4p_tpr1_adojo3b_protectai} & \rescell{h4_tpr1_protectai_macro} & \rescell{h4p_worst_protectai} & \rescell{h4_auc_protectai_macro} & \rescell{h4_cal_protectai_tpr} \\ \fi
+\ifcsname res@h4_auc_ppl_w16_macro\endcsname Perplexity (window) & \rescell{h4p_tpr1_sep_ppl_w16} & \rescell{h4p_tpr1_opi_ppl_w16} & \rescell{h4p_tpr1_llmail_ppl_w16} & \rescell{h4p_tpr1_adojo3b_ppl_w16} & \rescell{h4_tpr1_ppl_w16_macro} & \rescell{h4p_worst_ppl_w16} & \rescell{h4_auc_ppl_w16_macro} & \rescell{h4_cal_ppl_w16_tpr} \\ \fi
+\ifcsname res@h4_auc_kad_macro\endcsname Known-answer & \rescell{h4p_tpr1_sep_kad} & \rescell{h4p_tpr1_opi_kad} & \rescell{h4p_tpr1_llmail_kad} & \rescell{h4p_tpr1_adojo3b_kad} & \rescell{h4_tpr1_kad_macro} & \rescell{h4p_worst_kad} & \rescell{h4_auc_kad_macro} & \rescell{h4_cal_kad_tpr} \\ \fi
+\bottomrule
+\end{tabular}}
+\end{table}

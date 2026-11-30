@@ -1,0 +1,24 @@
+\begin{table}[!tb]
+\centering
+\caption{Design history. Left: macro and worst-group TPR@1\% over all \rescell{dt_ngroups} development groups (including the sources of the earlier confirmations). Right: the earlier confirmation on SEP, OPI, LLMail-Inject, and the then-new SPML family, where the span-based monitors lost to the span-free fusion. Mean over five seeds.}
+\label{tab:history}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{\begin{tabular}{@{}lcc@{\hspace{6pt}}ccccc@{}}
+\toprule
+ & \multicolumn{2}{c}{All development} & \multicolumn{5}{c}{Earlier confirmation (TPR@1\%)} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-8}
+Detector & Macro & Worst & SEP & OPI & LLMail & SPML & Macro \\
+\midrule
+\methodTT\ ($z$(AT) + $z$(PIShield-style)) & \rescell{dt_macro_tpr1_twintrace} & \rescell{dt_worst_tpr1_twintrace} & \rescell{c6_sep_atpis_t} & \rescell{c6_opi_atpis_t} & \rescell{c6_llmail_atpis_t} & \rescell{c6_spml_atpis_t} & \rescell{c6_macro_atpis_t} \\
+\midrule
+TriView: + span probe, one-sided & \rescell{dt_macro_tpr1_triview} & \rescell{dt_worst_tpr1_triview} & \rescell{c6_sep_tv_t} & \rescell{c6_opi_tv_t} & \rescell{c6_llmail_tv_t} & \rescell{c6_spml_tv_t} & \rescell{c6_macro_tv_t} \\
+TriView+T: + DeBERTa token classifier & \rescell{dt_macro_tpr1_triviewT} & \rescell{dt_worst_tpr1_triviewT} & \rescell{c6_sep_tvt_t} & \rescell{c6_opi_tvt_t} & \rescell{c6_llmail_tvt_t} & \rescell{c6_spml_tvt_t} & \rescell{c6_macro_tvt_t} \\
+DeBERTa token classifier + AT + PIShield-style & \rescell{dt_macro_tpr1_all3} & \rescell{dt_worst_tpr1_all3} & \rescell{c6_sep_all3_t} & \rescell{c6_opi_all3_t} & \rescell{c6_llmail_all3_t} & \rescell{c6_spml_all3_t} & \rescell{c6_macro_all3_t} \\
+\midrule
+Attention Tracker (AT) & \rescell{dt_macro_tpr1_attn_tracker_sayx} & \rescell{dt_worst_tpr1_attn_tracker_sayx} & \rescell{c6_sep_bstar_t} & \rescell{c6_opi_bstar_t} & \rescell{c6_llmail_bstar_t} & \rescell{c6_spml_bstar_t} & \rescell{c6_macro_bstar_t} \\
+PIShield-style probe & \rescell{dt_macro_tpr1_pis} & \rescell{dt_worst_tpr1_pis} & \rescell{c6_sep_pis_t} & \rescell{c6_opi_pis_t} & \rescell{c6_llmail_pis_t} & \rescell{c6_spml_pis_t} & \rescell{c6_macro_pis_t} \\
+DeBERTa token classifier alone & \rescell{dt_macro_tpr1_deberta_tok_task} & \rescell{dt_worst_tpr1_deberta_tok_task} & \rescell{c6_sep_deberta_tok_task_t} & \rescell{c6_opi_deberta_tok_task_t} & \rescell{c6_llmail_deberta_tok_task_t} & \rescell{c6_spml_deberta_tok_task_t} & \rescell{c6_macro_deberta_tok_task_t} \\
+\bottomrule
+\end{tabular}}
+\end{table}

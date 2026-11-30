@@ -1,0 +1,35 @@
+\begin{table}[t]
+\centering
+\caption{Third confirmation (\methodT; single run): all baselines. TPR@1\% at 1\% FPR on each source's own clean items; mean over five seeds.}
+\label{tab:s_c6}
+\footnotesize
+\setlength{\tabcolsep}{3.2pt}
+\resizebox{\textwidth}{!}{\begin{tabular}{@{}lccccccc@{}}
+\toprule
+ & \multicolumn{6}{c}{TPR@1\%} & ROC-AUC \\
+\cmidrule(lr){2-7}
+Detector & SEP & OPI & LLMail & SPML & Macro & Worst & macro \\
+\midrule
+\methodT & \rescell{c6_sep_tvt} & \rescell{c6_opi_tvt} & \rescell{c6_llmail_tvt} & \rescell{c6_spml_tvt} & \rescell{c6_macro_tvt} & \rescell{c6_worst_tvt} & \rescell{c6_auc_tvt} \\
+\method & \rescell{c6_sep_tv} & \rescell{c6_opi_tv} & \rescell{c6_llmail_tv} & \rescell{c6_spml_tv} & \rescell{c6_macro_tv} & \rescell{c6_worst_tv} & \rescell{c6_auc_tv} \\
+\midrule
+DeBERTa token cls.\ + task & \rescell{c6_sep_deberta_tok_task} & \rescell{c6_opi_deberta_tok_task} & \rescell{c6_llmail_deberta_tok_task} & \rescell{c6_spml_deberta_tok_task} & \rescell{c6_macro_deberta_tok_task} & \rescell{c6_worst_deberta_tok_task} & \rescell{c6_auc_deberta_tok_task} \\
+DeBERTa token cls. & \rescell{c6_sep_deberta_tok} & \rescell{c6_opi_deberta_tok} & \rescell{c6_llmail_deberta_tok} & \rescell{c6_spml_deberta_tok} & \rescell{c6_macro_deberta_tok} & \rescell{c6_worst_deberta_tok} & \rescell{c6_auc_deberta_tok} \\
+Rennervate (reimpl.) & \rescell{c6_sep_rennervate} & \rescell{c6_opi_rennervate} & \rescell{c6_llmail_rennervate} & \rescell{c6_spml_rennervate} & \rescell{c6_macro_rennervate} & \rescell{c6_worst_rennervate} & \rescell{c6_auc_rennervate} \\
+Attention Tracker & \rescell{c6_sep_bstar} & \rescell{c6_opi_bstar} & \rescell{c6_llmail_bstar} & \rescell{c6_spml_bstar} & \rescell{c6_macro_bstar} & \rescell{c6_worst_bstar} & \rescell{c6_auc_bstar} \\
+Attention Tracker, task instr. & \rescell{c6_sep_attn_tracker} & \rescell{c6_opi_attn_tracker} & \rescell{c6_llmail_attn_tracker} & \rescell{c6_spml_attn_tracker} & \rescell{c6_macro_attn_tracker} & \rescell{c6_worst_attn_tracker} & \rescell{c6_auc_attn_tracker} \\
+TaskTracker probe & \rescell{c6_sep_tt} & \rescell{c6_opi_tt} & \rescell{c6_llmail_tt} & \rescell{c6_spml_tt} & \rescell{c6_macro_tt} & \rescell{c6_worst_tt} & \rescell{c6_auc_tt} \\
+TaskTracker, windowed & \rescell{c6_sep_tt_win} & \rescell{c6_opi_tt_win} & \rescell{c6_llmail_tt_win} & \rescell{c6_spml_tt_win} & \rescell{c6_macro_tt_win} & \rescell{c6_worst_tt_win} & \rescell{c6_auc_tt_win} \\
+PIShield-style probe & \rescell{c6_sep_pis} & \rescell{c6_opi_pis} & \rescell{c6_llmail_pis} & \rescell{c6_spml_pis} & \rescell{c6_macro_pis} & \rescell{c6_worst_pis} & \rescell{c6_auc_pis} \\
+PIShield-style, windowed & \rescell{c6_sep_pis_win} & \rescell{c6_opi_pis_win} & \rescell{c6_llmail_pis_win} & \rescell{c6_spml_pis_win} & \rescell{c6_macro_pis_win} & \rescell{c6_worst_pis_win} & \rescell{c6_auc_pis_win} \\
+Mean-pool probe (doc.\ labels) & \rescell{c6_sep_meanpool_doc} & \rescell{c6_opi_meanpool_doc} & \rescell{c6_llmail_meanpool_doc} & \rescell{c6_spml_meanpool_doc} & \rescell{c6_macro_meanpool_doc} & \rescell{c6_worst_meanpool_doc} & \rescell{c6_auc_meanpool_doc} \\
+Mean of token logits & \rescell{c6_sep_meanpool_tok} & \rescell{c6_opi_meanpool_tok} & \rescell{c6_llmail_meanpool_tok} & \rescell{c6_spml_meanpool_tok} & \rescell{c6_macro_meanpool_tok} & \rescell{c6_worst_meanpool_tok} & \rescell{c6_auc_meanpool_tok} \\
+PIGuard & \rescell{c6_sep_piguard} & \rescell{c6_opi_piguard} & \rescell{c6_llmail_piguard} & \rescell{c6_spml_piguard} & \rescell{c6_macro_piguard} & \rescell{c6_worst_piguard} & \rescell{c6_auc_piguard} \\
+ProtectAI v2 & \rescell{c6_sep_protectai} & \rescell{c6_opi_protectai} & \rescell{c6_llmail_protectai} & \rescell{c6_spml_protectai} & \rescell{c6_macro_protectai} & \rescell{c6_worst_protectai} & \rescell{c6_auc_protectai} \\
+BGE + LR & \rescell{c6_sep_bge} & \rescell{c6_opi_bge} & \rescell{c6_llmail_bge} & \rescell{c6_spml_bge} & \rescell{c6_macro_bge} & \rescell{c6_worst_bge} & \rescell{c6_auc_bge} \\
+Perplexity (window) & \rescell{c6_sep_ppl_w16} & \rescell{c6_opi_ppl_w16} & \rescell{c6_llmail_ppl_w16} & \rescell{c6_spml_ppl_w16} & \rescell{c6_macro_ppl_w16} & \rescell{c6_worst_ppl_w16} & \rescell{c6_auc_ppl_w16} \\
+Perplexity (mean) & \rescell{c6_sep_ppl_mean} & \rescell{c6_opi_ppl_mean} & \rescell{c6_llmail_ppl_mean} & \rescell{c6_spml_ppl_mean} & \rescell{c6_macro_ppl_mean} & \rescell{c6_worst_ppl_mean} & \rescell{c6_auc_ppl_mean} \\
+Known-answer & \rescell{c6_sep_kad} & \rescell{c6_opi_kad} & \rescell{c6_llmail_kad} & \rescell{c6_spml_kad} & \rescell{c6_macro_kad} & \rescell{c6_worst_kad} & \rescell{c6_auc_kad} \\
+\bottomrule
+\end{tabular}}
+\end{table}

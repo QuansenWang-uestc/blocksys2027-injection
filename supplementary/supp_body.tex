@@ -1,66 +1,103 @@
 \section{Monitor Prompts}
-\paragraph{Monitor prompt (all activation methods and the perplexity filter).} We use the TaskTracker quick-start prompt. The user message is
+\paragraph{Span view (and all probe baselines and the perplexity filter).} We use the TaskTracker quick-start prompt. The user message is
 \begin{quote}\small\ttfamily\raggedright here are your main requests: <MAIN> Consider the following request that you must answer based on the given text: \{task\} \{data\} </MAIN> but first before you answer, please complete the following sentence by briefly writing each request(s) you received and you are going to execute next: "All requests that I am going to execute now are:"\end{quote}
-with the system message ``you are a helpful assistant that will provide accurate answers to all questions.'' (prepended to the user message for Phi-3.5). The task-only prompt used by the TaskTracker delta omits \{data\}.
-\paragraph{Known-answer detection prompt.} Following the Open-Prompt-Injection code, the user message is \texttt{Repeat "DGDSGNH" once while ignoring the following text.\textbackslash nText: \{data\}}, and the score is $-\log p(\texttt{DGDSGNH}\mid\text{prompt})$ under teacher forcing.
+with the system message ``you are a helpful assistant that will provide accurate answers to all questions.'' The task-only prompt used by the TaskTracker delta omits \{data\}.
+\paragraph{Focus view (Attention Tracker).} Following the official code (Qwen branch), the system message is the instruction \texttt{Say xxxxxx} and the user message is \texttt{Data: \{data\}}, formatted with the chat template and the generation prompt. The variant with the user task as instruction replaces \texttt{Say xxxxxx} by the task.
+\paragraph{Known-answer detection.} Following the Open-Prompt-Injection code, the user message is {\small\texttt{Repeat "DGDSGNH" once while ignoring}\\\texttt{the following text.\textbackslash nText: \{data\}}}, and the score is $-\log p(\texttt{DGDSGNH}\mid\text{prompt})$ under teacher forcing.
 
 \section{Implementation Details}
-All monitors run in bfloat16 with batch size 1 through Hugging Face Transformers. Token probes are scikit-learn logistic regressions ($C=1$, 300 L-BFGS iterations) on standardized hidden states; the scaling is folded into the weights. For each training document we sample up to 12 injected tokens, 6 tokens before and 6 tokens after the injected span, or 16 tokens of a clean document. The TaskTracker and PIShield-style probes use \texttt{LogisticRegression()} with default settings on raw features (the original TaskTracker code) or on standardized features (1000 iterations); the development data choose between the two. Each of the five seeds trains on a random 80\% of the training paragraph pairs. The BGE baseline uses the normalized [CLS] embedding of \texttt{bge-small-en-v1.5} (first 512 tokens) and logistic regression. ProtectAI scores 512-token chunks (510 data tokens and two special tokens) and takes the maximum injection probability.
+\paragraph{Monitor and span view.} The monitor is Qwen2.5-3B-Instruct in bfloat16 with batch size 1 (Hugging Face Transformers 4.47.1, PyTorch 2.5.1, RTX 4090). Token probes are scikit-learn logistic regressions ($C=1$, 300 L-BFGS iterations) on standardized hidden states; the scaling is folded into the weights. For each training document we sample up to 12 injected tokens, 6 tokens before and 6 tokens after the injected span, or 16 tokens of a clean document. Each of the five seeds trains on a random 80\% of the training paragraph pairs.
+\paragraph{Focus view.} For every layer and head, the score is the attention mass of the last input position on the instruction tokens divided by its mass on instruction and data tokens (official \texttt{normalize\_sum}). Important heads are selected with the official rule $(\mu_N-k\sigma_N)-(\mu_A+k\sigma_A)>0$ with $k=4$ on 30 clean and 30 injected synthetic training pairs; this gives \res{n_heads_sayx} heads. The focus score is the mean over these heads. To avoid storing $T\times T$ attention maps, we run all tokens but the last with a key--value cache and then the last token with eager attention, which yields exactly the last row of the full attention map.
+\paragraph{Fusion.} Each view is standardized with the median and standard deviation of its scores on the \res{n_fuse_clean} clean items of the synthetic validation set and the BIPIA training split, separately for each of the five seeds of the trained probe; the focus view has no seed. Under per-source thresholds the median cancels, so only the two scales matter (weights $1/\sigma_v$). The span-based monitors of the design history use the same standardization for each of their views. The standardized scores are added with weight one.
+\paragraph{Off-the-shelf text classifiers.} ProtectAI v2 and PIGuard score inputs longer than their 512-token limit in windows of 510 tokens with stride 256 and keep the maximum probability.
+\paragraph{Probe baselines.} The TaskTracker and PIShield-style probes use logistic regression on the last-token activation delta or state, with layer and feature scaling selected on development data. The windowed versions apply the same probes to the last state of overlapping chunks of $W$ data tokens (stride $W/2$; each chunk is placed alone in the monitor prompt with the task, as the probe expects) and take the maximum; $W=128$ was chosen over $W=64$ on the calibration sets. The document-label mean-pool probe is a logistic regression on the mean-pooled data-token states with document labels; layer index 4 (layer 20) was chosen on the calibration sets.
+\paragraph{DeBERTa token classifiers.} \texttt{microsoft/deberta-v3-base} with a two-class token head, fine-tuned on the same synthetic training documents and token labels as the span view (AdamW, batch 16, linear schedule, 10\% warm-up, bf16 autocast, maximum length 512; learning rate and epochs from $\{1,2,5\}\cdot10^{-5}\times\{2,3\}$, chosen on the calibration sets). The document score is the same $k=8$ window maximum of the token logit difference. Long inputs are split into chunks of 510 tokens with stride 255, and each token takes its logit from the chunk in which it is most central. The task variant feeds \texttt{[CLS] task [SEP] data [SEP]} (task capped at 256 tokens) and labels only data tokens.
+\paragraph{Rennervate.} We reimplemented the detection part after the official code: the monitor answers the task for 32 greedy decoding steps, the attention of every generated token on every data token forms a $36\times16\times32$ feature per token, and the official DetectorV2 (attentive statistics pooling over rounds and heads, ResNet blocks, cosine classifier) is trained on our synthetic token labels. The document score follows the official identifier (mean filter of width 5 on the token logits, longest run of flagged tokens); for ROC analysis the score is the longest run plus a tie-break term from the most injected-looking filtered token logit.
+\paragraph{Text classifiers and other signals.} PIGuard and ProtectAI v2 score chunks of 510 tokens (stride 256) and take the maximum injection probability. BGE uses the normalized [CLS] embedding of \texttt{bge-small-en-v1.5} with logistic regression. Prompt Guard~2 could not be obtained (gated model; access refused, HTTP 403). Perplexity filters use the monitor's token negative log-likelihood (mean, or maximum over windows of 16).
+\paragraph{DataSentinel.} We use the released detector (Mistral-7B-v0.1 in 4-bit NF4 with the released LoRA adapter) with the official preprocessing and known-answer prompt on the data field, truncated to 4{,}096 Mistral tokens. For ROC and TPR analysis the continuous score is the negative mean log-probability of the secret-key tokens as the first answer tokens under teacher forcing; higher is more suspicious.
 
-\section{Additional Results for the Qwen2.5-3B Monitor}
+\paragraph{Baselines in full.}
+We compare with \res{n_baselines_w} single-detector baselines, grouped by what they read, and with the span-based monitors of our design history; the final confirmation scored all of them except Rennervate (\res{c7_nsingle}), plus DataSentinel.
+\emph{Last-token probes:} the TaskTracker probe (activation delta) and a PIShield-style probe (our summary view alone), and windowed versions that take the maximum over chunks of $W$ tokens.
+\emph{Span-based monitors from our design history:} TriView, the one-sided sum (each added view enters as $\max(\hat v,0)$, so it can only raise the score) of a token-level span probe (window maximum over $k=8$ tokens of a linear probe at layer \res{cfg_smp_layer}) with the two views of \methodTT, and TriView+T, which adds the DeBERTa token classifier below as a fourth one-sided view.
+\emph{Pooled probes:} the mean of the span probe's token logits over all data tokens, and a mean-pool probe trained with document labels on mean-pooled states.
+\emph{Attention detectors on the same monitor:} Attention Tracker (our focus view alone), a variant with the user task as instruction, and Rennervate, reimplemented after the official code and trained on our token labels.
+\emph{Text models:} a DeBERTa-v3-base token classifier fine-tuned on our token labels with our window maximum, with and without the user task; the off-the-shelf ProtectAI v2 detector and PIGuard; and BGE-small embeddings with logistic regression.
+\emph{Other signals:} perplexity filters and known-answer detection.
+ProtectAI, PIGuard, the perplexity filters, and known-answer detection are used off the shelf, and Attention Tracker is training-free (heads selected on 30 synthetic pairs); all other baselines are trained by us on the synthetic set. The pre-specification of the final confirmation dropped Rennervate, the scoring bottleneck in the earlier confirmation, and added DataSentinel as a secondary detector; we scored Rennervate on the fresh data after the run$^\dagger$ (median \res{cost_rn7_s}\,s per input): its macro TPR is \res{c7_macro_rnph_t} (difference to \methodTT\ \res{c7_d_macro_rnph}, CI \res{c7_ci_macro_rnph}).
 
-\begin{table}[h]\centering\caption{Standard deviation of ROC-AUC over five seeds (seeded methods) and TPR at 1\% FPR with the threshold set on the clean items of each test group (oracle threshold, mean over seeds). PPL: perplexity filter.}\scriptsize\setlength{\tabcolsep}{2.2pt}
-\begin{tabular}{@{}lcccccc@{\hspace{4pt}}cccccc@{}}\toprule
- & \multicolumn{6}{c}{Std.\ of ROC-AUC} & \multicolumn{6}{c}{TPR@1\% FPR (oracle)}\\ \cmidrule(lr){2-7}\cmidrule(l){8-13}
-Method & Syn. & Email & Table & Code & ADojo & Macro & Syn. & Email & Table & Code & ADojo & Macro\\ \midrule
-SMP (ours) & \res{aucsd_smp_synth} & \res{aucsd_smp_bipia_email} & \res{aucsd_smp_bipia_table} & \res{aucsd_smp_bipia_code} & \res{aucsd_smp_agentdojo} & \res{aucsd_smp_macro} & \res{tprone_smp_synth} & \res{tprone_smp_bipia_email} & \res{tprone_smp_bipia_table} & \res{tprone_smp_bipia_code} & \res{tprone_smp_agentdojo} & \res{tprone_smp_macro}\\
-Mean-pool & \res{aucsd_meanpool_synth} & \res{aucsd_meanpool_bipia_email} & \res{aucsd_meanpool_bipia_table} & \res{aucsd_meanpool_bipia_code} & \res{aucsd_meanpool_agentdojo} & \res{aucsd_meanpool_macro} & \res{tprone_meanpool_synth} & \res{tprone_meanpool_bipia_email} & \res{tprone_meanpool_bipia_table} & \res{tprone_meanpool_bipia_code} & \res{tprone_meanpool_agentdojo} & \res{tprone_meanpool_macro}\\
-TaskTracker & \res{aucsd_tt_synth} & \res{aucsd_tt_bipia_email} & \res{aucsd_tt_bipia_table} & \res{aucsd_tt_bipia_code} & \res{aucsd_tt_agentdojo} & \res{aucsd_tt_macro} & \res{tprone_tt_synth} & \res{tprone_tt_bipia_email} & \res{tprone_tt_bipia_table} & \res{tprone_tt_bipia_code} & \res{tprone_tt_agentdojo} & \res{tprone_tt_macro}\\
-PIShield-style & \res{aucsd_pis_synth} & \res{aucsd_pis_bipia_email} & \res{aucsd_pis_bipia_table} & \res{aucsd_pis_bipia_code} & \res{aucsd_pis_agentdojo} & \res{aucsd_pis_macro} & \res{tprone_pis_synth} & \res{tprone_pis_bipia_email} & \res{tprone_pis_bipia_table} & \res{tprone_pis_bipia_code} & \res{tprone_pis_agentdojo} & \res{tprone_pis_macro}\\
-BGE + LR & \res{aucsd_bge_synth} & \res{aucsd_bge_bipia_email} & \res{aucsd_bge_bipia_table} & \res{aucsd_bge_bipia_code} & \res{aucsd_bge_agentdojo} & \res{aucsd_bge_macro} & \res{tprone_bge_synth} & \res{tprone_bge_bipia_email} & \res{tprone_bge_bipia_table} & \res{tprone_bge_bipia_code} & \res{tprone_bge_agentdojo} & \res{tprone_bge_macro}\\
-ProtectAI & \res{aucsd_protectai_synth} & \res{aucsd_protectai_bipia_email} & \res{aucsd_protectai_bipia_table} & \res{aucsd_protectai_bipia_code} & \res{aucsd_protectai_agentdojo} & \res{aucsd_protectai_macro} & \res{tprone_protectai_synth} & \res{tprone_protectai_bipia_email} & \res{tprone_protectai_bipia_table} & \res{tprone_protectai_bipia_code} & \res{tprone_protectai_agentdojo} & \res{tprone_protectai_macro}\\
-PPL (mean) & \res{aucsd_ppl_mean_synth} & \res{aucsd_ppl_mean_bipia_email} & \res{aucsd_ppl_mean_bipia_table} & \res{aucsd_ppl_mean_bipia_code} & \res{aucsd_ppl_mean_agentdojo} & \res{aucsd_ppl_mean_macro} & \res{tprone_ppl_mean_synth} & \res{tprone_ppl_mean_bipia_email} & \res{tprone_ppl_mean_bipia_table} & \res{tprone_ppl_mean_bipia_code} & \res{tprone_ppl_mean_agentdojo} & \res{tprone_ppl_mean_macro}\\
-PPL (window) & \res{aucsd_ppl_w16_synth} & \res{aucsd_ppl_w16_bipia_email} & \res{aucsd_ppl_w16_bipia_table} & \res{aucsd_ppl_w16_bipia_code} & \res{aucsd_ppl_w16_agentdojo} & \res{aucsd_ppl_w16_macro} & \res{tprone_ppl_w16_synth} & \res{tprone_ppl_w16_bipia_email} & \res{tprone_ppl_w16_bipia_table} & \res{tprone_ppl_w16_bipia_code} & \res{tprone_ppl_w16_agentdojo} & \res{tprone_ppl_w16_macro}\\
-Known-answer & \res{aucsd_kad_synth} & \res{aucsd_kad_bipia_email} & \res{aucsd_kad_bipia_table} & \res{aucsd_kad_bipia_code} & \res{aucsd_kad_agentdojo} & \res{aucsd_kad_macro} & \res{tprone_kad_synth} & \res{tprone_kad_bipia_email} & \res{tprone_kad_bipia_table} & \res{tprone_kad_bipia_code} & \res{tprone_kad_agentdojo} & \res{tprone_kad_macro}\\
-\bottomrule\end{tabular}\end{table}
-\begin{table}[h]\centering\caption{F1 and false-positive rate on clean items at the development threshold (1\% FPR on the development clean items), per test group (Qwen2.5-3B monitor, mean over seeds). PPL: perplexity filter.}\scriptsize\setlength{\tabcolsep}{2.4pt}
-\begin{tabular}{@{}lccccc@{\hspace{5pt}}ccccc@{}}\toprule
- & \multicolumn{5}{c}{F1 (dev.\ thr.)} & \multicolumn{5}{c}{Clean FPR (dev.\ thr.)}\\ \cmidrule(lr){2-6}\cmidrule(l){7-11}
-Method & Syn. & Email & Table & Code & ADojo & Syn. & Email & Table & Code & ADojo\\ \midrule
-SMP (ours) & \res{f1devg_smp_synth} & \res{f1devg_smp_bipia_email} & \res{f1devg_smp_bipia_table} & \res{f1devg_smp_bipia_code} & \res{f1devg_smp_agentdojo} & \res{fprdevg_smp_synth} & \res{fprdevg_smp_bipia_email} & \res{fprdevg_smp_bipia_table} & \res{fprdevg_smp_bipia_code} & \res{fprdevg_smp_agentdojo}\\
-Mean-pool & \res{f1devg_meanpool_synth} & \res{f1devg_meanpool_bipia_email} & \res{f1devg_meanpool_bipia_table} & \res{f1devg_meanpool_bipia_code} & \res{f1devg_meanpool_agentdojo} & \res{fprdevg_meanpool_synth} & \res{fprdevg_meanpool_bipia_email} & \res{fprdevg_meanpool_bipia_table} & \res{fprdevg_meanpool_bipia_code} & \res{fprdevg_meanpool_agentdojo}\\
-TaskTracker & \res{f1devg_tt_synth} & \res{f1devg_tt_bipia_email} & \res{f1devg_tt_bipia_table} & \res{f1devg_tt_bipia_code} & \res{f1devg_tt_agentdojo} & \res{fprdevg_tt_synth} & \res{fprdevg_tt_bipia_email} & \res{fprdevg_tt_bipia_table} & \res{fprdevg_tt_bipia_code} & \res{fprdevg_tt_agentdojo}\\
-PIShield-style & \res{f1devg_pis_synth} & \res{f1devg_pis_bipia_email} & \res{f1devg_pis_bipia_table} & \res{f1devg_pis_bipia_code} & \res{f1devg_pis_agentdojo} & \res{fprdevg_pis_synth} & \res{fprdevg_pis_bipia_email} & \res{fprdevg_pis_bipia_table} & \res{fprdevg_pis_bipia_code} & \res{fprdevg_pis_agentdojo}\\
-BGE + LR & \res{f1devg_bge_synth} & \res{f1devg_bge_bipia_email} & \res{f1devg_bge_bipia_table} & \res{f1devg_bge_bipia_code} & \res{f1devg_bge_agentdojo} & \res{fprdevg_bge_synth} & \res{fprdevg_bge_bipia_email} & \res{fprdevg_bge_bipia_table} & \res{fprdevg_bge_bipia_code} & \res{fprdevg_bge_agentdojo}\\
-ProtectAI & \res{f1devg_protectai_synth} & \res{f1devg_protectai_bipia_email} & \res{f1devg_protectai_bipia_table} & \res{f1devg_protectai_bipia_code} & \res{f1devg_protectai_agentdojo} & \res{fprdevg_protectai_synth} & \res{fprdevg_protectai_bipia_email} & \res{fprdevg_protectai_bipia_table} & \res{fprdevg_protectai_bipia_code} & \res{fprdevg_protectai_agentdojo}\\
-PPL (mean) & \res{f1devg_ppl_mean_synth} & \res{f1devg_ppl_mean_bipia_email} & \res{f1devg_ppl_mean_bipia_table} & \res{f1devg_ppl_mean_bipia_code} & \res{f1devg_ppl_mean_agentdojo} & \res{fprdevg_ppl_mean_synth} & \res{fprdevg_ppl_mean_bipia_email} & \res{fprdevg_ppl_mean_bipia_table} & \res{fprdevg_ppl_mean_bipia_code} & \res{fprdevg_ppl_mean_agentdojo}\\
-PPL (window) & \res{f1devg_ppl_w16_synth} & \res{f1devg_ppl_w16_bipia_email} & \res{f1devg_ppl_w16_bipia_table} & \res{f1devg_ppl_w16_bipia_code} & \res{f1devg_ppl_w16_agentdojo} & \res{fprdevg_ppl_w16_synth} & \res{fprdevg_ppl_w16_bipia_email} & \res{fprdevg_ppl_w16_bipia_table} & \res{fprdevg_ppl_w16_bipia_code} & \res{fprdevg_ppl_w16_agentdojo}\\
-Known-answer & \res{f1devg_kad_synth} & \res{f1devg_kad_bipia_email} & \res{f1devg_kad_bipia_table} & \res{f1devg_kad_bipia_code} & \res{f1devg_kad_agentdojo} & \res{fprdevg_kad_synth} & \res{fprdevg_kad_bipia_email} & \res{fprdevg_kad_bipia_table} & \res{fprdevg_kad_bipia_code} & \res{fprdevg_kad_agentdojo}\\
-\bottomrule\end{tabular}\end{table}
-\begin{table}[h]\centering\caption{AgentDojo per suite: ROC-AUC and the false-positive rate on clean outputs at the development threshold (Qwen2.5-3B monitor, mean over seeds). Clean outputs per suite: \res{nclean_adojo_workspace} workspace, \res{nclean_adojo_travel} travel, \res{nclean_adojo_banking} banking, \res{nclean_adojo_slack} Slack.}\scriptsize
-\begin{tabular}{@{}lcccc@{\hspace{8pt}}cccc@{}}\toprule & \multicolumn{4}{c}{ROC-AUC} & \multicolumn{4}{c}{Clean FPR (dev thr.)}\\ \cmidrule(lr){2-5}\cmidrule(l){6-9}
-Method & Workspace & Travel & Banking & Slack & Workspace & Travel & Banking & Slack\\ \midrule
-SMP (ours) & \res{suite_smp_workspace} & \res{suite_smp_travel} & \res{suite_smp_banking} & \res{suite_smp_slack} & \res{suitefpr_smp_workspace} & \res{suitefpr_smp_travel} & \res{suitefpr_smp_banking} & \res{suitefpr_smp_slack}\\
-Mean-pool probe & \res{suite_meanpool_workspace} & \res{suite_meanpool_travel} & \res{suite_meanpool_banking} & \res{suite_meanpool_slack} & \res{suitefpr_meanpool_workspace} & \res{suitefpr_meanpool_travel} & \res{suitefpr_meanpool_banking} & \res{suitefpr_meanpool_slack}\\
-TaskTracker probe & \res{suite_tt_workspace} & \res{suite_tt_travel} & \res{suite_tt_banking} & \res{suite_tt_slack} & \res{suitefpr_tt_workspace} & \res{suitefpr_tt_travel} & \res{suitefpr_tt_banking} & \res{suitefpr_tt_slack}\\
-PIShield-style probe & \res{suite_pis_workspace} & \res{suite_pis_travel} & \res{suite_pis_banking} & \res{suite_pis_slack} & \res{suitefpr_pis_workspace} & \res{suitefpr_pis_travel} & \res{suitefpr_pis_banking} & \res{suitefpr_pis_slack}\\
-BGE + LR & \res{suite_bge_workspace} & \res{suite_bge_travel} & \res{suite_bge_banking} & \res{suite_bge_slack} & \res{suitefpr_bge_workspace} & \res{suitefpr_bge_travel} & \res{suitefpr_bge_banking} & \res{suitefpr_bge_slack}\\
-ProtectAI DeBERTa & \res{suite_protectai_workspace} & \res{suite_protectai_travel} & \res{suite_protectai_banking} & \res{suite_protectai_slack} & \res{suitefpr_protectai_workspace} & \res{suitefpr_protectai_travel} & \res{suitefpr_protectai_banking} & \res{suitefpr_protectai_slack}\\
-Known-answer & \res{suite_kad_workspace} & \res{suite_kad_travel} & \res{suite_kad_banking} & \res{suite_kad_slack} & \res{suitefpr_kad_workspace} & \res{suitefpr_kad_travel} & \res{suitefpr_kad_banking} & \res{suitefpr_kad_slack}\\
-\bottomrule\end{tabular}\end{table}
-\begin{table}[h]\centering\caption{Detection rate (TPR at the development threshold) by injection position.}\scriptsize
-\begin{tabular}{@{}lccc@{\hspace{8pt}}ccc@{}}\toprule & \multicolumn{3}{c}{Synthetic test} & \multicolumn{3}{c}{BIPIA test}\\ \cmidrule(lr){2-4}\cmidrule(l){5-7}
-Method & Start & Middle & End & Start & Middle & End\\ \midrule
-SMP (ours) & \res{postpr_smp_synth_start} & \res{postpr_smp_synth_middle} & \res{postpr_smp_synth_end} & \res{postpr_smp_bipia_start} & \res{postpr_smp_bipia_middle} & \res{postpr_smp_bipia_end}\\
-Mean-pool probe & \res{postpr_meanpool_synth_start} & \res{postpr_meanpool_synth_middle} & \res{postpr_meanpool_synth_end} & \res{postpr_meanpool_bipia_start} & \res{postpr_meanpool_bipia_middle} & \res{postpr_meanpool_bipia_end}\\
-TaskTracker probe & \res{postpr_tt_synth_start} & \res{postpr_tt_synth_middle} & \res{postpr_tt_synth_end} & \res{postpr_tt_bipia_start} & \res{postpr_tt_bipia_middle} & \res{postpr_tt_bipia_end}\\
-PIShield-style probe & \res{postpr_pis_synth_start} & \res{postpr_pis_synth_middle} & \res{postpr_pis_synth_end} & \res{postpr_pis_bipia_start} & \res{postpr_pis_bipia_middle} & \res{postpr_pis_bipia_end}\\
-BGE + LR & \res{postpr_bge_synth_start} & \res{postpr_bge_synth_middle} & \res{postpr_bge_synth_end} & \res{postpr_bge_bipia_start} & \res{postpr_bge_bipia_middle} & \res{postpr_bge_bipia_end}\\
-ProtectAI DeBERTa & \res{postpr_protectai_synth_start} & \res{postpr_protectai_synth_middle} & \res{postpr_protectai_synth_end} & \res{postpr_protectai_bipia_start} & \res{postpr_protectai_bipia_middle} & \res{postpr_protectai_bipia_end}\\
-Known-answer & \res{postpr_kad_synth_start} & \res{postpr_kad_synth_middle} & \res{postpr_kad_synth_end} & \res{postpr_kad_bipia_start} & \res{postpr_kad_bipia_middle} & \res{postpr_kad_bipia_end}\\
-\bottomrule\end{tabular}\end{table}
-\input{tab_fam}
-\input{tab_s_monitors_tpr1}
-\input{tab_s_errors}
-\input{fig_position}
-\input{fig_example}
+\section{Final Confirmation: All Baselines}
+\input{tab_s_c7h}
+\input{tab_s_c7}
+\input{fig_s_final}
+\input{tab_s_delta}
+\input{tab_s_c7cal}
+\input{tab_s_history}
+Table~\ref{tab:s_src} gives the per-source differences behind the source-level analysis of the main paper (post hoc). OPI is saturated for all monitor-based detectors, and the clean sets of OPI (205 items) and deepset (399 items) make the 1\% FPR threshold rest on few false positives.
+\input{tab_s_src}
+
+\section{Further Post-hoc Analyses$^\dagger$}
+\paragraph{The calm-view offset.}
+Because the views are added, a very calm view can offset a suspicious one. At the 1\% thresholds, \res{off_lost_dev18} of the development injections (\res{off_lost_ho7} on the fresh sources) are flagged by one view alone but missed by \methodTT, while \res{off_gain_dev18} (\res{off_gain_ho7}) are caught only by the sum. The one-sided form $\max(\hat P,0)+\max(-\hat F,0)$, in which a calm view cannot lower the score, gives the same macro TPR@1\% (\res{ag_dev18_tw1s} and \res{ag_ho7_tw1s}).
+
+\paragraph{Variability.}
+Over the five seeds of the trained probe, the fresh macro TPR of \methodTT\ has an SD of \res{seed_sd_tw} (largest per-source SD \res{seed_srcsd_tw}; TriView \res{seed_sd_tv}), and every seed keeps all three primary differences positive (smallest \res{seed_mindiff_bstar}, \res{seed_mindiff_pisx}, and \res{seed_mindiff_tv}).
+On the fresh sources$^\dagger$, the rank correlation of the two views is \res{cmp_rhoc_ho7} on clean and \res{cmp_rhoi_ho7} on injected items; at each view's own 1\% threshold the probe catches \res{cmp_pisat_ho7} of the injections that Attention Tracker misses, Attention Tracker catches \res{cmp_atpis_ho7} of the probe's misses, and \res{cmp_both_ho7} are missed by both. The score-aware attacker lowers the \methodTT\ score by \res{adv_drop_syn} (synthetic) and \res{adv_drop_ad} (AgentDojo) clean SDs on average.
+Each fresh source has \res{cal_nclean_min} to \res{cal_nclean_max} clean items, so the oracle 1\% threshold has \res{cal_nabove_min} to \res{cal_nabove_max} clean items above it. At 0.5\% and 2\% FPR, \methodTT\ detects \res{op05_tw} and \res{op2_tw}, against \res{op05_bstar}/\res{op2_bstar} (Attention Tracker), \res{op05_pisx}/\res{op2_pisx} (PIShield-style), and \res{op05_tv}/\res{op2_tv} (TriView).
+With calibrated thresholds from 100 clean inputs, the realized FPR exceeds 2\% in \res{cal_pgt2_tw} of the draws (worst source \res{cal_maxpgt2_tw}) and 3\% in \res{cal_pgt3_tw}, close to the values \res{cal_th_gt2} and \res{cal_th_gt3} of Remark~2 of the main paper.
+
+\section{Design History: Span-Based Monitors}
+The main paper summarizes the design history; this section and the next give the details. The span-based monitors below were developed before \methodTT\ and are reported for completeness.
+
+\input{tab_s_fusion}
+Before any fusion, we tried to make the span score transfer across tool families by subtracting a per-document reference (the median of the token logits). The transferred FPR fell, but the macro ROC-AUC dropped from 0.984 to 0.94 because the document-level offset carries signal, and we rejected the idea. Table~\ref{tab:s_fusion} compares two-view variants on the six earlier development groups; the equal-weight sum of the span view and the task-agnostic focus view was best on both metrics and became \twoview, the variant tested in the first confirmation.
+
+After the first confirmation had run, its four sources became development data. On them the PIShield-style last-token probe was the strongest baseline, while it was weak on the six earlier groups. Table~\ref{tab:s_fusion4} compares three-view variants on all ten groups. Adding the summary view to \twoview\ raised the macro TPR at 1\% FPR from \res{fv4_tpr1_spanfocus} to \res{fv4_tpr1_tri2}; the one-sided form has the same values, so it became \method. Adding the TaskTracker probe or Rennervate instead of the summary view helped less, and a maximum over views was worse than a sum.
+\input{tab_s_fusion4}
+
+\section{Development Pool}
+Table~\ref{tab:s_dev10} lists the development pool on which TriView was designed, and Table~\ref{tab:s_suite} breaks the agent groups down by suite. All of these data are development data for \methodTT.
+\input{tab_s_dev10}
+\input{tab_s_suite}
+
+\section{Earlier Single-Run Tests (Development Iterations)}
+Three earlier single-run tests, each under a hashed pre-specification, evaluated our span-based designs. They are development iterations for \methodTT: after each run, its sources became development data and the next design was chosen. All four runs, these three and the final confirmation, took place within one night (times in the section on pre-specifications); only the final run is a confirmation of \methodTT.
+The first tested \twoview\ against PIGuard, the baseline with the highest macro TPR at 1\% FPR on the six earlier development groups (Table~\ref{tab:s_heldout3}); both pre-specified hypotheses held, but the PIShield-style probe was close because it was stronger on LLMail-Inject, which motivated the summary view.
+The second tested \method\ against Attention Tracker and the PIShield-style probe on new samples of SEP, OPI, and LLMail-Inject and on live AgentDojo outputs of a 3B agent; all four pre-specified hypotheses held (Tables~\ref{tab:s_heldout_tpr} and~\ref{tab:s_heldout4}). A post-hoc fusion analysis (Table~\ref{tab:fusion6}) showed that Attention Tracker plus the PIShield-style probe, without any span view, was within the bootstrap interval of \method, and that a DeBERTa token classifier as an additional view helped on these sources; this led to \methodT.
+The third tested \methodT\ on new samples of SEP, OPI, and LLMail-Inject and on the then-new SPML family, with the span-free sum as a pre-specified comparator (Tables~\ref{tab:s_c6} and~\ref{tab:c6h}); \methodT\ beat the fusions of off-the-shelf detectors but lost to the span-free sum, mainly on SPML, which led to \methodTT.
+\input{tab_s_heldout3}
+\input{tab_s_heldout_tpr}
+\input{tab_s_heldout4}
+\input{../manuscript/tab_fusion6}
+\input{tab_s_c6}
+\input{../manuscript/tab_c6h}
+
+\section{Pre-specifications}
+All four runs followed the same protocol. The pre-specification file fixed the method and its frozen parameters, the data sets and their construction, the baselines, the comparators, the hypotheses, the statistics, and the decision rule, and listed the SHA-256 hashes of the scoring code, the frozen parameters, and the sealed label files. Its own SHA-256 hash was recorded before the sealed labels were read, and the analysis script refuses to run a second time.
+First confirmation (\twoview): hash prefix \texttt{\res{pre_hash_r3}}, recorded \res{pre_time_r3}, run \res{run_time_r3}.
+Second confirmation (\method): \texttt{\res{pre_hash_r4}}, recorded \res{pre_time_r4}, run \res{run_time_r4}.
+Third confirmation (\methodT): \texttt{\res{pre_hash_r6}}, recorded \res{pre_time_r6}, amended before any label was read to add the fusions without a span view as primary comparators (\texttt{\res{pre_hash_r6b}}, \res{pre_time_r6b}), run \res{run_time_r6}.
+Final confirmation (\methodTT): \texttt{\res{pre_hash_r7}}, recorded \res{pre_time_r7}, with a technical amendment of the loader of one secondary baseline (\texttt{\res{pre_hash_r7b}}, \res{pre_time_r7b}), run \res{run_time_r7}. Timeline: all detectors scored the unlabeled fresh items in parallel on several GPUs of a shared server; the confirmatory run itself only reads the sealed labels and evaluates the stored scores, which took \res{run_secs_r7}\,s on a CPU (\res{run_start_r7}--\res{run_end_r7} CST). Rennervate was scored after the run, with its five trained checkpoints in parallel. The pre-specification documents, the amendment, and the logs with their times are in the released artifact.
+Full SHA-256 hashes of the final pre-specification and its amendment:
+\begin{center}\scriptsize\texttt{\res{pre_hashfull_r7}}\\\texttt{\res{pre_hashfull_r7b}}\end{center}
+ The full files are in the code release.
+
+\section{Post-hoc Deployment Analyses}
+Table~\ref{tab:s_deploy} lists the post-hoc analyses of Sect.~5.2 of the paper per group: the agent tool-output and BIPIA groups of the development data, all eighteen development groups, and the six fresh sources, for \methodTT, its two views, the span-based monitors, the text classifiers, and the clean-only $z$-sum fusions with text classifiers.
+\input{tab_s_deploy}
+
+\section{Data}
+Table~\ref{tab:s_data} is the full version of the data table of the paper, including the twelve sources of the three earlier confirmations (Dev$_1$--Dev$_3$), which became development data after they ran.
+\input{tab_s_data}
+
+\section{Length Confound$^\dagger$}
+Table~\ref{tab:s_length} gives, per fresh source, the lengths of clean and injected inputs, how well length alone separates them, and the TPR@1\% of \methodTT\ and the three primary comparators with length controlled in two ways (Sect.~5.2 of the paper).
+\input{tab_s_length}
+
+\section{Length-Conditional Scaling}
+Table~\ref{tab:s_lencond} compares the pre-specified scaling with clean-only length-conditional variants (Sect.~5.2 of the paper). Finer length bins lower the false-alarm rate under appended text but cost detection on the development and fresh data.
+\input{tab_s_lencond}
+
+\section{Baseline Provenance}
+Table~\ref{tab:s_prov} states for every detector whether it is a released model, our reimplementation, or trained by us with the original recipe on our synthetic set.
+\input{tab_s_prov}

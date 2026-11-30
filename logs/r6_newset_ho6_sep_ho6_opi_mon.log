@@ -1,0 +1,43 @@
+== ho6_sep Mon Nov 30 05:18:01 CST 2026
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:12<00:12, 12.01s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:18<00:00,  8.51s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:18<00:00,  9.03s/it]
+$REMOTE_ROOT/papers/B5/code/extract.py:59: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  P = torch.load(probe_file)  # dict: W [n_layers, D, n_cols] float32, b [n_layers, n_cols], kind list per col
+ho6_sep shard 0 done, 47s
+ho6_sep shard 1 done, 93s
+ho6_sep shard 2 done, 141s
+ho6_sep shard 3 done, 186s
+DONE $REMOTE_ROOT/papers/B5/results/r3/cache_base/qwen3b_ho6_sep_eval_1f57fa62ffdffd5b
+== ho6_opi Mon Nov 30 05:21:36 CST 2026
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.54s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.17s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.22s/it]
+$REMOTE_ROOT/papers/B5/code/extract.py:59: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  P = torch.load(probe_file)  # dict: W [n_layers, D, n_cols] float32, b [n_layers, n_cols], kind list per col
+ho6_opi shard 0 done, 41s
+ho6_opi shard 1 done, 80s
+DONE $REMOTE_ROOT/papers/B5/results/r3/cache_base/qwen3b_ho6_opi_eval_1b1006e8a19e4998
+ALLDONE Mon Nov 30 05:23:08 CST 2026
+== ho6_sep Mon Nov 30 05:23:08 CST 2026
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.50s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.15s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.20s/it]
+ho6_sep shard 0 70s
+ho6_sep shard 1 136s
+ho6_sep shard 2 190s
+ho6_sep shard 3 201s
+DONE ho6_sep
+== ho6_opi Mon Nov 30 05:26:39 CST 2026
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.60s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.17s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.23s/it]
+ho6_opi shard 0 68s
+ho6_opi shard 1 111s
+DONE ho6_opi
+ALLDONE Mon Nov 30 05:28:40 CST 2026
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.93s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.36s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.45s/it]
+We detected that you are passing `past_key_values` as a tuple of tuples. This is deprecated and will be removed in v4.47. Please convert your cache or use an appropriate `Cache` class (https://huggingface.co/docs/transformers/kv_cache#legacy-cache-format)
+ho6_sep 0 1600
+ho6_sep 500 1600
+ho6_sep 1000 1600
+ho6_sep 1500 1600
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/attn_tracker/ho6_sep.json 1600 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/attn_tracker_sayx/ho6_sep.json 1600 skipped 0
+ho6_opi 0 794
+ho6_opi 500 794
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/attn_tracker/ho6_opi.json 794 skipped 0
+wrote $REMOTE_ROOT/papers/B5/results/r3/scores/attn_tracker_sayx/ho6_opi.json 794 skipped 0
+MON_DONE Mon Nov 30 05:35:25 CST 2026

@@ -1,0 +1,25 @@
+\begin{table}[t]
+\centering
+\caption{Post-hoc fusion analysis$^\dagger$ of the second confirmation, which led to \methodT. All scores standardized on the same clean calibration outputs; existing detectors summed with clean-SD scaling only (no fitted weights). Dev.: macro TPR@1\% over the ten development groups at that time (used to select the best pairs and triples among \rescell{ph6_ncombos} combinations); Dev$_2$: the four sources of the second confirmation (macro TPR@1\%, worst source, macro ROC-AUC) and the bootstrap 95\% CI of \method\ minus the row. $^\ddagger$: contains a detector trained by us. AT: Attention Tracker.}
+\label{tab:fusion6}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{\begin{tabular}{@{}lccccc@{}}
+\toprule
+ & Dev. & \multicolumn{4}{c}{Dev$_2$} \\
+\cmidrule(lr){2-2}\cmidrule(lr){3-6}
+Score & TPR@1\% & TPR@1\% & Worst & AUC & \method\ $-$ row \\
+\midrule
+\method\ (pre-specified) & \rescell{ph6_triview_dev10_tpr1} & \rescell{ph6_triview_heldout_tpr1} & \rescell{ph6_triview_heldout_min_tpr1} & \rescell{ph6_triview_heldout_auc} & -- \\
+\methodT: \method\ + [DeBERTa cls.]$_+$ & \rescell{ph6_fourview_dev10_tpr1} & \rescell{ph6_fourview_heldout_tpr1} & \rescell{ph6_fourview_heldout_min_tpr1} & \rescell{ph6_fourview_heldout_auc} & \rescell{ph6_fourview_d} {\scriptsize\rescell{ph6_fourview_ci}} \\
+\midrule
+DeBERTa cls.\ + AT + PIShield (best triple)$^\ddagger$ & \rescell{ph6_best3_dev10_tpr1} & \rescell{ph6_best3_heldout_tpr1} & \rescell{ph6_best3_heldout_min_tpr1} & \rescell{ph6_best3_heldout_auc} & \rescell{ph6_best3_d} {\scriptsize\rescell{ph6_best3_ci}} \\
+DeBERTa cls.\ + TaskTracker (best pair)$^\ddagger$ & \rescell{ph6_best2_dev10_tpr1} & \rescell{ph6_best2_heldout_tpr1} & \rescell{ph6_best2_heldout_min_tpr1} & \rescell{ph6_best2_heldout_auc} & \rescell{ph6_best2_d} {\scriptsize\rescell{ph6_best2_ci}} \\
+\midrule
+AT + PIShield-style$^\ddagger$ & \rescell{ph6_atpis_dev10_tpr1} & \rescell{ph6_atpis_heldout_tpr1} & \rescell{ph6_atpis_heldout_min_tpr1} & \rescell{ph6_atpis_heldout_auc} & \rescell{ph6_atpis_d} {\scriptsize\rescell{ph6_atpis_ci}} \\
+AT + PIShield-style + TaskTracker$^\ddagger$ & \rescell{ph6_atpistt_dev10_tpr1} & \rescell{ph6_atpistt_heldout_tpr1} & \rescell{ph6_atpistt_heldout_min_tpr1} & \rescell{ph6_atpistt_heldout_auc} & \rescell{ph6_atpistt_d} {\scriptsize\rescell{ph6_atpistt_ci}} \\
+AT + PIGuard (best pair, off the shelf) & \rescell{ph6_ots2_dev10_tpr1} & \rescell{ph6_ots2_heldout_tpr1} & \rescell{ph6_ots2_heldout_min_tpr1} & \rescell{ph6_ots2_heldout_auc} & \rescell{ph6_ots2_d} {\scriptsize\rescell{ph6_ots2_ci}} \\
+AT + PIGuard + perplexity (best triple, off the shelf) & \rescell{ph6_ots3_dev10_tpr1} & \rescell{ph6_ots3_heldout_tpr1} & \rescell{ph6_ots3_heldout_min_tpr1} & \rescell{ph6_ots3_heldout_auc} & \rescell{ph6_ots3_d} {\scriptsize\rescell{ph6_ots3_ci}} \\
+\bottomrule
+\end{tabular}}
+\end{table}

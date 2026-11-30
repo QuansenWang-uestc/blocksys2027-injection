@@ -42,7 +42,7 @@ def main():
     ap.add_argument('--no_kv_cache', action='store_true')  # NOT used for any reported number (see docstring)
     ap.add_argument('--lean_hs', action='store_true')  # keep only the needed hidden states (same computation; see fwd)
     a = ap.parse_args()
-    torch.cuda.set_per_process_memory_fraction(0.30)
+    torch.cuda.set_per_process_memory_fraction(float(os.environ.get('B5_MEMFRAC', '0.30')))  # local shared GPU: 0.30; mus1 RTX 4090: 0.6
     UC = {'use_cache': False} if a.no_kv_cache else {}
     torch.manual_seed(0)
     M = MODELS[a.model]; layers = M['layers']

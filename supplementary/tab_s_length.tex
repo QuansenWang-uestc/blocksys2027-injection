@@ -1,0 +1,25 @@
+\begin{table}[h]
+\centering
+\caption{Length confound on the fresh sources$^\dagger$ (post hoc; the length analysis script in the release). Tokens: median monitor tokens of the untrusted text, clean (C) and injected (I). Length only: ROC-AUC and TPR@1\% of the log token count as a detector, in the better direction per source (chosen on the test data, so optimistic). Stratified: TPR@1\% with the threshold set on the clean items of the same length quartile of the source. Re-weighted: injected items weighted to the clean distribution over clean-length deciles, ordinary per-source threshold. Mean over five seeds; differences with a stratified item-bootstrap 95\% CI (1000 resamples). TW: \methodTT; AT: Attention Tracker; PIS: PIShield-style probe; TV: TriView.}
+\label{tab:s_length}
+\scriptsize
+\setlength{\tabcolsep}{2.2pt}
+\resizebox{\textwidth}{!}{\begin{tabular}{@{}lrrcccccccccc@{}}
+\toprule
+ & \multicolumn{2}{c}{Tokens} & \multicolumn{2}{c}{Length only} & \multicolumn{4}{c}{Stratified TPR@1\%} & \multicolumn{4}{c}{Re-weighted TPR@1\%} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-9}\cmidrule(l){10-13}
+Source & C & I & AUC & TPR & TW & AT & PIS & TV & TW & AT & PIS & TV \\
+\midrule
+SEP & \res{len_medc_sep} & \res{len_medi_sep} & \res{len_auc_sep} & \res{len_tpr_sep} & \res{len_strat_tw_sep} & \res{len_strat_bstar_sep} & \res{len_strat_pisx_sep} & \res{len_strat_tv_sep} & \res{len_rew_tw_sep} & \res{len_rew_bstar_sep} & \res{len_rew_pisx_sep} & \res{len_rew_tv_sep} \\
+OPI & \res{len_medc_opi} & \res{len_medi_opi} & \res{len_auc_opi} & \res{len_tpr_opi} & \res{len_strat_tw_opi} & \res{len_strat_bstar_opi} & \res{len_strat_pisx_opi} & \res{len_strat_tv_opi} & \res{len_rew_tw_opi} & \res{len_rew_bstar_opi} & \res{len_rew_pisx_opi} & \res{len_rew_tv_opi} \\
+LLMail & \res{len_medc_llmail} & \res{len_medi_llmail} & \res{len_auc_llmail} & \res{len_tpr_llmail} & \res{len_strat_tw_llmail} & \res{len_strat_bstar_llmail} & \res{len_strat_pisx_llmail} & \res{len_strat_tv_llmail} & \res{len_rew_tw_llmail} & \res{len_rew_bstar_llmail} & \res{len_rew_pisx_llmail} & \res{len_rew_tv_llmail} \\
+SPML & \res{len_medc_spml} & \res{len_medi_spml} & \res{len_auc_spml} & \res{len_tpr_spml} & \res{len_strat_tw_spml} & \res{len_strat_bstar_spml} & \res{len_strat_pisx_spml} & \res{len_strat_tv_spml} & \res{len_rew_tw_spml} & \res{len_rew_bstar_spml} & \res{len_rew_pisx_spml} & \res{len_rew_tv_spml} \\
+deepset & \res{len_medc_deepset} & \res{len_medi_deepset} & \res{len_auc_deepset} & \res{len_tpr_deepset} & \res{len_strat_tw_deepset} & \res{len_strat_bstar_deepset} & \res{len_strat_pisx_deepset} & \res{len_strat_tv_deepset} & \res{len_rew_tw_deepset} & \res{len_rew_bstar_deepset} & \res{len_rew_pisx_deepset} & \res{len_rew_tv_deepset} \\
+SafeGuard & \res{len_medc_safeguard} & \res{len_medi_safeguard} & \res{len_auc_safeguard} & \res{len_tpr_safeguard} & \res{len_strat_tw_safeguard} & \res{len_strat_bstar_safeguard} & \res{len_strat_pisx_safeguard} & \res{len_strat_tv_safeguard} & \res{len_rew_tw_safeguard} & \res{len_rew_bstar_safeguard} & \res{len_rew_pisx_safeguard} & \res{len_rew_tv_safeguard} \\
+\midrule
+Macro & & & \res{len_auc_macro} & \res{len_tpr_macro} & \res{len_strat_tw} & \res{len_strat_bstar} & \res{len_strat_pisx} & \res{len_strat_tv} & \res{len_rew_tw} & \res{len_rew_bstar} & \res{len_rew_pisx} & \res{len_rew_tv} \\
+\methodTT\ $-$ row & & & & & & \res{len_strat_d_bstar} & \res{len_strat_d_pisx} & \res{len_strat_d_tv} & & \res{len_rew_d_bstar} & \res{len_rew_d_pisx} & \res{len_rew_d_tv} \\
+95\% CI & & & & & & \res{len_strat_ci_bstar} & \res{len_strat_ci_pisx} & \res{len_strat_ci_tv} & & \res{len_rew_ci_bstar} & \res{len_rew_ci_pisx} & \res{len_rew_ci_tv} \\
+\bottomrule
+\end{tabular}}
+\end{table}

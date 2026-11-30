@@ -1,0 +1,7 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:30<00:30, 30.28s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:39<00:00, 18.00s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:39<00:00, 19.85s/it]
+ho6_spml shard 0 140s
+ho6_spml shard 1 285s
+ho6_spml shard 2 411s
+ho6_spml shard 3 436s
+DONE ho6_spml
+X3_DONE

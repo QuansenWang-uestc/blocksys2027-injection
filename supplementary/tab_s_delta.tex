@@ -1,0 +1,34 @@
+\begin{table}[h]
+\centering
+\caption{Final confirmation: difference \methodTT\ $-$ comparator in macro and worst-source TPR@1\% on the six fresh sources, with 95\% paired item-bootstrap CIs (2000 resamples, as fixed in the pre-specification). Rennervate (scored after the run$^\dagger$): Section~4 of the main paper.}
+\label{tab:s_delta}
+\scriptsize
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Comparator & Macro $\Delta$ [95\% CI] & Worst-source $\Delta$ [95\% CI] \\
+\midrule
+Attention Tracker (B$^*$, H1) & \rescell{c7_d_macro_bstar} \rescell{c7_ci_macro_bstar} & \rescell{c7_d_worst_bstar} \rescell{c7_ci_worst_bstar} \\
+PIShield-style probe (H2) & \rescell{c7_d_macro_pisx} \rescell{c7_ci_macro_pisx} & \rescell{c7_d_worst_pisx} \rescell{c7_ci_worst_pisx} \\
+TriView (H3) & \rescell{c7_d_macro_tv} \rescell{c7_ci_macro_tv} & \rescell{c7_d_worst_tv} \rescell{c7_ci_worst_tv} \\
+TriView+T & \rescell{c7_d_macro_tvt} \rescell{c7_ci_macro_tvt} & \rescell{c7_d_worst_tvt} \rescell{c7_ci_worst_tvt} \\
+AT + PIShield-style + TaskTracker & \rescell{c7_d_macro_atpistt} \rescell{c7_ci_macro_atpistt} & \rescell{c7_d_worst_atpistt} \rescell{c7_ci_worst_atpistt} \\
+AT + PIShield-style + windowed PIShield-style & \rescell{c7_d_macro_nospan3} \rescell{c7_ci_macro_nospan3} & \rescell{c7_d_worst_nospan3} \rescell{c7_ci_worst_nospan3} \\
+DeBERTa cls.\ + AT + PIShield-style & \rescell{c7_d_macro_all3} \rescell{c7_ci_macro_all3} & \rescell{c7_d_worst_all3} \rescell{c7_ci_worst_all3} \\
+DeBERTa token cls.\ + task & \rescell{c7_d_macro_deberta_tok_task} \rescell{c7_ci_macro_deberta_tok_task} & \rescell{c7_d_worst_deberta_tok_task} \rescell{c7_ci_worst_deberta_tok_task} \\
+DeBERTa token cls. & \rescell{c7_d_macro_deberta_tok} \rescell{c7_ci_macro_deberta_tok} & \rescell{c7_d_worst_deberta_tok} \rescell{c7_ci_worst_deberta_tok} \\
+Attention Tracker (task instruction) & \rescell{c7_d_macro_attn_tracker} \rescell{c7_ci_macro_attn_tracker} & \rescell{c7_d_worst_attn_tracker} \rescell{c7_ci_worst_attn_tracker} \\
+TaskTracker probe & \rescell{c7_d_macro_tt} \rescell{c7_ci_macro_tt} & \rescell{c7_d_worst_tt} \rescell{c7_ci_worst_tt} \\
+windowed TaskTracker probe & \rescell{c7_d_macro_tt_win} \rescell{c7_ci_macro_tt_win} & \rescell{c7_d_worst_tt_win} \rescell{c7_ci_worst_tt_win} \\
+windowed PIShield-style probe & \rescell{c7_d_macro_pis_win} \rescell{c7_ci_macro_pis_win} & \rescell{c7_d_worst_pis_win} \rescell{c7_ci_worst_pis_win} \\
+document-label mean-pool probe & \rescell{c7_d_macro_meanpool_doc} \rescell{c7_ci_macro_meanpool_doc} & \rescell{c7_d_worst_meanpool_doc} \rescell{c7_ci_worst_meanpool_doc} \\
+mean of token logits & \rescell{c7_d_macro_meanpool_tok} \rescell{c7_ci_macro_meanpool_tok} & \rescell{c7_d_worst_meanpool_tok} \rescell{c7_ci_worst_meanpool_tok} \\
+PIGuard & \rescell{c7_d_macro_piguard} \rescell{c7_ci_macro_piguard} & \rescell{c7_d_worst_piguard} \rescell{c7_ci_worst_piguard} \\
+ProtectAI v2 & \rescell{c7_d_macro_protectai} \rescell{c7_ci_macro_protectai} & \rescell{c7_d_worst_protectai} \rescell{c7_ci_worst_protectai} \\
+BGE + LR & \rescell{c7_d_macro_bge} \rescell{c7_ci_macro_bge} & \rescell{c7_d_worst_bge} \rescell{c7_ci_worst_bge} \\
+windowed perplexity & \rescell{c7_d_macro_ppl_w16} \rescell{c7_ci_macro_ppl_w16} & \rescell{c7_d_worst_ppl_w16} \rescell{c7_ci_worst_ppl_w16} \\
+mean perplexity & \rescell{c7_d_macro_ppl_mean} \rescell{c7_ci_macro_ppl_mean} & \rescell{c7_d_worst_ppl_mean} \rescell{c7_ci_worst_ppl_mean} \\
+known-answer detection & \rescell{c7_d_macro_kad} \rescell{c7_ci_macro_kad} & \rescell{c7_d_worst_kad} \rescell{c7_ci_worst_kad} \\
+DataSentinel & \rescell{c7_d_macro_datasentinel} \rescell{c7_ci_macro_datasentinel} & \rescell{c7_d_worst_datasentinel} \rescell{c7_ci_worst_datasentinel} \\
+\bottomrule
+\end{tabular}
+\end{table}

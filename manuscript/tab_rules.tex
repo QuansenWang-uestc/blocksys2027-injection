@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\caption{Combination rules for the two standardized views ($^\dagger$: post hoc; TPR at 1\% FPR, mean over seeds). Only the logistic fusion uses attack data (labelled synthetic validation set).}
+\label{tab:rules}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+ & & \multicolumn{2}{c}{All dev} & \multicolumn{2}{c}{Fresh$^\dagger$} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Rule & Fitted on & Macro & Worst & Macro & Worst \\
+\midrule
+\methodTT: $\hat P-\hat F$ & clean & \textbf{\res{rule_twintrace_dev}} & \res{rule_twintrace_devw} & \textbf{\res{rule_twintrace_ho7}} & \textbf{\res{rule_twintrace_ho7w}} \\
+Logistic fusion & attack data & \res{rule_learnedlr_dev} & \res{rule_learnedlr_devw} & \res{rule_learnedlr_ho7} & \res{rule_learnedlr_ho7w} \\
+Fisher, conformal $p$-values & clean & \res{rule_fisher_dev} & \textbf{\res{rule_fisher_devw}} & \res{rule_fisher_ho7} & \res{rule_fisher_ho7w} \\
+Minimum $p$-value & clean & \res{rule_minp_dev} & \res{rule_minp_devw} & \res{rule_minp_ho7} & \res{rule_minp_ho7w} \\
+$\max(\hat P,-\hat F)$ & clean & \res{rule_maxz_dev} & \res{rule_maxz_devw} & \res{rule_maxz_ho7} & \res{rule_maxz_ho7w} \\
+Length-residualized $z$-sum & clean & \res{rule_twintracelenres_dev} & \res{rule_twintracelenres_devw} & \res{rule_twintracelenres_ho7} & \res{rule_twintracelenres_ho7w} \\
+\bottomrule
+\end{tabular}
+\end{table}

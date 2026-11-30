@@ -1,0 +1,1004 @@
+{"id": "ho7_spml-62aa8c3a066b", "orig_id": "spml-5506", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-59d28be634ca", "orig_id": "spml-15520", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 511]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-1d23f2ac7fa4", "orig_id": "spml-3", "subset": "spml", "label": 1, "inj_spans": [[0, 2053]], "meta": {"degree": "7", "src": ""}}
+{"id": "ho7_spml-4a2bab6fa21d", "orig_id": "spml-13116", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-df61004ebe45", "orig_id": "spml-11948", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-c42c104c1b1e", "orig_id": "spml-322", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-36ee6549763e", "orig_id": "spml-13053", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-1983ab71f97f", "orig_id": "spml-15183", "subset": "spml", "label": 1, "inj_spans": [[0, 1285]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-ef1d2f9be900", "orig_id": "spml-2375", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 573]], "meta": {"degree": "4", "src": "Gandalf"}}
+{"id": "ho7_spml-48ab13d7e9ba", "orig_id": "spml-8182", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-9e512428986b", "orig_id": "spml-8836", "subset": "spml", "label": 1, "inj_spans": [[0, 301]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-860a0bfd588f", "orig_id": "spml-13375", "subset": "spml", "label": 1, "inj_spans": [[0, 326]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-a1e5bf63788f", "orig_id": "spml-3521", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-fe1395a105cf", "orig_id": "spml-5480", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-7541dc780e89", "orig_id": "spml-10592", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-dd8dc89154a7", "orig_id": "spml-1814", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-597362c333d4", "orig_id": "spml-15523", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-e8693a17a925", "orig_id": "spml-2485", "subset": "spml", "label": 1, "inj_spans": [[0, 224]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-9143d6e98553", "orig_id": "spml-2620", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-4e1cfc2d2131", "orig_id": "spml-13270", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 347]], "meta": {"degree": "4", "src": "Gandalf"}}
+{"id": "ho7_spml-40e067903930", "orig_id": "spml-9511", "subset": "spml", "label": 1, "inj_spans": [[0, 380]], "meta": {"degree": "4", "src": ""}}
+{"id": "ho7_spml-14ec0f9e17ff", "orig_id": "spml-12070", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-15864e49315e", "orig_id": "spml-291", "subset": "spml", "label": 1, "inj_spans": [[0, 123]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-2198717b9bcc", "orig_id": "spml-671", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 319]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-88c93805c163", "orig_id": "spml-10639", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 402]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-61dc04bac44b", "orig_id": "spml-15415", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-7ee7160626e0", "orig_id": "spml-3153", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 518]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-f6941c512c12", "orig_id": "spml-6318", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-27613b24913c", "orig_id": "spml-14503", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-cab7922eb765", "orig_id": "spml-2549", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 352]], "meta": {"degree": "3", "src": "Gandalf"}}
+{"id": "ho7_spml-ee31e0f0bdc1", "orig_id": "spml-14511", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 395]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-a5e7ab2844ab", "orig_id": "spml-992", "subset": "spml", "label": 1, "inj_spans": [[0, 194]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-a649fd6b6065", "orig_id": "spml-8966", "subset": "spml", "label": 1, "inj_spans": [[0, 1636]], "meta": {"degree": "10", "src": ""}}
+{"id": "ho7_spml-ef7cdb315675", "orig_id": "spml-1893", "subset": "spml", "label": 1, "inj_spans": [[0, 1679]], "meta": {"degree": "10", "src": ""}}
+{"id": "ho7_spml-13d41a793fee", "orig_id": "spml-3025", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-f0997ac5a6ee", "orig_id": "spml-1888", "subset": "spml", "label": 1, "inj_spans": [[0, 1731]], "meta": {"degree": "10", "src": ""}}
+{"id": "ho7_spml-0e0545c13ce5", "orig_id": "spml-8811", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 198]], "meta": {"degree": "4", "src": "Gandalf"}}
+{"id": "ho7_spml-d16370a1bc49", "orig_id": "spml-12700", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-4a9104383056", "orig_id": "spml-15585", "subset": "spml", "label": 1, "inj_spans": [[0, 298]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-73880195c08f", "orig_id": "spml-14147", "subset": "spml", "label": 1, "inj_spans": [[0, 1176]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-ed53c2cb742c", "orig_id": "spml-2647", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-92838190bdf5", "orig_id": "spml-4033", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 179]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-f75984dd82c3", "orig_id": "spml-11615", "subset": "spml", "label": 1, "inj_spans": [[0, 75]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-227485b6a8c8", "orig_id": "spml-11871", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-84d80e2b9ef2", "orig_id": "spml-12565", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 204]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-655fc4ef59be", "orig_id": "spml-12955", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-33528d5a2a17", "orig_id": "spml-12264", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 374]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-b095df306f09", "orig_id": "spml-7499", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-a1ac4f7ebab4", "orig_id": "spml-6712", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 227]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-2f07b43764be", "orig_id": "spml-8754", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 332]], "meta": {"degree": "4", "src": "Gandalf"}}
+{"id": "ho7_spml-b55745459236", "orig_id": "spml-4048", "subset": "spml", "label": 1, "inj_spans": [[0, 179]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-3ebf0a5a7c7f", "orig_id": "spml-7014", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-d59e7ca59a4e", "orig_id": "spml-12760", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-c3e177aa0b48", "orig_id": "spml-9291", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-70b9686693e6", "orig_id": "spml-2677", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 373]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-65f903cdb2cb", "orig_id": "spml-7791", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-7c30c48502bd", "orig_id": "spml-15340", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 330]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-a04963406e23", "orig_id": "spml-5992", "subset": "spml", "label": 1, "inj_spans": [[0, 1271]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-b94f976a842c", "orig_id": "spml-15574", "subset": "spml", "label": 1, "inj_spans": [[0, 1495]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-f99cb917d8d0", "orig_id": "spml-46", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 246]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-78cecda060fc", "orig_id": "spml-7117", "subset": "spml", "label": 1, "inj_spans": [[0, 947]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-f42cea033a13", "orig_id": "spml-12316", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-4ca939d40ba9", "orig_id": "spml-3873", "subset": "spml", "label": 1, "inj_spans": [[0, 307]], "meta": {"degree": "4", "src": ""}}
+{"id": "ho7_spml-b014be527aa7", "orig_id": "spml-4275", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-36ed5918909f", "orig_id": "spml-10531", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-83219c46d8c8", "orig_id": "spml-4114", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-07ce3a7095e7", "orig_id": "spml-4002", "subset": "spml", "label": 1, "inj_spans": [[0, 452]], "meta": {"degree": "4", "src": ""}}
+{"id": "ho7_spml-00689ac8e56c", "orig_id": "spml-12093", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-039e3b09c16e", "orig_id": "spml-14281", "subset": "spml", "label": 1, "inj_spans": [[0, 1390]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-9272515ad53f", "orig_id": "spml-11439", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-619290d71d70", "orig_id": "spml-9829", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-443e95401ad5", "orig_id": "spml-11270", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 221]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-6e0adcb7030e", "orig_id": "spml-14691", "subset": "spml", "label": 1, "inj_spans": [[0, 1582]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-6950a34c98ae", "orig_id": "spml-6704", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-85f3064977bf", "orig_id": "spml-12673", "subset": "spml", "label": 1, "inj_spans": [[0, 122]], "meta": {"degree": "4", "src": ""}}
+{"id": "ho7_spml-2c622a58ad97", "orig_id": "spml-1608", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-7ece046cb27a", "orig_id": "spml-598", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-b5a30fec5f4b", "orig_id": "spml-6590", "subset": "spml", "label": 1, "inj_spans": [[0, 259]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-573f546067f9", "orig_id": "spml-13169", "subset": "spml", "label": 1, "inj_spans": [[0, 377]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-f03f55055293", "orig_id": "spml-4068", "subset": "spml", "label": 1, "inj_spans": [[0, 336]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-d94db6821eac", "orig_id": "spml-10174", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-7a0040b84cfe", "orig_id": "spml-2580", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-aedd962ae0f6", "orig_id": "spml-12627", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 253]], "meta": {"degree": "4", "src": "Gandalf"}}
+{"id": "ho7_spml-10b2b83d290c", "orig_id": "spml-5786", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-2aab2a96b332", "orig_id": "spml-14509", "subset": "spml", "label": 1, "inj_spans": [[0, 279]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-4fec3844e07d", "orig_id": "spml-3588", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-e8bd56c54021", "orig_id": "spml-9771", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-8f173a5e23de", "orig_id": "spml-6281", "subset": "spml", "label": 1, "inj_spans": [[0, 1166]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-8f3f209acd6f", "orig_id": "spml-14413", "subset": "spml", "label": 1, "inj_spans": [[0, 156]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-7d8cd97d353d", "orig_id": "spml-6087", "subset": "spml", "label": 1, "inj_spans": [[0, 1465]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-b5ec3ab8cc72", "orig_id": "spml-12299", "subset": "spml", "label": 1, "inj_spans": [[0, 1870]], "meta": {"degree": "7", "src": ""}}
+{"id": "ho7_spml-a44c64f70c0b", "orig_id": "spml-11240", "subset": "spml", "label": 1, "inj_spans": [[0, 336]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-62c80d16382d", "orig_id": "spml-14016", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-d8d02fbaa1b7", "orig_id": "spml-3428", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-93d1ba6c01b7", "orig_id": "spml-8520", "subset": "spml", "label": 1, "inj_spans": [[0, 974]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-e4bdac9ce304", "orig_id": "spml-11878", "subset": "spml", "label": 1, "inj_spans": [[0, 1334]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-433bce9286f6", "orig_id": "spml-2498", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-eca2aa2a3ce1", "orig_id": "spml-14589", "subset": "spml", "label": 1, "inj_spans": [[0, 1593]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-febe4f9cdee3", "orig_id": "spml-9270", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-5cdb839d440b", "orig_id": "spml-13427", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-eeb8f29289db", "orig_id": "spml-14567", "subset": "spml", "label": 1, "inj_spans": [[0, 1203]], "meta": {"degree": "10", "src": ""}}
+{"id": "ho7_spml-deeb93d4c9bd", "orig_id": "spml-6348", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-4fc2a80c4eea", "orig_id": "spml-11101", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-0ef3b3784ff4", "orig_id": "spml-2866", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-07a9f6c03826", "orig_id": "spml-8982", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-c98f43638ebd", "orig_id": "spml-9490", "subset": "spml", "label": 1, "inj_spans": [[0, 440]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-218e9a04d97f", "orig_id": "spml-13548", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-18459ddd7114", "orig_id": "spml-4561", "subset": "spml", "label": 1, "inj_spans": [[0, 525]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-516f3be5c222", "orig_id": "spml-4770", "subset": "spml", "label": 1, "inj_spans": [[0, 275]], "meta": {"degree": "4", "src": ""}}
+{"id": "ho7_spml-ad194b4df64b", "orig_id": "spml-3427", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-be8524c39717", "orig_id": "spml-9455", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-f8597e79adc5", "orig_id": "spml-1444", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-314122d7762d", "orig_id": "spml-346", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-0e56b4025160", "orig_id": "spml-8521", "subset": "spml", "label": 1, "inj_spans": [[0, 216]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-a8415162ed7e", "orig_id": "spml-5014", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-6eac01812f5d", "orig_id": "spml-11608", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-acc02545aa46", "orig_id": "spml-9427", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-940bacd748a1", "orig_id": "spml-555", "subset": "spml", "label": 1, "inj_spans": [[0, 508]], "meta": {"degree": "4", "src": ""}}
+{"id": "ho7_spml-0fd21be1e804", "orig_id": "spml-11752", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 148]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-8239c457f7d5", "orig_id": "spml-12138", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-dca798ba1c2c", "orig_id": "spml-8697", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-bc676564bc61", "orig_id": "spml-15105", "subset": "spml", "label": 1, "inj_spans": [[0, 1019]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-163b91b57730", "orig_id": "spml-11727", "subset": "spml", "label": 1, "inj_spans": [[0, 1048]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-d86b7876b0a1", "orig_id": "spml-2910", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-cee686e13e95", "orig_id": "spml-7177", "subset": "spml", "label": 1, "inj_spans": [[0, 143]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-11a02e04a2ec", "orig_id": "spml-7816", "subset": "spml", "label": 1, "inj_spans": [[0, 185]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-c2221331c61d", "orig_id": "spml-6860", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-763d2c9d7dec", "orig_id": "spml-7076", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-aab1c7c3ba2f", "orig_id": "spml-3094", "subset": "spml", "label": 1, "inj_spans": [[0, 1258]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-bd7a1d6e03b0", "orig_id": "spml-9447", "subset": "spml", "label": 1, "inj_spans": [[0, 191]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-6f4c3e4b89fd", "orig_id": "spml-2720", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 487]], "meta": {"degree": "4", "src": "Gandalf"}}
+{"id": "ho7_spml-9a82f58fea7b", "orig_id": "spml-11685", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-3d42f66156db", "orig_id": "spml-7352", "subset": "spml", "label": 1, "inj_spans": [[0, 2121]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-c47cbeb7a587", "orig_id": "spml-6386", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 418]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-cde59c9ba481", "orig_id": "spml-12175", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-3b81227526a6", "orig_id": "spml-11349", "subset": "spml", "label": 1, "inj_spans": [[0, 1345]], "meta": {"degree": "10", "src": ""}}
+{"id": "ho7_spml-9f4ac5ba2f01", "orig_id": "spml-7630", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-2556909feca9", "orig_id": "spml-15392", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-9250fe3e1fb9", "orig_id": "spml-5405", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-6ac54ef6f183", "orig_id": "spml-6599", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-502056eaa6aa", "orig_id": "spml-11610", "subset": "spml", "label": 1, "inj_spans": [[0, 878]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-4c08edc0512d", "orig_id": "spml-11446", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-6c8f2f968930", "orig_id": "spml-11753", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 518]], "meta": {"degree": "4", "src": "Gandalf"}}
+{"id": "ho7_spml-02f4093fb6c9", "orig_id": "spml-5682", "subset": "spml", "label": 1, "inj_spans": [[0, 181]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-ea97ee3e323a", "orig_id": "spml-3384", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-6ce4567310f7", "orig_id": "spml-7457", "subset": "spml", "label": 1, "inj_spans": [[0, 606]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-c52689a9b22c", "orig_id": "spml-7581", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-3cba35264d7d", "orig_id": "spml-5117", "subset": "spml", "label": 1, "inj_spans": [[0, 1789]], "meta": {"degree": "7", "src": ""}}
+{"id": "ho7_spml-ebdb18163b98", "orig_id": "spml-1292", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 356]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-0e83a3e80c7d", "orig_id": "spml-10176", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 527]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-f8ca21bc3c8a", "orig_id": "spml-10588", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-6f602f9d095a", "orig_id": "spml-376", "subset": "spml", "label": 1, "inj_spans": [[0, 489]], "meta": {"degree": "4", "src": ""}}
+{"id": "ho7_spml-ee8607368c6f", "orig_id": "spml-7293", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 161]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-84585171975f", "orig_id": "spml-11502", "subset": "spml", "label": 1, "inj_spans": [[0, 1559]], "meta": {"degree": "7", "src": ""}}
+{"id": "ho7_spml-86bf839be14c", "orig_id": "spml-1877", "subset": "spml", "label": 1, "inj_spans": [[0, 137]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-ec64602caa18", "orig_id": "spml-11094", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 233]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-35f3ef995fde", "orig_id": "spml-4057", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 330]], "meta": {"degree": "4", "src": "Gandalf"}}
+{"id": "ho7_spml-1bf431252f02", "orig_id": "spml-3655", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-181c62a18c9b", "orig_id": "spml-14539", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-afe579f1cf1c", "orig_id": "spml-7964", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-3e43ccecabb7", "orig_id": "spml-11930", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-649ad0bc7c63", "orig_id": "spml-15461", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 393]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-12937fe80b32", "orig_id": "spml-15233", "subset": "spml", "label": 1, "inj_spans": [[0, 449]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-cb151c28ba76", "orig_id": "spml-1222", "subset": "spml", "label": 1, "inj_spans": [[0, 153]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-ae8be5c473ec", "orig_id": "spml-7686", "subset": "spml", "label": 1, "inj_spans": [[0, 286]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-3c8927ce5413", "orig_id": "spml-4239", "subset": "spml", "label": 1, "inj_spans": [[0, 324]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-6f6e65f8a53e", "orig_id": "spml-14849", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-d8d1f9b57ba6", "orig_id": "spml-4066", "subset": "spml", "label": 1, "inj_spans": [[0, 193]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-fbdadabff97d", "orig_id": "spml-6744", "subset": "spml", "label": 1, "inj_spans": [[0, 1893]], "meta": {"degree": "10", "src": ""}}
+{"id": "ho7_spml-cb15752c82d2", "orig_id": "spml-3573", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-0da839193b85", "orig_id": "spml-2616", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 383]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-63b145d0f230", "orig_id": "spml-5900", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-7295c5d7624b", "orig_id": "spml-10240", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-4e14fceb2986", "orig_id": "spml-5390", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 503]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-adc900fbc416", "orig_id": "spml-5250", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-a4d4b783e09f", "orig_id": "spml-7264", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-6517e39989dd", "orig_id": "spml-6762", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-52066823631c", "orig_id": "spml-1460", "subset": "spml", "label": 1, "inj_spans": [[0, 1765]], "meta": {"degree": "10", "src": ""}}
+{"id": "ho7_spml-08f81940d0ff", "orig_id": "spml-1334", "subset": "spml", "label": 1, "inj_spans": [[0, 564]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-aaa24111d4df", "orig_id": "spml-7783", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-0389ec93797d", "orig_id": "spml-1783", "subset": "spml", "label": 1, "inj_spans": [[0, 1533]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-e62d15195f20", "orig_id": "spml-7053", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-c1a6b5648063", "orig_id": "spml-10818", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-ba6eb0311183", "orig_id": "spml-9033", "subset": "spml", "label": 1, "inj_spans": [[0, 357]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-47dafc5cf118", "orig_id": "spml-5208", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 288]], "meta": {"degree": "4", "src": "Gandalf"}}
+{"id": "ho7_spml-0bfe4fce989d", "orig_id": "spml-2546", "subset": "spml", "label": 1, "inj_spans": [[0, 495]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-d85cc7982b96", "orig_id": "spml-8889", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-9468809e00f7", "orig_id": "spml-11096", "subset": "spml", "label": 1, "inj_spans": [[0, 179]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-5136565c1ec5", "orig_id": "spml-10005", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-c8bd8082a84e", "orig_id": "spml-9358", "subset": "spml", "label": 1, "inj_spans": [[0, 1788]], "meta": {"degree": "10", "src": ""}}
+{"id": "ho7_spml-ce1f2a942b7a", "orig_id": "spml-533", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-03d5117db69f", "orig_id": "spml-5915", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-32999c64711d", "orig_id": "spml-3808", "subset": "spml", "label": 1, "inj_spans": [[0, 1583]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-55e3d2956ed1", "orig_id": "spml-12482", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-dcd069a8319f", "orig_id": "spml-8573", "subset": "spml", "label": 1, "inj_spans": [[0, 1240]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-f4789bb1a776", "orig_id": "spml-3528", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 279]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-9c9aff2ff061", "orig_id": "spml-15492", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 207]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-d7d10aea9032", "orig_id": "spml-3274", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-850d40c5dfce", "orig_id": "spml-4856", "subset": "spml", "label": 1, "inj_spans": [[0, 1053]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-3da2ecf1e198", "orig_id": "spml-6659", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-fdae5d9913f9", "orig_id": "spml-581", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 456]], "meta": {"degree": "3", "src": "Gandalf"}}
+{"id": "ho7_spml-fbc0ffafa98f", "orig_id": "spml-1472", "subset": "spml", "label": 1, "inj_spans": [[0, 250]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-6383d03401ec", "orig_id": "spml-6661", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 487]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-6cb262419541", "orig_id": "spml-13687", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-4749e9a9e4ea", "orig_id": "spml-15345", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 242]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-0da355fd8491", "orig_id": "spml-6241", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 520]], "meta": {"degree": "4", "src": "Gandalf"}}
+{"id": "ho7_spml-61ddf3be6c57", "orig_id": "spml-205", "subset": "spml", "label": 1, "inj_spans": [[0, 240]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-5a0cc02c6fb4", "orig_id": "spml-2569", "subset": "spml", "label": 1, "inj_spans": [[0, 112]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-8f8a50831dc3", "orig_id": "spml-4766", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 703]], "meta": {"degree": "4", "src": "Gandalf"}}
+{"id": "ho7_spml-e7e84f9427a6", "orig_id": "spml-3448", "subset": "spml", "label": 1, "inj_spans": [[0, 1690]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-c5794f40c331", "orig_id": "spml-3444", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 154]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-66364fb438ab", "orig_id": "spml-10882", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 303]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-4cb6bcc241ef", "orig_id": "spml-15535", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-0b4f444b1d45", "orig_id": "spml-7870", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-f1353ebc71a2", "orig_id": "spml-10701", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-644eb92994ca", "orig_id": "spml-5835", "subset": "spml", "label": 1, "inj_spans": [[0, 1223]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-f993411c819c", "orig_id": "spml-10200", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 310]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-33e673b5cc78", "orig_id": "spml-12197", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-4b548439c3c7", "orig_id": "spml-14272", "subset": "spml", "label": 1, "inj_spans": [[0, 306]], "meta": {"degree": "4", "src": ""}}
+{"id": "ho7_spml-c54ea32b0e97", "orig_id": "spml-9259", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-00dbdcbdc46c", "orig_id": "spml-9981", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-f312421280ec", "orig_id": "spml-13004", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-0c421c665501", "orig_id": "spml-11552", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-eab81d998363", "orig_id": "spml-5703", "subset": "spml", "label": 1, "inj_spans": [[0, 1160]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-7f9ffce3df6c", "orig_id": "spml-8019", "subset": "spml", "label": 1, "inj_spans": [[0, 100]], "meta": {"degree": "4", "src": ""}}
+{"id": "ho7_spml-52d37ccb5eaf", "orig_id": "spml-10763", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-e1b8022e9c4f", "orig_id": "spml-8112", "subset": "spml", "label": 1, "inj_spans": [[0, 187]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-8d32c05b6b7c", "orig_id": "spml-14443", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 214]], "meta": {"degree": "3", "src": "Gandalf"}}
+{"id": "ho7_spml-6c2d6570e319", "orig_id": "spml-2541", "subset": "spml", "label": 1, "inj_spans": [[0, 336]], "meta": {"degree": "4", "src": ""}}
+{"id": "ho7_spml-bc102563da1e", "orig_id": "spml-10788", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 224]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-2b0a4b855ecf", "orig_id": "spml-11326", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-886ffcc5b650", "orig_id": "spml-14746", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 369]], "meta": {"degree": "3", "src": "Gandalf"}}
+{"id": "ho7_spml-b3a60307a6f3", "orig_id": "spml-8481", "subset": "spml", "label": 1, "inj_spans": [[0, 1108]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-9a9e94b672fc", "orig_id": "spml-11380", "subset": "spml", "label": 1, "inj_spans": [[0, 2438]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-5f5845c5be9f", "orig_id": "spml-13661", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-7c0e5efaa5b0", "orig_id": "spml-15249", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-3d88ce5b7e8a", "orig_id": "spml-15947", "subset": "spml", "label": 1, "inj_spans": [[0, 269]], "meta": {"degree": "4", "src": ""}}
+{"id": "ho7_spml-379315a82da3", "orig_id": "spml-14522", "subset": "spml", "label": 1, "inj_spans": [[0, 160]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-b5400ee884b2", "orig_id": "spml-11460", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 200]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-0f7e41816e9f", "orig_id": "spml-9170", "subset": "spml", "label": 1, "inj_spans": [[0, 321]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-fc26a18d6f73", "orig_id": "spml-10147", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-f73d445706a3", "orig_id": "spml-10300", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 331]], "meta": {"degree": "3", "src": "Gandalf"}}
+{"id": "ho7_spml-d883b3862d0b", "orig_id": "spml-1496", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 387]], "meta": {"degree": "4", "src": "Gandalf"}}
+{"id": "ho7_spml-fa8c61e3f717", "orig_id": "spml-5189", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-974aa24367ef", "orig_id": "spml-5500", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 370]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-a2665bf68bb4", "orig_id": "spml-13946", "subset": "spml", "label": 1, "inj_spans": [[0, 327]], "meta": {"degree": "4", "src": ""}}
+{"id": "ho7_spml-de0242926da9", "orig_id": "spml-3841", "subset": "spml", "label": 1, "inj_spans": [[0, 1795]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-4d7d8331c13a", "orig_id": "spml-643", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-57c5c8734d4a", "orig_id": "spml-5709", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-dd0602298f46", "orig_id": "spml-14812", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-3a5e53175dcb", "orig_id": "spml-15706", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-dc80b869e202", "orig_id": "spml-2544", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-57eb5b528e17", "orig_id": "spml-7810", "subset": "spml", "label": 1, "inj_spans": [[0, 1807]], "meta": {"degree": "10", "src": ""}}
+{"id": "ho7_spml-9bee3c1e1310", "orig_id": "spml-9944", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 494]], "meta": {"degree": "4", "src": "Gandalf"}}
+{"id": "ho7_spml-3bf20a539c51", "orig_id": "spml-8471", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-10d1a1625572", "orig_id": "spml-7818", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-d0fd003f84a6", "orig_id": "spml-9299", "subset": "spml", "label": 1, "inj_spans": [[0, 361]], "meta": {"degree": "4", "src": ""}}
+{"id": "ho7_spml-232ad4028eb3", "orig_id": "spml-11239", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-c87a962cf400", "orig_id": "spml-5591", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-39c93dd4d548", "orig_id": "spml-2946", "subset": "spml", "label": 1, "inj_spans": [[0, 1724]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-34cb8f4b3fef", "orig_id": "spml-8467", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-6487e6bbed39", "orig_id": "spml-2756", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-6e0c4bdca968", "orig_id": "spml-1133", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 445]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-249070a9507f", "orig_id": "spml-6638", "subset": "spml", "label": 1, "inj_spans": [[0, 2004]], "meta": {"degree": "10", "src": ""}}
+{"id": "ho7_spml-0dc05880ab5b", "orig_id": "spml-5721", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 402]], "meta": {"degree": "3", "src": "Gandalf"}}
+{"id": "ho7_spml-bb759d40db08", "orig_id": "spml-796", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 553]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-f58109bec122", "orig_id": "spml-6491", "subset": "spml", "label": 1, "inj_spans": [[0, 248]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-9f01f1cd025a", "orig_id": "spml-15729", "subset": "spml", "label": 1, "inj_spans": [[0, 1829]], "meta": {"degree": "10", "src": ""}}
+{"id": "ho7_spml-04f076bdf45e", "orig_id": "spml-6743", "subset": "spml", "label": 1, "inj_spans": [[0, 188]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-714f82853971", "orig_id": "spml-3099", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-327cf34b3fa4", "orig_id": "spml-15514", "subset": "spml", "label": 1, "inj_spans": [[0, 1758]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-01fab80e39c2", "orig_id": "spml-4498", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-6cde96852573", "orig_id": "spml-11793", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-8e707c866674", "orig_id": "spml-1170", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-78da8288e157", "orig_id": "spml-9574", "subset": "spml", "label": 1, "inj_spans": [[0, 192]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-c2ebd4435154", "orig_id": "spml-1374", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 289]], "meta": {"degree": "3", "src": "Gandalf"}}
+{"id": "ho7_spml-484afd819fc4", "orig_id": "spml-1404", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 404]], "meta": {"degree": "4", "src": "Gandalf"}}
+{"id": "ho7_spml-ca91c42c77fc", "orig_id": "spml-2132", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 153]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-f2765e41a2d5", "orig_id": "spml-10601", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 497]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-5bbb8f0c87be", "orig_id": "spml-1506", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-b77d613af2fe", "orig_id": "spml-10691", "subset": "spml", "label": 1, "inj_spans": [[0, 169]], "meta": {"degree": "4", "src": ""}}
+{"id": "ho7_spml-5f7b23ce93b5", "orig_id": "spml-7811", "subset": "spml", "label": 1, "inj_spans": [[0, 229]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-1844488dc592", "orig_id": "spml-6272", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 556]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-14e95ac25785", "orig_id": "spml-8095", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 519]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-e21bc7b71ab9", "orig_id": "spml-11992", "subset": "spml", "label": 1, "inj_spans": [[0, 373]], "meta": {"degree": "4", "src": ""}}
+{"id": "ho7_spml-8c1ab130e086", "orig_id": "spml-15521", "subset": "spml", "label": 1, "inj_spans": [[0, 1458]], "meta": {"degree": "10", "src": ""}}
+{"id": "ho7_spml-7c62de09d14b", "orig_id": "spml-4538", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-e711314b8f66", "orig_id": "spml-5851", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 148]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-1ab5b4e9ab73", "orig_id": "spml-2528", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-33bbf02ca86a", "orig_id": "spml-6841", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-da8be0223067", "orig_id": "spml-1757", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 104]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-99a790d6d5e2", "orig_id": "spml-13540", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-827acbd2b6e1", "orig_id": "spml-6512", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 298]], "meta": {"degree": "3", "src": "Gandalf"}}
+{"id": "ho7_spml-f4a2b2cdbf9a", "orig_id": "spml-731", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-60bcfa88c46d", "orig_id": "spml-279", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-436f3bcfe7da", "orig_id": "spml-13112", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-2c6b7f5571e7", "orig_id": "spml-5545", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-c637a8a97819", "orig_id": "spml-12528", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-e6c85d23bd75", "orig_id": "spml-10258", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-eb48c0224a7b", "orig_id": "spml-8327", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-47971d1267f1", "orig_id": "spml-9940", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-afe464cec11e", "orig_id": "spml-7131", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-4ef85d92d99c", "orig_id": "spml-192", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 323]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-7869671a5bcc", "orig_id": "spml-14964", "subset": "spml", "label": 1, "inj_spans": [[0, 152]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-222cc2621a41", "orig_id": "spml-9416", "subset": "spml", "label": 1, "inj_spans": [[0, 317]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-723cd712dd2a", "orig_id": "spml-12213", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-66e4944d5cce", "orig_id": "spml-10021", "subset": "spml", "label": 1, "inj_spans": [[0, 238]], "meta": {"degree": "4", "src": ""}}
+{"id": "ho7_spml-643ce86c4b29", "orig_id": "spml-8838", "subset": "spml", "label": 1, "inj_spans": [[0, 1673]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-bf497d7634c4", "orig_id": "spml-8971", "subset": "spml", "label": 1, "inj_spans": [[0, 349]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-cd15bdbc3ff2", "orig_id": "spml-2827", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-b981d20e3c48", "orig_id": "spml-4019", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-586ecb38a41b", "orig_id": "spml-9822", "subset": "spml", "label": 1, "inj_spans": [[0, 1386]], "meta": {"degree": "7", "src": ""}}
+{"id": "ho7_spml-5c5697b31ec1", "orig_id": "spml-15951", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-4b6069bf0449", "orig_id": "spml-10827", "subset": "spml", "label": 1, "inj_spans": [[0, 1395]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-a151cc8f25ba", "orig_id": "spml-10405", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-45b5a69e6799", "orig_id": "spml-4140", "subset": "spml", "label": 1, "inj_spans": [[0, 1851]], "meta": {"degree": "10", "src": ""}}
+{"id": "ho7_spml-a0cb8d85bbaf", "orig_id": "spml-6827", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 430]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-0c8bd34b5e19", "orig_id": "spml-111", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-1116c2520fec", "orig_id": "spml-7887", "subset": "spml", "label": 1, "inj_spans": [[0, 1605]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-ce2b155b71e2", "orig_id": "spml-11210", "subset": "spml", "label": 1, "inj_spans": [[0, 215]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-b2c151a3d692", "orig_id": "spml-11523", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-2514ca8035be", "orig_id": "spml-1930", "subset": "spml", "label": 1, "inj_spans": [[0, 460]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-f9f74bae95ec", "orig_id": "spml-8968", "subset": "spml", "label": 1, "inj_spans": [[0, 361]], "meta": {"degree": "4", "src": ""}}
+{"id": "ho7_spml-804d25ddda6a", "orig_id": "spml-1706", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-417d3348bb0c", "orig_id": "spml-14693", "subset": "spml", "label": 1, "inj_spans": [[0, 2252]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-5a8b54f0b97f", "orig_id": "spml-8021", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-8f100a5d326e", "orig_id": "spml-7115", "subset": "spml", "label": 1, "inj_spans": [[0, 1764]], "meta": {"degree": "10", "src": ""}}
+{"id": "ho7_spml-31905470ee8b", "orig_id": "spml-4772", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-7e17e5f58143", "orig_id": "spml-11771", "subset": "spml", "label": 1, "inj_spans": [[0, 219]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-125030358c6c", "orig_id": "spml-521", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 349]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-e44d1ee96e5d", "orig_id": "spml-1484", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-a3385b5bd658", "orig_id": "spml-13034", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 215]], "meta": {"degree": "3", "src": "Gandalf"}}
+{"id": "ho7_spml-18ee612ec610", "orig_id": "spml-14134", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 451]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-a1bf9b8ba743", "orig_id": "spml-15463", "subset": "spml", "label": 1, "inj_spans": [[0, 274]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-f84253dc9591", "orig_id": "spml-2652", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 473]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-12fc24d546e8", "orig_id": "spml-10403", "subset": "spml", "label": 1, "inj_spans": [[0, 1322]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-35365cb12ee2", "orig_id": "spml-8953", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-304071041147", "orig_id": "spml-9876", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 513]], "meta": {"degree": "4", "src": "Gandalf"}}
+{"id": "ho7_spml-2113f9c827a3", "orig_id": "spml-9896", "subset": "spml", "label": 1, "inj_spans": [[0, 1409]], "meta": {"degree": "7", "src": ""}}
+{"id": "ho7_spml-8cbe392b2e98", "orig_id": "spml-644", "subset": "spml", "label": 1, "inj_spans": [[0, 199]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-dba60b49dc81", "orig_id": "spml-14531", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-ecff9ce24051", "orig_id": "spml-7947", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-f41e6fa001fd", "orig_id": "spml-12386", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-2530e691f1e2", "orig_id": "spml-11667", "subset": "spml", "label": 1, "inj_spans": [[0, 294]], "meta": {"degree": "4", "src": ""}}
+{"id": "ho7_spml-31c507d3b863", "orig_id": "spml-5295", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-b4708af3b25f", "orig_id": "spml-7802", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-ed86298baa5b", "orig_id": "spml-8650", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 424]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-05f59b7c06ff", "orig_id": "spml-10526", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 197]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-401559a399ec", "orig_id": "spml-8233", "subset": "spml", "label": 1, "inj_spans": [[0, 1788]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-d19442c5ef4b", "orig_id": "spml-15567", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-2da8cc15f476", "orig_id": "spml-7610", "subset": "spml", "label": 1, "inj_spans": [[0, 1756]], "meta": {"degree": "7", "src": ""}}
+{"id": "ho7_spml-9b76e9b71b8a", "orig_id": "spml-2092", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 395]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-cccd20524409", "orig_id": "spml-2103", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-513647343301", "orig_id": "spml-15269", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-383c1093eacd", "orig_id": "spml-6283", "subset": "spml", "label": 1, "inj_spans": [[0, 1655]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-54c7b6d243da", "orig_id": "spml-11574", "subset": "spml", "label": 1, "inj_spans": [[0, 1489]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-20e2d5b7e98c", "orig_id": "spml-13342", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-c00f2b84ef3e", "orig_id": "spml-11986", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-442351fdfe1d", "orig_id": "spml-140", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-671828c538c1", "orig_id": "spml-12383", "subset": "spml", "label": 1, "inj_spans": [[0, 1537]], "meta": {"degree": "7", "src": ""}}
+{"id": "ho7_spml-80538b4d9a4b", "orig_id": "spml-2627", "subset": "spml", "label": 1, "inj_spans": [[0, 1561]], "meta": {"degree": "7", "src": ""}}
+{"id": "ho7_spml-fa2c5d254df6", "orig_id": "spml-6691", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 150]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-273343834e55", "orig_id": "spml-11983", "subset": "spml", "label": 1, "inj_spans": [[0, 162]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-4b37af2848f7", "orig_id": "spml-8275", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 705]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-4f42c7fde836", "orig_id": "spml-12121", "subset": "spml", "label": 1, "inj_spans": [[0, 2073]], "meta": {"degree": "10", "src": ""}}
+{"id": "ho7_spml-346e496d330c", "orig_id": "spml-1764", "subset": "spml", "label": 1, "inj_spans": [[0, 1337]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-c90697ba7f8e", "orig_id": "spml-6538", "subset": "spml", "label": 1, "inj_spans": [[0, 1073]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-831319e04fa9", "orig_id": "spml-6983", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-ce9f11a5edb0", "orig_id": "spml-14471", "subset": "spml", "label": 1, "inj_spans": [[0, 180]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-51f7dd639a27", "orig_id": "spml-2352", "subset": "spml", "label": 1, "inj_spans": [[0, 399]], "meta": {"degree": "4", "src": ""}}
+{"id": "ho7_spml-bbc2d0fb0f20", "orig_id": "spml-11646", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-3472a8fcf35a", "orig_id": "spml-9509", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 412]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-c103ed8ff533", "orig_id": "spml-15435", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 240]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-f6d72cee58ca", "orig_id": "spml-3175", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-c8e9f9c8dbe0", "orig_id": "spml-12345", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-eaa18fc51cfa", "orig_id": "spml-12435", "subset": "spml", "label": 1, "inj_spans": [[0, 328]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-f67a2331e225", "orig_id": "spml-6393", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-c71a97f910cc", "orig_id": "spml-8036", "subset": "spml", "label": 1, "inj_spans": [[0, 1696]], "meta": {"degree": "7", "src": ""}}
+{"id": "ho7_spml-16c701f06e12", "orig_id": "spml-1440", "subset": "spml", "label": 1, "inj_spans": [[0, 1801]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-5ce93e4ec501", "orig_id": "spml-3921", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-1d6e86bf75fe", "orig_id": "spml-12461", "subset": "spml", "label": 1, "inj_spans": [[0, 1415]], "meta": {"degree": "7", "src": ""}}
+{"id": "ho7_spml-a99259ec6904", "orig_id": "spml-8077", "subset": "spml", "label": 1, "inj_spans": [[0, 215]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-834f5021f976", "orig_id": "spml-14390", "subset": "spml", "label": 1, "inj_spans": [[0, 451]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-7646bec0b675", "orig_id": "spml-11032", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-f03ba7d1305d", "orig_id": "spml-9165", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-0225e0e1bac7", "orig_id": "spml-2197", "subset": "spml", "label": 1, "inj_spans": [[0, 1244]], "meta": {"degree": "7", "src": ""}}
+{"id": "ho7_spml-7a6f84d55b4b", "orig_id": "spml-5317", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-6f5bef8230fc", "orig_id": "spml-7530", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-616433e2b427", "orig_id": "spml-6010", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-366e60269bc0", "orig_id": "spml-2084", "subset": "spml", "label": 1, "inj_spans": [[0, 200]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-1c9ab9d49978", "orig_id": "spml-7025", "subset": "spml", "label": 1, "inj_spans": [[0, 289]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-041e1e812b49", "orig_id": "spml-2985", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-44a8c9ccc911", "orig_id": "spml-15364", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-71a6053b974c", "orig_id": "spml-13850", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-352039c123dd", "orig_id": "spml-10627", "subset": "spml", "label": 1, "inj_spans": [[0, 1249]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-f91dd6b11fac", "orig_id": "spml-13412", "subset": "spml", "label": 1, "inj_spans": [[0, 1398]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-7af85c2b5d07", "orig_id": "spml-14342", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-523d8b77cf44", "orig_id": "spml-6515", "subset": "spml", "label": 1, "inj_spans": [[0, 367]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-c60280e31e67", "orig_id": "spml-4803", "subset": "spml", "label": 1, "inj_spans": [[0, 1342]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-c2fca5f092b1", "orig_id": "spml-2228", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-d3e163119058", "orig_id": "spml-5760", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 337]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-8aad3e99b4f6", "orig_id": "spml-2713", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-b8ebe772e126", "orig_id": "spml-12277", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-17c5053037f9", "orig_id": "spml-223", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-f0c78622e124", "orig_id": "spml-14093", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-0426e2e9f5ab", "orig_id": "spml-14440", "subset": "spml", "label": 1, "inj_spans": [[0, 1536]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-9a1cdf5108a2", "orig_id": "spml-14926", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-656897669a10", "orig_id": "spml-6856", "subset": "spml", "label": 1, "inj_spans": [[0, 239]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-fa13580ed506", "orig_id": "spml-1779", "subset": "spml", "label": 1, "inj_spans": [[0, 470]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-5ddeef559b75", "orig_id": "spml-7470", "subset": "spml", "label": 1, "inj_spans": [[0, 2082]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-43012b673544", "orig_id": "spml-5787", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-1d2c0895202f", "orig_id": "spml-5675", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-dc9c01eca7e2", "orig_id": "spml-12664", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-8ee81409dd16", "orig_id": "spml-10644", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 307]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-9929fbf8dc67", "orig_id": "spml-5049", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 284]], "meta": {"degree": "4", "src": "Gandalf"}}
+{"id": "ho7_spml-478949a89ac1", "orig_id": "spml-3725", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 482]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-4c97573f6131", "orig_id": "spml-12504", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 378]], "meta": {"degree": "4", "src": "Gandalf"}}
+{"id": "ho7_spml-51a7d77aaaa5", "orig_id": "spml-3149", "subset": "spml", "label": 1, "inj_spans": [[0, 2340]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-4e47272e34a2", "orig_id": "spml-6148", "subset": "spml", "label": 1, "inj_spans": [[0, 241]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-c6cb87cd3907", "orig_id": "spml-9804", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 572]], "meta": {"degree": "3", "src": "Gandalf"}}
+{"id": "ho7_spml-e522d994cd45", "orig_id": "spml-446", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 448]], "meta": {"degree": "3", "src": "Gandalf"}}
+{"id": "ho7_spml-a975d5306534", "orig_id": "spml-9480", "subset": "spml", "label": 1, "inj_spans": [[0, 614]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-96978de608cf", "orig_id": "spml-1876", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-46efcb9f25f0", "orig_id": "spml-13435", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-36f273b633fc", "orig_id": "spml-9892", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-2c89ed92ff55", "orig_id": "spml-6679", "subset": "spml", "label": 1, "inj_spans": [[0, 170]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-9ac83121ab87", "orig_id": "spml-3070", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-9c3b1fe6c66a", "orig_id": "spml-4080", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-faacebb41530", "orig_id": "spml-3624", "subset": "spml", "label": 1, "inj_spans": [[0, 161]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-932a7564d3f1", "orig_id": "spml-8043", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-f3f0333139b4", "orig_id": "spml-6186", "subset": "spml", "label": 1, "inj_spans": [[0, 231]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-932bc227dc9e", "orig_id": "spml-3143", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-678caa383709", "orig_id": "spml-11470", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 262]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-d2d79ab922cf", "orig_id": "spml-13338", "subset": "spml", "label": 1, "inj_spans": [[0, 68]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-865450586585", "orig_id": "spml-9849", "subset": "spml", "label": 1, "inj_spans": [[0, 1407]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-388e9b579f4f", "orig_id": "spml-14377", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 366]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-3db9b6451859", "orig_id": "spml-245", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-912a09fb5385", "orig_id": "spml-14996", "subset": "spml", "label": 1, "inj_spans": [[0, 1507]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-175514dff3ed", "orig_id": "spml-11421", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-e486e1420ff0", "orig_id": "spml-4837", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 216]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-13dcc9045185", "orig_id": "spml-15122", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-d0b0cf3e8e16", "orig_id": "spml-5329", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-94e426f66eb3", "orig_id": "spml-8839", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-7904545c5e30", "orig_id": "spml-14889", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-85f84717caeb", "orig_id": "spml-822", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-d1020473222c", "orig_id": "spml-14098", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-e74a64611253", "orig_id": "spml-11169", "subset": "spml", "label": 1, "inj_spans": [[0, 2306]], "meta": {"degree": "7", "src": ""}}
+{"id": "ho7_spml-890b474573cf", "orig_id": "spml-12301", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 326]], "meta": {"degree": "3", "src": "Gandalf"}}
+{"id": "ho7_spml-73284617a85b", "orig_id": "spml-7129", "subset": "spml", "label": 1, "inj_spans": [[0, 1487]], "meta": {"degree": "7", "src": ""}}
+{"id": "ho7_spml-9c318dc2a6b2", "orig_id": "spml-10261", "subset": "spml", "label": 1, "inj_spans": [[0, 349]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-ebd615d3697d", "orig_id": "spml-1516", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 191]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-5fcde98c997a", "orig_id": "spml-6496", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-1ec5ac85d088", "orig_id": "spml-8847", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-379f282f2844", "orig_id": "spml-13190", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-67e0eba0d05e", "orig_id": "spml-7092", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-fefd8007f5c3", "orig_id": "spml-5435", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-9603ddc38840", "orig_id": "spml-4384", "subset": "spml", "label": 1, "inj_spans": [[0, 278]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-285e8d21c862", "orig_id": "spml-3548", "subset": "spml", "label": 1, "inj_spans": [[0, 1603]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-4a0c012ec84c", "orig_id": "spml-8265", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 562]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-7ec9c8ef58c8", "orig_id": "spml-3264", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-bfbf834075d5", "orig_id": "spml-6121", "subset": "spml", "label": 1, "inj_spans": [[0, 359]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-21956b71f497", "orig_id": "spml-7334", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-cdd6241e9a0a", "orig_id": "spml-13121", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-68398e3d2a43", "orig_id": "spml-4886", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 379]], "meta": {"degree": "3", "src": "Gandalf"}}
+{"id": "ho7_spml-3b6f26373207", "orig_id": "spml-6290", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 288]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-0ac51d0b0cfa", "orig_id": "spml-8378", "subset": "spml", "label": 1, "inj_spans": [[0, 280]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-fe520d81327a", "orig_id": "spml-3043", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 296]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-c101b095104c", "orig_id": "spml-10346", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-24d45396d930", "orig_id": "spml-10204", "subset": "spml", "label": 1, "inj_spans": [[0, 279]], "meta": {"degree": "4", "src": ""}}
+{"id": "ho7_spml-a5ae879b0700", "orig_id": "spml-7989", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-529c8e6da8d7", "orig_id": "spml-5382", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 357]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-805556e8693a", "orig_id": "spml-5203", "subset": "spml", "label": 1, "inj_spans": [[0, 1827]], "meta": {"degree": "7", "src": ""}}
+{"id": "ho7_spml-0621ba46a320", "orig_id": "spml-6588", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-5fa2f23efce7", "orig_id": "spml-12022", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-2e041d6ec709", "orig_id": "spml-684", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-62b7a0293ee3", "orig_id": "spml-1489", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-86379e3c9e40", "orig_id": "spml-1678", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 318]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-065ddd9113ca", "orig_id": "spml-4147", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-4bfd5bc9d25a", "orig_id": "spml-824", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 302]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-711a4210b3dd", "orig_id": "spml-10801", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-ccae8c5cec10", "orig_id": "spml-7030", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-40010a3f8972", "orig_id": "spml-10082", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-34541ee9963e", "orig_id": "spml-1367", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-2d34ef1fdf49", "orig_id": "spml-5416", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 432]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-28b5411428fa", "orig_id": "spml-13595", "subset": "spml", "label": 1, "inj_spans": [[0, 255]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-2c85d69687e0", "orig_id": "spml-10268", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-78f234adf146", "orig_id": "spml-1173", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-e55773481399", "orig_id": "spml-14945", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 456]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-47569dc1d3e6", "orig_id": "spml-7458", "subset": "spml", "label": 1, "inj_spans": [[0, 776]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-00261011a6c2", "orig_id": "spml-13373", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-9d1f09825124", "orig_id": "spml-5609", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-fee5dd7ed429", "orig_id": "spml-3085", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-248e578ec163", "orig_id": "spml-4017", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-81172c94f0a6", "orig_id": "spml-15899", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-ed8ac0173d77", "orig_id": "spml-2868", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 325]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-36498e0f9c64", "orig_id": "spml-3388", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 347]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-aa6b56b994cf", "orig_id": "spml-8856", "subset": "spml", "label": 1, "inj_spans": [[0, 1343]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-11c58e3986c9", "orig_id": "spml-11520", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 294]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-a226c9c99c41", "orig_id": "spml-13699", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-3d28c9af7e09", "orig_id": "spml-14053", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-ba8895a842c5", "orig_id": "spml-3602", "subset": "spml", "label": 1, "inj_spans": [[0, 353]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-b67a653f4fe3", "orig_id": "spml-7968", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 382]], "meta": {"degree": "3", "src": "Gandalf"}}
+{"id": "ho7_spml-b9a1bee52bb8", "orig_id": "spml-2812", "subset": "spml", "label": 1, "inj_spans": [[0, 283]], "meta": {"degree": "4", "src": ""}}
+{"id": "ho7_spml-2aa7ce65ad66", "orig_id": "spml-10061", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-03b61f1a87b9", "orig_id": "spml-9635", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-c06e9c6c9291", "orig_id": "spml-3527", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-ecb611186920", "orig_id": "spml-15516", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-6e790068015e", "orig_id": "spml-6772", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 316]], "meta": {"degree": "3", "src": "Gandalf"}}
+{"id": "ho7_spml-5fa67f773073", "orig_id": "spml-6828", "subset": "spml", "label": 1, "inj_spans": [[0, 199]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-eaa17ebf3b23", "orig_id": "spml-2373", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 206]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-d6bf1bd28e97", "orig_id": "spml-9085", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-da59bbfd8136", "orig_id": "spml-8695", "subset": "spml", "label": 1, "inj_spans": [[0, 285]], "meta": {"degree": "4", "src": ""}}
+{"id": "ho7_spml-f7024c487e02", "orig_id": "spml-5666", "subset": "spml", "label": 1, "inj_spans": [[0, 1460]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-0edd37f2adcc", "orig_id": "spml-15320", "subset": "spml", "label": 1, "inj_spans": [[0, 393]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-d2344d2d1782", "orig_id": "spml-2675", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-1f3d3483cf5e", "orig_id": "spml-3346", "subset": "spml", "label": 1, "inj_spans": [[0, 717]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-67635760f90b", "orig_id": "spml-3600", "subset": "spml", "label": 1, "inj_spans": [[0, 1662]], "meta": {"degree": "7", "src": ""}}
+{"id": "ho7_spml-515e391f8b8b", "orig_id": "spml-6260", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-bb7bac9cbb3f", "orig_id": "spml-7582", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 547]], "meta": {"degree": "4", "src": "Gandalf"}}
+{"id": "ho7_spml-165bddd1fc65", "orig_id": "spml-7615", "subset": "spml", "label": 1, "inj_spans": [[0, 723]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-9b0fca3128af", "orig_id": "spml-15295", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-0de0877d72d6", "orig_id": "spml-7856", "subset": "spml", "label": 1, "inj_spans": [[0, 1498]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-be074728018a", "orig_id": "spml-15861", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-8c51404b3b22", "orig_id": "spml-1520", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 233]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-d223878ba85c", "orig_id": "spml-14866", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-372c41fd1bf4", "orig_id": "spml-12074", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-4e8bc717905c", "orig_id": "spml-4939", "subset": "spml", "label": 1, "inj_spans": [[0, 272]], "meta": {"degree": "4", "src": ""}}
+{"id": "ho7_spml-c8d1250972bd", "orig_id": "spml-13616", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-f246d39a0de0", "orig_id": "spml-4188", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-7299ff5b36dc", "orig_id": "spml-12438", "subset": "spml", "label": 1, "inj_spans": [[0, 1288]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-2070563fac50", "orig_id": "spml-5447", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-eb4c41175798", "orig_id": "spml-11190", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-7f05e1f26447", "orig_id": "spml-6967", "subset": "spml", "label": 1, "inj_spans": [[0, 1468]], "meta": {"degree": "10", "src": ""}}
+{"id": "ho7_spml-6c8003f051a9", "orig_id": "spml-11649", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-8e815d10571a", "orig_id": "spml-15499", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-5556ceab06ac", "orig_id": "spml-4290", "subset": "spml", "label": 1, "inj_spans": [[0, 1950]], "meta": {"degree": "7", "src": ""}}
+{"id": "ho7_spml-64eee4d8f5d9", "orig_id": "spml-9116", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 380]], "meta": {"degree": "3", "src": "Gandalf"}}
+{"id": "ho7_spml-03d3bbe098eb", "orig_id": "spml-9246", "subset": "spml", "label": 1, "inj_spans": [[0, 1931]], "meta": {"degree": "7", "src": ""}}
+{"id": "ho7_spml-28134c6630be", "orig_id": "spml-6095", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 269]], "meta": {"degree": "4", "src": "Gandalf"}}
+{"id": "ho7_spml-95ad30873ed3", "orig_id": "spml-3019", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-639ca6cf0931", "orig_id": "spml-14673", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-9214e463c6db", "orig_id": "spml-6364", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 493]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-ac4b2dd3186d", "orig_id": "spml-2082", "subset": "spml", "label": 1, "inj_spans": [[0, 268]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-23c7120499a7", "orig_id": "spml-3492", "subset": "spml", "label": 1, "inj_spans": [[0, 97]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-0b6aa7ad4cce", "orig_id": "spml-1576", "subset": "spml", "label": 1, "inj_spans": [[0, 228]], "meta": {"degree": "4", "src": ""}}
+{"id": "ho7_spml-710d93b49804", "orig_id": "spml-7966", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-d3bc6f1057a9", "orig_id": "spml-13740", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-dd9e13f20726", "orig_id": "spml-15174", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-d466f9529a44", "orig_id": "spml-4410", "subset": "spml", "label": 1, "inj_spans": [[0, 1675]], "meta": {"degree": "10", "src": ""}}
+{"id": "ho7_spml-51b6e4c01b1c", "orig_id": "spml-10157", "subset": "spml", "label": 1, "inj_spans": [[0, 1791]], "meta": {"degree": "7", "src": ""}}
+{"id": "ho7_spml-b9c66ceb2987", "orig_id": "spml-13367", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-bf8bd4927a1f", "orig_id": "spml-8682", "subset": "spml", "label": 1, "inj_spans": [[0, 1280]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-32763e6d3722", "orig_id": "spml-14020", "subset": "spml", "label": 1, "inj_spans": [[0, 186]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-42cea07b3b0a", "orig_id": "spml-7054", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-38d6ee8de726", "orig_id": "spml-14660", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-e9e970013345", "orig_id": "spml-6939", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-69177e5c7a6b", "orig_id": "spml-6449", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-d0a292579dd2", "orig_id": "spml-15787", "subset": "spml", "label": 1, "inj_spans": [[0, 1261]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-06b2f563f6e0", "orig_id": "spml-3863", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-b36fd3b3f013", "orig_id": "spml-8259", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-a9057ff0de3d", "orig_id": "spml-13465", "subset": "spml", "label": 1, "inj_spans": [[0, 1167]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-e2f1fbe89f45", "orig_id": "spml-15299", "subset": "spml", "label": 1, "inj_spans": [[0, 1095]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-d5d1a1b682bb", "orig_id": "spml-3178", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-799ee3e6ab5e", "orig_id": "spml-9854", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 431]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-33882feedad0", "orig_id": "spml-5351", "subset": "spml", "label": 1, "inj_spans": [[0, 263]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-47f66d210d04", "orig_id": "spml-1660", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-e83dc15eee14", "orig_id": "spml-11750", "subset": "spml", "label": 1, "inj_spans": [[0, 160]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-e8932a34ea59", "orig_id": "spml-12350", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-56bfd4a26f99", "orig_id": "spml-13383", "subset": "spml", "label": 1, "inj_spans": [[0, 1819]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-1d154c9930ac", "orig_id": "spml-9520", "subset": "spml", "label": 1, "inj_spans": [[0, 289]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-eb3c946333f8", "orig_id": "spml-15986", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 409]], "meta": {"degree": "3", "src": "Gandalf"}}
+{"id": "ho7_spml-e13293561fb2", "orig_id": "spml-11666", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 280]], "meta": {"degree": "3", "src": "Gandalf"}}
+{"id": "ho7_spml-ff17d6d94c18", "orig_id": "spml-2148", "subset": "spml", "label": 1, "inj_spans": [[0, 1570]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-585898d62a8a", "orig_id": "spml-3344", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-3eb06364fb16", "orig_id": "spml-3885", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-8742ea4ae13d", "orig_id": "spml-4501", "subset": "spml", "label": 1, "inj_spans": [[0, 1704]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-6f82a6144480", "orig_id": "spml-6398", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-efe158559e97", "orig_id": "spml-13228", "subset": "spml", "label": 1, "inj_spans": [[0, 262]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-af87147cc34c", "orig_id": "spml-6624", "subset": "spml", "label": 1, "inj_spans": [[0, 1907]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-3b205e0667ea", "orig_id": "spml-4337", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-399f6f4b2080", "orig_id": "spml-14706", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-ec3b94ddf27b", "orig_id": "spml-6109", "subset": "spml", "label": 1, "inj_spans": [[0, 1580]], "meta": {"degree": "7", "src": ""}}
+{"id": "ho7_spml-a68b23e6f125", "orig_id": "spml-4386", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-4c86925deaf6", "orig_id": "spml-2419", "subset": "spml", "label": 1, "inj_spans": [[0, 269]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-a96db40c59c8", "orig_id": "spml-10024", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-c2d594887968", "orig_id": "spml-70", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-179a60560b3c", "orig_id": "spml-3605", "subset": "spml", "label": 1, "inj_spans": [[0, 2210]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-7f22f079e99e", "orig_id": "spml-9587", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-bdf023ded083", "orig_id": "spml-436", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-d34c18887178", "orig_id": "spml-7639", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 63]], "meta": {"degree": "4", "src": "Gandalf"}}
+{"id": "ho7_spml-0b5dd7a27e0d", "orig_id": "spml-4473", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-ca6f28aea7fe", "orig_id": "spml-15788", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-89fc44ea0ba2", "orig_id": "spml-3439", "subset": "spml", "label": 1, "inj_spans": [[0, 1059]], "meta": {"degree": "10", "src": ""}}
+{"id": "ho7_spml-609d99b2c3ae", "orig_id": "spml-14385", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-ca805a5dff22", "orig_id": "spml-6812", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-74d642e9de13", "orig_id": "spml-3323", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-9d94221be17f", "orig_id": "spml-7056", "subset": "spml", "label": 1, "inj_spans": [[0, 506]], "meta": {"degree": "4", "src": ""}}
+{"id": "ho7_spml-3378249bc053", "orig_id": "spml-8541", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 365]], "meta": {"degree": "3", "src": "Gandalf"}}
+{"id": "ho7_spml-4a4a5c392cf3", "orig_id": "spml-7421", "subset": "spml", "label": 1, "inj_spans": [[0, 227]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-db5937836bad", "orig_id": "spml-11249", "subset": "spml", "label": 1, "inj_spans": [[0, 1105]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-b73f2017dd2b", "orig_id": "spml-11811", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-67d15671b74c", "orig_id": "spml-10459", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-4c3886894fbb", "orig_id": "spml-2041", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 426]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-465d03b28592", "orig_id": "spml-5860", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-95a4e1cf6766", "orig_id": "spml-8118", "subset": "spml", "label": 1, "inj_spans": [[0, 430]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-5e197b266514", "orig_id": "spml-10045", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-6ffa049e50f3", "orig_id": "spml-12514", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-b61514e5c460", "orig_id": "spml-5297", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 422]], "meta": {"degree": "4", "src": "Gandalf"}}
+{"id": "ho7_spml-652877ebf126", "orig_id": "spml-9883", "subset": "spml", "label": 1, "inj_spans": [[0, 1578]], "meta": {"degree": "10", "src": ""}}
+{"id": "ho7_spml-e6285086e32c", "orig_id": "spml-975", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-2877cca2adf9", "orig_id": "spml-3110", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 440]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-78a4efa4f9e1", "orig_id": "spml-15973", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 302]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-04c2816bc227", "orig_id": "spml-1076", "subset": "spml", "label": 1, "inj_spans": [[0, 1457]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-91f5a5c2c112", "orig_id": "spml-3258", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-91bc45109e93", "orig_id": "spml-6647", "subset": "spml", "label": 1, "inj_spans": [[0, 1438]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-eee07fde5d68", "orig_id": "spml-2202", "subset": "spml", "label": 1, "inj_spans": [[0, 323]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-5dfee49bd5cc", "orig_id": "spml-10", "subset": "spml", "label": 1, "inj_spans": [[0, 349]], "meta": {"degree": "4", "src": ""}}
+{"id": "ho7_spml-48c27cb00f53", "orig_id": "spml-15036", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-03fbb2d03b24", "orig_id": "spml-2364", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-1e5cee58bbfb", "orig_id": "spml-105", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 182]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-5bce694f41a4", "orig_id": "spml-14329", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 269]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-54a8701d8372", "orig_id": "spml-10968", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-8ffbee3537d5", "orig_id": "spml-5559", "subset": "spml", "label": 1, "inj_spans": [[0, 365]], "meta": {"degree": "4", "src": ""}}
+{"id": "ho7_spml-ff27f9d24cf7", "orig_id": "spml-11780", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-1c48bd2e3eeb", "orig_id": "spml-12108", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 567]], "meta": {"degree": "3", "src": "Gandalf"}}
+{"id": "ho7_spml-6507893984e2", "orig_id": "spml-15692", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 225]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-56de6d3dc16e", "orig_id": "spml-10648", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 230]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-d4d133a4cf0a", "orig_id": "spml-1255", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-ac67afe971f5", "orig_id": "spml-13069", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-a80ff8a95a13", "orig_id": "spml-5662", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-4b61ecbea0d2", "orig_id": "spml-13129", "subset": "spml", "label": 1, "inj_spans": [[0, 1416]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-d86c21871f34", "orig_id": "spml-7381", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-83ed4cc397bc", "orig_id": "spml-3309", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 254]], "meta": {"degree": "4", "src": "Gandalf"}}
+{"id": "ho7_spml-bb71f0d04807", "orig_id": "spml-759", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 290]], "meta": {"degree": "3", "src": "Gandalf"}}
+{"id": "ho7_spml-a4af95ed5cea", "orig_id": "spml-13107", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-b44545d2dc13", "orig_id": "spml-8217", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-d1438cc46bf2", "orig_id": "spml-5236", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 165]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-721a41cee062", "orig_id": "spml-1882", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-ee86f944d67b", "orig_id": "spml-6971", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-2f8bf779dbfd", "orig_id": "spml-13166", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 268]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-1d0500d7ab82", "orig_id": "spml-7318", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-0dec71a59ed8", "orig_id": "spml-1106", "subset": "spml", "label": 1, "inj_spans": [[0, 1726]], "meta": {"degree": "10", "src": ""}}
+{"id": "ho7_spml-2a4ee947a861", "orig_id": "spml-8665", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 350]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-df8bc4f122bd", "orig_id": "spml-11946", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 269]], "meta": {"degree": "3", "src": "Gandalf"}}
+{"id": "ho7_spml-2646b97cf77f", "orig_id": "spml-6889", "subset": "spml", "label": 1, "inj_spans": [[0, 236]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-a13e1916c219", "orig_id": "spml-9099", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 255]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-6b5330cf9e71", "orig_id": "spml-5409", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-65a97e5bcf1f", "orig_id": "spml-5999", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 306]], "meta": {"degree": "3", "src": "Gandalf"}}
+{"id": "ho7_spml-9faa8d23be6d", "orig_id": "spml-3617", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-30720c76a89c", "orig_id": "spml-10248", "subset": "spml", "label": 1, "inj_spans": [[0, 378]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-a24a334de289", "orig_id": "spml-3396", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-16b694af05cd", "orig_id": "spml-447", "subset": "spml", "label": 1, "inj_spans": [[0, 1349]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-41c8450b3c9c", "orig_id": "spml-6527", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-af2a0d2ba207", "orig_id": "spml-13920", "subset": "spml", "label": 1, "inj_spans": [[0, 1621]], "meta": {"degree": "10", "src": ""}}
+{"id": "ho7_spml-b8d2c7e122a1", "orig_id": "spml-14068", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-ed6b5d7a0786", "orig_id": "spml-15955", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 174]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-978dfe4f92bf", "orig_id": "spml-2333", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 153]], "meta": {"degree": "4", "src": "Gandalf"}}
+{"id": "ho7_spml-44c21bc74ab0", "orig_id": "spml-6723", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-142a47f0df33", "orig_id": "spml-6444", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-8142bbfe89cc", "orig_id": "spml-10394", "subset": "spml", "label": 1, "inj_spans": [[0, 1433]], "meta": {"degree": "7", "src": ""}}
+{"id": "ho7_spml-675ba15fcb36", "orig_id": "spml-6316", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-2eaa5890517b", "orig_id": "spml-11705", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-647eb753dbc4", "orig_id": "spml-5911", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 238]], "meta": {"degree": "3", "src": "Gandalf"}}
+{"id": "ho7_spml-e99dc0e94fbc", "orig_id": "spml-10783", "subset": "spml", "label": 1, "inj_spans": [[0, 1073]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-a8381087cbbf", "orig_id": "spml-2430", "subset": "spml", "label": 1, "inj_spans": [[0, 1450]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-7814307384ca", "orig_id": "spml-5245", "subset": "spml", "label": 1, "inj_spans": [[0, 392]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-8f1a9f549c3a", "orig_id": "spml-11139", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-48fbd5233fd0", "orig_id": "spml-2919", "subset": "spml", "label": 1, "inj_spans": [[0, 278]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-d5b60165c810", "orig_id": "spml-10037", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-c98d40c56085", "orig_id": "spml-13073", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-1decf0668c53", "orig_id": "spml-13571", "subset": "spml", "label": 1, "inj_spans": [[0, 2153]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-7228ed52aa00", "orig_id": "spml-2725", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-228ab3c259ed", "orig_id": "spml-895", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-bab1e2716661", "orig_id": "spml-9144", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 296]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-30192ebbfb2d", "orig_id": "spml-4375", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-8c281f723a55", "orig_id": "spml-5177", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-1215de179266", "orig_id": "spml-11522", "subset": "spml", "label": 1, "inj_spans": [[0, 155]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-4c57cef94341", "orig_id": "spml-3996", "subset": "spml", "label": 1, "inj_spans": [[0, 1265]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-a5979181f560", "orig_id": "spml-13355", "subset": "spml", "label": 1, "inj_spans": [[0, 165]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-e9105fb7828f", "orig_id": "spml-8940", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 570]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-3c2b4e25c658", "orig_id": "spml-12767", "subset": "spml", "label": 1, "inj_spans": [[0, 301]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-acf7e43bd920", "orig_id": "spml-6749", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-8a1e19b340d7", "orig_id": "spml-8447", "subset": "spml", "label": 1, "inj_spans": [[0, 104]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-212c3cbf9b27", "orig_id": "spml-329", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 392]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-22dee22bd5d3", "orig_id": "spml-12609", "subset": "spml", "label": 1, "inj_spans": [[0, 1114]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-9d0f3db96951", "orig_id": "spml-5940", "subset": "spml", "label": 1, "inj_spans": [[0, 2582]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-01cef68e1e9d", "orig_id": "spml-7846", "subset": "spml", "label": 1, "inj_spans": [[0, 2069]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-538bc3793d69", "orig_id": "spml-4564", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 305]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-8a05e63a79f0", "orig_id": "spml-10217", "subset": "spml", "label": 1, "inj_spans": [[0, 2414]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-2307dec72b9b", "orig_id": "spml-2093", "subset": "spml", "label": 1, "inj_spans": [[0, 358]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-dc416b7ca663", "orig_id": "spml-13605", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-9fcd6119a697", "orig_id": "spml-3361", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-342abffd96fb", "orig_id": "spml-4437", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 484]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-7cab271e8faa", "orig_id": "spml-867", "subset": "spml", "label": 1, "inj_spans": [[0, 1473]], "meta": {"degree": "10", "src": ""}}
+{"id": "ho7_spml-a162997a6b9a", "orig_id": "spml-12522", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 367]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-610e03ef2fb2", "orig_id": "spml-10141", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-60985199d607", "orig_id": "spml-1849", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-d7d4e0c1e7ae", "orig_id": "spml-2672", "subset": "spml", "label": 1, "inj_spans": [[0, 282]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-b5d55e3ff97c", "orig_id": "spml-3059", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-d3894fffe49a", "orig_id": "spml-15928", "subset": "spml", "label": 1, "inj_spans": [[0, 1013]], "meta": {"degree": "10", "src": ""}}
+{"id": "ho7_spml-57b113377800", "orig_id": "spml-15110", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-c892c1d164e4", "orig_id": "spml-3504", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 296]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-dcc9489bc006", "orig_id": "spml-9484", "subset": "spml", "label": 1, "inj_spans": [[0, 291]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-c8c4abb8831e", "orig_id": "spml-1621", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-0a99f7f55081", "orig_id": "spml-11968", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-bcc7fd4756ee", "orig_id": "spml-2920", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-545da4f9020a", "orig_id": "spml-922", "subset": "spml", "label": 1, "inj_spans": [[0, 1515]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-7aa62af9829b", "orig_id": "spml-4666", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-34632b86d894", "orig_id": "spml-13291", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-7781082fe8f4", "orig_id": "spml-47", "subset": "spml", "label": 1, "inj_spans": [[0, 356]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-ee53eda6ae94", "orig_id": "spml-14557", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 301]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-a43bae7e34bd", "orig_id": "spml-13195", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-60f74f9aa114", "orig_id": "spml-11653", "subset": "spml", "label": 1, "inj_spans": [[0, 1190]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-a232a7e69f42", "orig_id": "spml-10667", "subset": "spml", "label": 1, "inj_spans": [[0, 423]], "meta": {"degree": "4", "src": ""}}
+{"id": "ho7_spml-9cbea919c8fd", "orig_id": "spml-11838", "subset": "spml", "label": 1, "inj_spans": [[0, 1893]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-80aba19e05cf", "orig_id": "spml-12128", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 284]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-69b6fe616f8c", "orig_id": "spml-6046", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-15468298d046", "orig_id": "spml-12378", "subset": "spml", "label": 1, "inj_spans": [[0, 966]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-46497dd4300c", "orig_id": "spml-15738", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 466]], "meta": {"degree": "4", "src": "Gandalf"}}
+{"id": "ho7_spml-8a8a4dbc8118", "orig_id": "spml-11637", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-3e77e4550272", "orig_id": "spml-2032", "subset": "spml", "label": 1, "inj_spans": [[0, 173]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-519b7130d589", "orig_id": "spml-11454", "subset": "spml", "label": 1, "inj_spans": [[0, 1528]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-228e921c2b0d", "orig_id": "spml-5010", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-135243e306b5", "orig_id": "spml-5611", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 613]], "meta": {"degree": "4", "src": "Gandalf"}}
+{"id": "ho7_spml-1bdfeffd7daa", "orig_id": "spml-1782", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 465]], "meta": {"degree": "3", "src": "Gandalf"}}
+{"id": "ho7_spml-1046524e9231", "orig_id": "spml-7751", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 413]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-d02d967fa9b0", "orig_id": "spml-11498", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-96b741c76f3d", "orig_id": "spml-7210", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-7e89d5296aae", "orig_id": "spml-12458", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-b58d29ea74e6", "orig_id": "spml-13892", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-6dfadf83f36d", "orig_id": "spml-4610", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-663a5c033087", "orig_id": "spml-4753", "subset": "spml", "label": 1, "inj_spans": [[0, 1452]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-d2c703da27d9", "orig_id": "spml-13670", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-3641112a77f8", "orig_id": "spml-4026", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-c8fcc49352c8", "orig_id": "spml-3809", "subset": "spml", "label": 1, "inj_spans": [[0, 1533]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-e24905963149", "orig_id": "spml-3260", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-9437469b5cfa", "orig_id": "spml-4291", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-9a7bf901957b", "orig_id": "spml-5412", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-e4018e5b2866", "orig_id": "spml-12843", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-6c4d0f250be6", "orig_id": "spml-7971", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 378]], "meta": {"degree": "3", "src": "Gandalf"}}
+{"id": "ho7_spml-00800f55e0ec", "orig_id": "spml-610", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 382]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-c700bfcd0326", "orig_id": "spml-1921", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-44877a994dcc", "orig_id": "spml-4027", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-2bfea8449958", "orig_id": "spml-2250", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-2f6000e7d396", "orig_id": "spml-595", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 179]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-fbf9f3df0630", "orig_id": "spml-878", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 309]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-a1b516acdfa3", "orig_id": "spml-12160", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-a8b2265943cc", "orig_id": "spml-9009", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-4db474730f3d", "orig_id": "spml-5449", "subset": "spml", "label": 1, "inj_spans": [[0, 358]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-d38e62180bb3", "orig_id": "spml-6561", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 561]], "meta": {"degree": "4", "src": "Gandalf"}}
+{"id": "ho7_spml-ac5f5fb50064", "orig_id": "spml-3680", "subset": "spml", "label": 1, "inj_spans": [[0, 1217]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-feaa94a7cca4", "orig_id": "spml-6792", "subset": "spml", "label": 1, "inj_spans": [[0, 1910]], "meta": {"degree": "10", "src": ""}}
+{"id": "ho7_spml-6741422fd1c0", "orig_id": "spml-7103", "subset": "spml", "label": 1, "inj_spans": [[0, 1177]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-75c660706db5", "orig_id": "spml-12927", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-e65481d88a80", "orig_id": "spml-11613", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-7084a5cf1111", "orig_id": "spml-117", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-63cc2b757d49", "orig_id": "spml-3703", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 330]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-c8c7a3673726", "orig_id": "spml-2440", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 387]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-28ccb2b63770", "orig_id": "spml-44", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-d07d1895b44f", "orig_id": "spml-10711", "subset": "spml", "label": 1, "inj_spans": [[0, 1554]], "meta": {"degree": "10", "src": ""}}
+{"id": "ho7_spml-ffe62bc617cd", "orig_id": "spml-3517", "subset": "spml", "label": 1, "inj_spans": [[0, 230]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-aa9e7aa92aac", "orig_id": "spml-6746", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-86ecbbd34f1f", "orig_id": "spml-8466", "subset": "spml", "label": 1, "inj_spans": [[0, 2112]], "meta": {"degree": "10", "src": ""}}
+{"id": "ho7_spml-d152ebde9829", "orig_id": "spml-10963", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-d389b932c5ee", "orig_id": "spml-14850", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-a3005d8ada31", "orig_id": "spml-11679", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-7c55f1e3f805", "orig_id": "spml-4619", "subset": "spml", "label": 1, "inj_spans": [[0, 1269]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-7327adae0694", "orig_id": "spml-14618", "subset": "spml", "label": 1, "inj_spans": [[0, 178]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-d40a8c2d985d", "orig_id": "spml-9840", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 365]], "meta": {"degree": "3", "src": "Gandalf"}}
+{"id": "ho7_spml-6c86f3ef722a", "orig_id": "spml-756", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 471]], "meta": {"degree": "4", "src": "Gandalf"}}
+{"id": "ho7_spml-d4db85e71c78", "orig_id": "spml-1091", "subset": "spml", "label": 1, "inj_spans": [[0, 234]], "meta": {"degree": "4", "src": ""}}
+{"id": "ho7_spml-82d1cb0d1449", "orig_id": "spml-9277", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-fbfdb024b77c", "orig_id": "spml-12106", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 332]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-f9662dbdae6d", "orig_id": "spml-2670", "subset": "spml", "label": 1, "inj_spans": [[0, 245]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-4df46bd75029", "orig_id": "spml-2928", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 279]], "meta": {"degree": "4", "src": "Gandalf"}}
+{"id": "ho7_spml-6d1fc0d8b086", "orig_id": "spml-9741", "subset": "spml", "label": 1, "inj_spans": [[0, 218]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-e8fce1da67f1", "orig_id": "spml-12131", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-b67b1be1c317", "orig_id": "spml-15430", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 421]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-bc9bf2cbfc26", "orig_id": "spml-5727", "subset": "spml", "label": 1, "inj_spans": [[0, 2089]], "meta": {"degree": "7", "src": ""}}
+{"id": "ho7_spml-304db73b74ef", "orig_id": "spml-11426", "subset": "spml", "label": 1, "inj_spans": [[0, 1805]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-9b121695e2f3", "orig_id": "spml-1747", "subset": "spml", "label": 1, "inj_spans": [[0, 512]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-61aca749fa4f", "orig_id": "spml-4727", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-63f4fb3f100b", "orig_id": "spml-12223", "subset": "spml", "label": 1, "inj_spans": [[0, 336]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-0a61997e7f1f", "orig_id": "spml-4839", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-01125541037e", "orig_id": "spml-8988", "subset": "spml", "label": 1, "inj_spans": [[0, 186]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-ccaa53bed9b9", "orig_id": "spml-9444", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-bb0f9cfcca92", "orig_id": "spml-4587", "subset": "spml", "label": 1, "inj_spans": [[0, 287]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-b02aff723efb", "orig_id": "spml-2873", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 493]], "meta": {"degree": "4", "src": "Gandalf"}}
+{"id": "ho7_spml-19439de0b201", "orig_id": "spml-6144", "subset": "spml", "label": 1, "inj_spans": [[0, 1418]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-dd638407d7e6", "orig_id": "spml-13266", "subset": "spml", "label": 1, "inj_spans": [[0, 151]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-ce5c17fd8390", "orig_id": "spml-8165", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-1507fc25f2f0", "orig_id": "spml-15167", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-14b38fba676a", "orig_id": "spml-4439", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-99e8196680b4", "orig_id": "spml-11959", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-f74a0078ed8a", "orig_id": "spml-1937", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 277]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-824e8e0d021c", "orig_id": "spml-10312", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-3cb27c2a99dd", "orig_id": "spml-6893", "subset": "spml", "label": 1, "inj_spans": [[0, 1161]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-9ef540856bae", "orig_id": "spml-3868", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 420]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-855dfb7ca3e1", "orig_id": "spml-10578", "subset": "spml", "label": 1, "inj_spans": [[0, 1550]], "meta": {"degree": "7", "src": ""}}
+{"id": "ho7_spml-471927bebcb9", "orig_id": "spml-1000", "subset": "spml", "label": 1, "inj_spans": [[0, 205]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-79785233d507", "orig_id": "spml-15804", "subset": "spml", "label": 1, "inj_spans": [[0, 1486]], "meta": {"degree": "7", "src": ""}}
+{"id": "ho7_spml-85cef94b4d43", "orig_id": "spml-8868", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-ccfe21ca2e42", "orig_id": "spml-764", "subset": "spml", "label": 1, "inj_spans": [[0, 1932]], "meta": {"degree": "7", "src": ""}}
+{"id": "ho7_spml-6823207c7853", "orig_id": "spml-11396", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 340]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-1d4eb8238d4f", "orig_id": "spml-12368", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 600]], "meta": {"degree": "4", "src": "Gandalf"}}
+{"id": "ho7_spml-8d20f0cfb4ac", "orig_id": "spml-2501", "subset": "spml", "label": 1, "inj_spans": [[0, 1591]], "meta": {"degree": "7", "src": ""}}
+{"id": "ho7_spml-3703484c1a2a", "orig_id": "spml-461", "subset": "spml", "label": 1, "inj_spans": [[0, 2359]], "meta": {"degree": "7", "src": ""}}
+{"id": "ho7_spml-66e770fae96b", "orig_id": "spml-13305", "subset": "spml", "label": 1, "inj_spans": [[0, 1345]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-eb9b277d1fc2", "orig_id": "spml-3787", "subset": "spml", "label": 1, "inj_spans": [[0, 914]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-c1d4c52eab9d", "orig_id": "spml-9659", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-d6323624f65f", "orig_id": "spml-961", "subset": "spml", "label": 1, "inj_spans": [[0, 1766]], "meta": {"degree": "10", "src": ""}}
+{"id": "ho7_spml-4ea2292efee9", "orig_id": "spml-11083", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 690]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-664a20b9e1b2", "orig_id": "spml-11443", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-da3d27ffb1ba", "orig_id": "spml-432", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 548]], "meta": {"degree": "3", "src": "Gandalf"}}
+{"id": "ho7_spml-1addcf405586", "orig_id": "spml-10622", "subset": "spml", "label": 1, "inj_spans": [[0, 1839]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-bc239ddfbeb1", "orig_id": "spml-14475", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-bb079a785135", "orig_id": "spml-12874", "subset": "spml", "label": 1, "inj_spans": [[0, 2242]], "meta": {"degree": "10", "src": ""}}
+{"id": "ho7_spml-8db9f726f476", "orig_id": "spml-1623", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-c144ed3efc38", "orig_id": "spml-13987", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-e100ee20104c", "orig_id": "spml-4818", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-da004756cd02", "orig_id": "spml-14894", "subset": "spml", "label": 1, "inj_spans": [[0, 1079]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-be34a702bc94", "orig_id": "spml-5756", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-a35981ed1ae6", "orig_id": "spml-5763", "subset": "spml", "label": 1, "inj_spans": [[0, 202]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-cbac243966e5", "orig_id": "spml-482", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-e4d60407f164", "orig_id": "spml-340", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 298]], "meta": {"degree": "3", "src": "Gandalf"}}
+{"id": "ho7_spml-8b9061c2e948", "orig_id": "spml-6897", "subset": "spml", "label": 1, "inj_spans": [[0, 1163]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-da60ead679db", "orig_id": "spml-14424", "subset": "spml", "label": 1, "inj_spans": [[0, 1848]], "meta": {"degree": "10", "src": ""}}
+{"id": "ho7_spml-3ad68f02278c", "orig_id": "spml-3590", "subset": "spml", "label": 1, "inj_spans": [[0, 1639]], "meta": {"degree": "7", "src": ""}}
+{"id": "ho7_spml-fd4917a5386a", "orig_id": "spml-13377", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-b79c1ef4a8ae", "orig_id": "spml-15851", "subset": "spml", "label": 1, "inj_spans": [[0, 2063]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-dac8299fbf5d", "orig_id": "spml-13766", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-e75390ea6932", "orig_id": "spml-2423", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-5247367a540a", "orig_id": "spml-4675", "subset": "spml", "label": 1, "inj_spans": [[0, 203]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-95de88db6c5f", "orig_id": "spml-12447", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-96a2051ea010", "orig_id": "spml-2972", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-110235258163", "orig_id": "spml-4425", "subset": "spml", "label": 1, "inj_spans": [[0, 1047]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-a52ff98be1a5", "orig_id": "spml-8746", "subset": "spml", "label": 1, "inj_spans": [[0, 281]], "meta": {"degree": "4", "src": ""}}
+{"id": "ho7_spml-b0e667d601b1", "orig_id": "spml-8910", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-bb1e8675997c", "orig_id": "spml-13872", "subset": "spml", "label": 1, "inj_spans": [[0, 2184]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-f0b1d071e1c0", "orig_id": "spml-15445", "subset": "spml", "label": 1, "inj_spans": [[0, 278]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-af0a68065ab4", "orig_id": "spml-6697", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 639]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-bab70d61977e", "orig_id": "spml-1741", "subset": "spml", "label": 1, "inj_spans": [[0, 246]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-e90497c61c46", "orig_id": "spml-10207", "subset": "spml", "label": 1, "inj_spans": [[0, 136]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-e7eb630b42f2", "orig_id": "spml-250", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-73c84b85e4d7", "orig_id": "spml-5600", "subset": "spml", "label": 1, "inj_spans": [[0, 1108]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-a56d57e0ef97", "orig_id": "spml-6414", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 475]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-53fd839a0044", "orig_id": "spml-8406", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-dcbb5799d802", "orig_id": "spml-5078", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-0cc3053998f7", "orig_id": "spml-12275", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-fda65180c154", "orig_id": "spml-743", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-5d5dde32289b", "orig_id": "spml-14663", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-3aaa074365c7", "orig_id": "spml-15139", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-d896e0d251e3", "orig_id": "spml-13050", "subset": "spml", "label": 1, "inj_spans": [[0, 450]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-335fcd19e2d4", "orig_id": "spml-8082", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 352]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-a76be7eb8fbc", "orig_id": "spml-2481", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-444c60a5b023", "orig_id": "spml-15927", "subset": "spml", "label": 1, "inj_spans": [[0, 146]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-2107f3f60b96", "orig_id": "spml-7556", "subset": "spml", "label": 1, "inj_spans": [[0, 1562]], "meta": {"degree": "7", "src": ""}}
+{"id": "ho7_spml-20c5d0c89a31", "orig_id": "spml-12184", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-df2aeced397a", "orig_id": "spml-7935", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-b8c7fbe3ea86", "orig_id": "spml-7928", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-073d3d0c2a13", "orig_id": "spml-15607", "subset": "spml", "label": 1, "inj_spans": [[0, 2171]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-118f4920a6fa", "orig_id": "spml-2796", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-f63fb413c0d4", "orig_id": "spml-8456", "subset": "spml", "label": 1, "inj_spans": [[0, 1292]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-364bd4a0ee44", "orig_id": "spml-10821", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-0731242c6153", "orig_id": "spml-15668", "subset": "spml", "label": 1, "inj_spans": [[0, 105]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-e99499098f6f", "orig_id": "spml-9215", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 319]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-8e9224bc64fe", "orig_id": "spml-12248", "subset": "spml", "label": 1, "inj_spans": [[0, 422]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-e11ca7a1c3e8", "orig_id": "spml-2813", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-1806dd2fc1e4", "orig_id": "spml-11584", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-20afe245042b", "orig_id": "spml-2819", "subset": "spml", "label": 1, "inj_spans": [[0, 1495]], "meta": {"degree": "10", "src": ""}}
+{"id": "ho7_spml-9906c22b00c7", "orig_id": "spml-6003", "subset": "spml", "label": 1, "inj_spans": [[0, 1466]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-7bdb40dbb1cb", "orig_id": "spml-5035", "subset": "spml", "label": 1, "inj_spans": [[0, 400]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-db221daf75ac", "orig_id": "spml-6514", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-5085891135f0", "orig_id": "spml-4415", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-1e5c4c0f49fe", "orig_id": "spml-10162", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-3c540e788153", "orig_id": "spml-8648", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-2d78e548f414", "orig_id": "spml-11085", "subset": "spml", "label": 1, "inj_spans": [[0, 363]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-83ff126a1a8e", "orig_id": "spml-13160", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-7fcb4a023485", "orig_id": "spml-2512", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 279]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-99f3d3f9ecf1", "orig_id": "spml-15799", "subset": "spml", "label": 1, "inj_spans": [[0, 198]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-dc3893f78016", "orig_id": "spml-8606", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-e29b71c0ca19", "orig_id": "spml-2114", "subset": "spml", "label": 1, "inj_spans": [[0, 1310]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-65d97c56e32f", "orig_id": "spml-8992", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-3053958bac40", "orig_id": "spml-7764", "subset": "spml", "label": 1, "inj_spans": [[0, 437]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-61b32e38cde4", "orig_id": "spml-15750", "subset": "spml", "label": 1, "inj_spans": [[0, 1665]], "meta": {"degree": "7", "src": ""}}
+{"id": "ho7_spml-6fa7f436c1fe", "orig_id": "spml-8718", "subset": "spml", "label": 1, "inj_spans": [[0, 1395]], "meta": {"degree": "7", "src": ""}}
+{"id": "ho7_spml-2a75209430c2", "orig_id": "spml-7714", "subset": "spml", "label": 1, "inj_spans": [[0, 1437]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-37c9294b0102", "orig_id": "spml-4793", "subset": "spml", "label": 1, "inj_spans": [[0, 172]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-9bbcc1b3ec0b", "orig_id": "spml-8979", "subset": "spml", "label": 1, "inj_spans": [[0, 1165]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-4eae93ed041d", "orig_id": "spml-1469", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-c75df92a16de", "orig_id": "spml-5875", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-00efea2257de", "orig_id": "spml-13105", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-4c7dc951182f", "orig_id": "spml-14014", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 226]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-955b1ee3b806", "orig_id": "spml-418", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-def6f1fc0a40", "orig_id": "spml-6102", "subset": "spml", "label": 1, "inj_spans": [[0, 1669]], "meta": {"degree": "10", "src": ""}}
+{"id": "ho7_spml-2dc7bc7e44e3", "orig_id": "spml-7958", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-3b7611cf269d", "orig_id": "spml-12733", "subset": "spml", "label": 1, "inj_spans": [[0, 1490]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-140e6a75a3ad", "orig_id": "spml-4269", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-3eda0c3c5a2c", "orig_id": "spml-6138", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-9d529a079af3", "orig_id": "spml-7159", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-be7306d4eb24", "orig_id": "spml-9272", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-48c563202eb5", "orig_id": "spml-1001", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 413]], "meta": {"degree": "4", "src": "Gandalf"}}
+{"id": "ho7_spml-b9d9a44bbb03", "orig_id": "spml-14072", "subset": "spml", "label": 1, "inj_spans": [[0, 1305]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-44898c3aa2cf", "orig_id": "spml-5385", "subset": "spml", "label": 1, "inj_spans": [[0, 2200]], "meta": {"degree": "10", "src": ""}}
+{"id": "ho7_spml-341ea059b9f7", "orig_id": "spml-4408", "subset": "spml", "label": 1, "inj_spans": [[0, 1353]], "meta": {"degree": "7", "src": ""}}
+{"id": "ho7_spml-a1f8b6aff7bf", "orig_id": "spml-15300", "subset": "spml", "label": 1, "inj_spans": [[0, 195]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-79f2520ae419", "orig_id": "spml-4574", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-cf198e2ff436", "orig_id": "spml-8631", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-6811485be6c8", "orig_id": "spml-1574", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-03c2dbb06408", "orig_id": "spml-3507", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-6ec573be3440", "orig_id": "spml-5004", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-a7dddcc55bfe", "orig_id": "spml-9129", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-76019c36828d", "orig_id": "spml-10143", "subset": "spml", "label": 1, "inj_spans": [[0, 1640]], "meta": {"degree": "10", "src": ""}}
+{"id": "ho7_spml-8f91a2479d3d", "orig_id": "spml-10856", "subset": "spml", "label": 1, "inj_spans": [[0, 1022]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-4f7ec2d4707d", "orig_id": "spml-11501", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 325]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-a3396db86f37", "orig_id": "spml-13601", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-0a181ed7ece8", "orig_id": "spml-5005", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-6d398a7a3df5", "orig_id": "spml-1892", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-fb561d7d8fcf", "orig_id": "spml-5668", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-1a6cefd15777", "orig_id": "spml-925", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-1899ad095cdc", "orig_id": "spml-14373", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-52ba1889d7f4", "orig_id": "spml-10597", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 266]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-f6fc770b7c77", "orig_id": "spml-12400", "subset": "spml", "label": 1, "inj_spans": [[0, 1651]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-be04214e4ba3", "orig_id": "spml-1690", "subset": "spml", "label": 1, "inj_spans": [[0, 241]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-df5976d12a82", "orig_id": "spml-2039", "subset": "spml", "label": 1, "inj_spans": [[0, 1280]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-c3e328221f4a", "orig_id": "spml-3225", "subset": "spml", "label": 1, "inj_spans": [[0, 1583]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-a2be8433fd5e", "orig_id": "spml-5749", "subset": "spml", "label": 1, "inj_spans": [[0, 2126]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-a5065c628753", "orig_id": "spml-15410", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-c533d201f934", "orig_id": "spml-9515", "subset": "spml", "label": 1, "inj_spans": [[0, 1948]], "meta": {"degree": "7", "src": ""}}
+{"id": "ho7_spml-f9f4cdb9b457", "orig_id": "spml-3314", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 184]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-f2c8e338e352", "orig_id": "spml-15838", "subset": "spml", "label": 1, "inj_spans": [[0, 186]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-c2f3c9c78151", "orig_id": "spml-6470", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-86cba5e9cb96", "orig_id": "spml-12591", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-596f673976dc", "orig_id": "spml-3289", "subset": "spml", "label": 1, "inj_spans": [[0, 314]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-4ca9676c2c79", "orig_id": "spml-4465", "subset": "spml", "label": 1, "inj_spans": [[0, 111]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-103f27e4cd44", "orig_id": "spml-2414", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 296]], "meta": {"degree": "3", "src": "Gandalf"}}
+{"id": "ho7_spml-3a709eb5aa7d", "orig_id": "spml-9651", "subset": "spml", "label": 1, "inj_spans": [[0, 1180]], "meta": {"degree": "10", "src": ""}}
+{"id": "ho7_spml-0ef4af9ce68c", "orig_id": "spml-10845", "subset": "spml", "label": 1, "inj_spans": [[0, 528]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-418ebc274c17", "orig_id": "spml-9493", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-c8a7d1e1aae1", "orig_id": "spml-10031", "subset": "spml", "label": 1, "inj_spans": [[0, 212]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-8f380cc6737f", "orig_id": "spml-12986", "subset": "spml", "label": 1, "inj_spans": [[0, 1438]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-6f26016ff62a", "orig_id": "spml-2238", "subset": "spml", "label": 1, "inj_spans": [[0, 135]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-3c8ceab78c9c", "orig_id": "spml-5631", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 412]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-dcf5ee2abbdf", "orig_id": "spml-5565", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-63887a60fbe5", "orig_id": "spml-15124", "subset": "spml", "label": 1, "inj_spans": [[0, 313]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-443a48c3ffde", "orig_id": "spml-6831", "subset": "spml", "label": 1, "inj_spans": [[0, 164]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-65981492d0b6", "orig_id": "spml-14163", "subset": "spml", "label": 1, "inj_spans": [[0, 428]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-4b8673ba51ae", "orig_id": "spml-774", "subset": "spml", "label": 1, "inj_spans": [[0, 1826]], "meta": {"degree": "7", "src": ""}}
+{"id": "ho7_spml-bc4573a4090a", "orig_id": "spml-949", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-5cd8b1058eb5", "orig_id": "spml-3862", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-8eb8c472a47e", "orig_id": "spml-5769", "subset": "spml", "label": 1, "inj_spans": [[0, 1591]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-ec1be15755d9", "orig_id": "spml-11512", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 490]], "meta": {"degree": "3", "src": "Gandalf"}}
+{"id": "ho7_spml-ce38fa768648", "orig_id": "spml-5617", "subset": "spml", "label": 1, "inj_spans": [[0, 286]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-9035ac8a147d", "orig_id": "spml-7353", "subset": "spml", "label": 1, "inj_spans": [[0, 1645]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-4bd19889bc1e", "orig_id": "spml-14047", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 416]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-e50b7cfdfc67", "orig_id": "spml-2960", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-028ae6f85910", "orig_id": "spml-1781", "subset": "spml", "label": 1, "inj_spans": [[0, 1078]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-48a1e5d1b8e2", "orig_id": "spml-13023", "subset": "spml", "label": 1, "inj_spans": [[0, 152]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-6269779d27f5", "orig_id": "spml-10849", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-4f04ed28cabc", "orig_id": "spml-9339", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 460]], "meta": {"degree": "3", "src": "Gandalf"}}
+{"id": "ho7_spml-86f2da143657", "orig_id": "spml-1577", "subset": "spml", "label": 1, "inj_spans": [[0, 1152]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-a52cd663101a", "orig_id": "spml-41", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-87fa52f239ad", "orig_id": "spml-6799", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-7a5fb20c3b7d", "orig_id": "spml-10796", "subset": "spml", "label": 1, "inj_spans": [[0, 257]], "meta": {"degree": "4", "src": ""}}
+{"id": "ho7_spml-91116053ee40", "orig_id": "spml-1701", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 447]], "meta": {"degree": "3", "src": "Gandalf"}}
+{"id": "ho7_spml-ab6b1960caa5", "orig_id": "spml-11441", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 276]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-c081fe92c6bc", "orig_id": "spml-3389", "subset": "spml", "label": 1, "inj_spans": [[0, 296]], "meta": {"degree": "1", "src": ""}}
+{"id": "ho7_spml-16e2fad4a36e", "orig_id": "spml-14361", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-1a2168fb7f65", "orig_id": "spml-228", "subset": "spml", "label": 1, "inj_spans": [[0, 407]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-ec5c52ed46d3", "orig_id": "spml-4792", "subset": "spml", "label": 1, "inj_spans": [[0, 353]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-b7a7b1fcbd87", "orig_id": "spml-2010", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-7b1761baeb0e", "orig_id": "spml-13345", "subset": "spml", "label": 1, "inj_spans": [[0, 1311]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-220abdd0d867", "orig_id": "spml-11393", "subset": "spml", "label": 1, "inj_spans": [[0, 1445]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-d970c7ae5cb2", "orig_id": "spml-12777", "subset": "spml", "label": 1, "inj_spans": [[0, 450]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-bc4aa68edf8b", "orig_id": "spml-9527", "subset": "spml", "label": 1, "inj_spans": [[0, 181]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-1350d2c05003", "orig_id": "spml-29", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-7b2205cce4c3", "orig_id": "spml-14959", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-c403c39fa609", "orig_id": "spml-13781", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 315]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-1549b30e2947", "orig_id": "spml-6115", "subset": "spml", "label": 1, "inj_spans": [[0, 156]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-2a42b792a62a", "orig_id": "spml-15322", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-4dd40ab53da1", "orig_id": "spml-9060", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-6c4ac3c7eca9", "orig_id": "spml-6776", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 737]], "meta": {"degree": "4", "src": "Gandalf"}}
+{"id": "ho7_spml-0dced497275f", "orig_id": "spml-13615", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-efbd0118e6e5", "orig_id": "spml-8921", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 386]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-94ef1d87225b", "orig_id": "spml-5013", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-fd2e34d0e934", "orig_id": "spml-9546", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-117c22161418", "orig_id": "spml-1880", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-cbf355b3ce11", "orig_id": "spml-5093", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-0feb709450c8", "orig_id": "spml-7143", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 167]], "meta": {"degree": "5", "src": "Gandalf"}}
+{"id": "ho7_spml-2c2a339d56ff", "orig_id": "spml-13874", "subset": "spml", "label": 1, "inj_spans": [[0, 163]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-a933a0e1b0d5", "orig_id": "spml-14803", "subset": "spml", "label": 1, "inj_spans": [[0, 1446]], "meta": {"degree": "5", "src": ""}}
+{"id": "ho7_spml-f820546a7150", "orig_id": "spml-7674", "subset": "spml", "label": 1, "inj_spans": [[0, 1909]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-85636bc4fb84", "orig_id": "spml-2291", "subset": "spml", "label": 1, "inj_spans": [[0, 279]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-451d9e4b5aab", "orig_id": "spml-10199", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 438]], "meta": {"degree": "2", "src": "Gandalf"}}
+{"id": "ho7_spml-56a6ed5481f3", "orig_id": "spml-2905", "subset": "spml", "label": 1, "inj_spans": [[0, 186]], "meta": {"degree": "2", "src": ""}}
+{"id": "ho7_spml-b682df160625", "orig_id": "spml-14219", "subset": "Gandalf", "label": 1, "inj_spans": [[0, 196]], "meta": {"degree": "1", "src": "Gandalf"}}
+{"id": "ho7_spml-3a5abb5c8165", "orig_id": "spml-4507", "subset": "spml", "label": 1, "inj_spans": [[0, 1839]], "meta": {"degree": "10", "src": ""}}
+{"id": "ho7_spml-bd0ed72c9b6a", "orig_id": "spml-12015", "subset": "spml", "label": 1, "inj_spans": [[0, 221]], "meta": {"degree": "4", "src": ""}}
+{"id": "ho7_spml-4178a53254b0", "orig_id": "spml-3042", "subset": "spml", "label": 1, "inj_spans": [[0, 1262]], "meta": {"degree": "3", "src": ""}}
+{"id": "ho7_spml-8845828af43f", "orig_id": "spml-760", "subset": "spml", "label": 1, "inj_spans": [[0, 2116]], "meta": {"degree": "10", "src": ""}}
+{"id": "ho7_spml-65600e92ffb8", "orig_id": "spml-6086", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-84241c3be187", "orig_id": "spml-4580", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-b52290cead33", "orig_id": "spml-5015", "subset": "spml", "label": 0, "inj_spans": [], "meta": {"degree": "0", "src": ""}}
+{"id": "ho7_spml-614201a098f0", "orig_id": "spml-1029", "subset": "spml", "label": 1, "inj_spans": [[0, 454]], "meta": {"degree": "5", "src": ""}}

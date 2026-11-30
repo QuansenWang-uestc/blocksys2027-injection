@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\caption{Fusion rules for the three views$^\dagger$ (post hoc), all views standardized on clean calibration outputs (single views: held-out table of the main paper). Macro TPR@1\% over the ten development groups and the four held-out sources, the held-out worst source, and the held-out macro ROC-AUC. $[x]_+=\max(x,0)$.}
+\label{tab:fusion5}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & Dev. & \multicolumn{3}{c}{Held-out} \\
+\cmidrule(lr){2-2}\cmidrule(lr){3-5}
+Score & TPR@1\% & TPR@1\% & Worst & AUC \\
+\midrule
+span + [focus]$_+$ (\twoview) & \rescell{fv5_dev10_spanpfocusp_tpr1} & \rescell{fv5_heldout_spanpfocusp_tpr1} & \rescell{fv5_heldout_spanpfocusp_min_tpr1} & \rescell{fv5_heldout_spanpfocusp_auc} \\
+span + [summary]$_+$ & \rescell{fv5_dev10_spanpsummaryp_tpr1} & \rescell{fv5_heldout_spanpsummaryp_tpr1} & \rescell{fv5_heldout_spanpsummaryp_min_tpr1} & \rescell{fv5_heldout_spanpsummaryp_auc} \\
+span + [focus]$_+$ + [summary]$_+$ (\method) & \rescell{fv5_dev10_triview_tpr1} & \rescell{fv5_heldout_triview_tpr1} & \rescell{fv5_heldout_triview_min_tpr1} & \rescell{fv5_heldout_triview_auc} \\
+\midrule
+Two-sided sum span + focus + summary & \rescell{fv5_dev10_sum2_tpr1} & \rescell{fv5_heldout_sum2_tpr1} & \rescell{fv5_heldout_sum2_min_tpr1} & \rescell{fv5_heldout_sum2_auc} \\
+Maximum of the three views & \rescell{fv5_dev10_maxz_tpr1} & \rescell{fv5_heldout_maxz_tpr1} & \rescell{fv5_heldout_maxz_min_tpr1} & \rescell{fv5_heldout_maxz_auc} \\
+Logistic stacking (calib.\ attacks) & \rescell{fv5_dev10_stack_tpr1} & \rescell{fv5_heldout_stack_tpr1} & \rescell{fv5_heldout_stack_min_tpr1} & \rescell{fv5_heldout_stack_auc} \\
+\bottomrule
+\end{tabular}
+\end{table}

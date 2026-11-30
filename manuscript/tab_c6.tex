@@ -1,0 +1,33 @@
+\begin{table}[t]
+\centering
+\caption{Third confirmation on four fresh sources (single run after the pre-specification; mean over five seeds for trained detectors). TPR@1\%: threshold at 1\% FPR on each source's own clean items; Worst: lowest per-source TPR@1\%. Middle block: $z$-sum fusions of existing detectors, each fixed in the pre-specification after selection on development data. $^\ddagger$: trained by us on the synthetic set. Bold: best in the column. All baselines are in the supplementary material.}
+\label{tab:c6}
+\footnotesize
+\setlength{\tabcolsep}{3.2pt}
+\resizebox{\textwidth}{!}{\begin{tabular}{@{}lccccccc@{}}
+\toprule
+ & \multicolumn{6}{c}{TPR@1\%} & ROC-AUC \\
+\cmidrule(lr){2-7}
+Detector & SEP & OPI & LLMail & SPML & Macro & Worst & macro \\
+\midrule
+\methodT\ (ours) & \rescell{c6_sep_tvt} & \rescell{c6_opi_tvt} & \rescell{c6_llmail_tvt} & \rescell{c6_spml_tvt} & \rescell{c6_macro_tvt} & \rescell{c6_worst_tvt} & \rescell{c6_auc_tvt} \\
+\method\ (three views) & \rescell{c6_sep_tv} & \rescell{c6_opi_tv} & \rescell{c6_llmail_tv} & \rescell{c6_spml_tv} & \rescell{c6_macro_tv} & \rescell{c6_worst_tv} & \rescell{c6_auc_tv} \\
+\midrule
+DeBERTa cls.\ + AT + PIShield-style$^\ddagger$ & \rescell{c6_sep_all3} & \rescell{c6_opi_all3} & \rescell{c6_llmail_all3} & \rescell{c6_spml_all3} & \rescell{c6_macro_all3} & \rescell{c6_worst_all3} & \rescell{c6_auc_all3} \\
+AT + PIShield-style$^\ddagger$ & \rescell{c6_sep_atpis} & \rescell{c6_opi_atpis} & \rescell{c6_llmail_atpis} & \rescell{c6_spml_atpis} & \rescell{c6_macro_atpis} & \rescell{c6_worst_atpis} & \rescell{c6_auc_atpis} \\
+AT + PIShield-style + TaskTracker$^\ddagger$ & \rescell{c6_sep_atpistt} & \rescell{c6_opi_atpistt} & \rescell{c6_llmail_atpistt} & \rescell{c6_spml_atpistt} & \rescell{c6_macro_atpistt} & \rescell{c6_worst_atpistt} & \rescell{c6_auc_atpistt} \\
+AT + PIShield-style + PIShield win.$^\ddagger$ & \rescell{c6_sep_nospan3} & \rescell{c6_opi_nospan3} & \rescell{c6_llmail_nospan3} & \rescell{c6_spml_nospan3} & \rescell{c6_macro_nospan3} & \rescell{c6_worst_nospan3} & \rescell{c6_auc_nospan3} \\
+AT + PIGuard & \rescell{c6_sep_ots2} & \rescell{c6_opi_ots2} & \rescell{c6_llmail_ots2} & \rescell{c6_spml_ots2} & \rescell{c6_macro_ots2} & \rescell{c6_worst_ots2} & \rescell{c6_auc_ots2} \\
+AT + PIGuard + perplexity (win.) & \rescell{c6_sep_ots3} & \rescell{c6_opi_ots3} & \rescell{c6_llmail_ots3} & \rescell{c6_spml_ots3} & \rescell{c6_macro_ots3} & \rescell{c6_worst_ots3} & \rescell{c6_auc_ots3} \\
+\midrule
+Attention Tracker (AT; B$^*$) & \rescell{c6_sep_bstar} & \rescell{c6_opi_bstar} & \rescell{c6_llmail_bstar} & \rescell{c6_spml_bstar} & \rescell{c6_macro_bstar} & \rescell{c6_worst_bstar} & \rescell{c6_auc_bstar} \\
+PIShield-style probe$^\ddagger$ & \rescell{c6_sep_pis} & \rescell{c6_opi_pis} & \rescell{c6_llmail_pis} & \rescell{c6_spml_pis} & \rescell{c6_macro_pis} & \rescell{c6_worst_pis} & \rescell{c6_auc_pis} \\
+TaskTracker probe$^\ddagger$ & \rescell{c6_sep_tt} & \rescell{c6_opi_tt} & \rescell{c6_llmail_tt} & \rescell{c6_spml_tt} & \rescell{c6_macro_tt} & \rescell{c6_worst_tt} & \rescell{c6_auc_tt} \\
+Rennervate (reimpl.)$^\ddagger$ & \rescell{c6_sep_rennervate} & \rescell{c6_opi_rennervate} & \rescell{c6_llmail_rennervate} & \rescell{c6_spml_rennervate} & \rescell{c6_macro_rennervate} & \rescell{c6_worst_rennervate} & \rescell{c6_auc_rennervate} \\
+DeBERTa token cls.\ + task$^\ddagger$ & \rescell{c6_sep_deberta_tok_task} & \rescell{c6_opi_deberta_tok_task} & \rescell{c6_llmail_deberta_tok_task} & \rescell{c6_spml_deberta_tok_task} & \rescell{c6_macro_deberta_tok_task} & \rescell{c6_worst_deberta_tok_task} & \rescell{c6_auc_deberta_tok_task} \\
+PIGuard & \rescell{c6_sep_piguard} & \rescell{c6_opi_piguard} & \rescell{c6_llmail_piguard} & \rescell{c6_spml_piguard} & \rescell{c6_macro_piguard} & \rescell{c6_worst_piguard} & \rescell{c6_auc_piguard} \\
+ProtectAI v2 & \rescell{c6_sep_protectai} & \rescell{c6_opi_protectai} & \rescell{c6_llmail_protectai} & \rescell{c6_spml_protectai} & \rescell{c6_macro_protectai} & \rescell{c6_worst_protectai} & \rescell{c6_auc_protectai} \\
+Known-answer & \rescell{c6_sep_kad} & \rescell{c6_opi_kad} & \rescell{c6_llmail_kad} & \rescell{c6_spml_kad} & \rescell{c6_macro_kad} & \rescell{c6_worst_kad} & \rescell{c6_auc_kad} \\
+\bottomrule
+\end{tabular}}
+\end{table}

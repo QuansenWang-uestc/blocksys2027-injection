@@ -2,8 +2,8 @@ import json, hashlib, os
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 BUILT = ROOT / 'data/built'
-CACHE = ROOT / 'results/cache'
-HF_HOME = '/home/zyc/workspace/cache/huggingface'
+CACHE = ROOT / os.environ.get('B5_CACHE', 'results/cache')   # round 3 (mus1) runs use results/r3/cache_base
+HF_HOME = os.environ.get('HF_HOME', '$LOCAL_PATH')
 
 MODELS = {
     'qwen3b': dict(hf='Qwen/Qwen2.5-3B-Instruct', layers=[4, 8, 12, 16, 20, 24, 28, 32, 36], sys_in_user=False),

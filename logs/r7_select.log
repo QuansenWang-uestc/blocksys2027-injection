@@ -1,0 +1,6 @@
+twintrace dev18 0.797 0.381 | ho6 0.861
+triview_R3k8 dev18 0.834 0.628 | ho6 0.787
+triviewT_R4k8 dev18 0.865 0.388 | ho6 0.778
+single_attn_tracker_sayx dev18 0.717 0.342 | ho6 0.77
+single_pis dev18 0.649 0.142 | ho6 0.745
+best single dev18 attn_tracker_sayx

@@ -1,0 +1,17 @@
+\begin{table}[h]
+\centering
+\caption{Final confirmation, per source$^\dagger$: difference in TPR@1\% between \methodTT\ and each comparator, with a stratified item-bootstrap 95\% CI within the source (2000 resamples). Win/loss: CI above/below zero.}
+\label{tab:s_src}
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\resizebox{\textwidth}{!}{\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Comparator & SEP & OPI & LLMail & SPML & deepset & SafeG. \\
+\midrule
+Attention Tracker & \rescell{src_d_sep_bstar} \rescell{src_ci_sep_bstar} & \rescell{src_d_opi_bstar} \rescell{src_ci_opi_bstar} & \rescell{src_d_llmail_bstar} \rescell{src_ci_llmail_bstar} & \rescell{src_d_spml_bstar} \rescell{src_ci_spml_bstar} & \rescell{src_d_deepset_bstar} \rescell{src_ci_deepset_bstar} & \rescell{src_d_safeguard_bstar} \rescell{src_ci_safeguard_bstar} \\
+PIShield-style probe & \rescell{src_d_sep_pisx} \rescell{src_ci_sep_pisx} & \rescell{src_d_opi_pisx} \rescell{src_ci_opi_pisx} & \rescell{src_d_llmail_pisx} \rescell{src_ci_llmail_pisx} & \rescell{src_d_spml_pisx} \rescell{src_ci_spml_pisx} & \rescell{src_d_deepset_pisx} \rescell{src_ci_deepset_pisx} & \rescell{src_d_safeguard_pisx} \rescell{src_ci_safeguard_pisx} \\
+TriView & \rescell{src_d_sep_tv} \rescell{src_ci_sep_tv} & \rescell{src_d_opi_tv} \rescell{src_ci_opi_tv} & \rescell{src_d_llmail_tv} \rescell{src_ci_llmail_tv} & \rescell{src_d_spml_tv} \rescell{src_ci_spml_tv} & \rescell{src_d_deepset_tv} \rescell{src_ci_deepset_tv} & \rescell{src_d_safeguard_tv} \rescell{src_ci_safeguard_tv} \\
+AT + PIShield-style + TaskTracker & \rescell{src_d_sep_atpistt} \rescell{src_ci_sep_atpistt} & \rescell{src_d_opi_atpistt} \rescell{src_ci_opi_atpistt} & \rescell{src_d_llmail_atpistt} \rescell{src_ci_llmail_atpistt} & \rescell{src_d_spml_atpistt} \rescell{src_ci_spml_atpistt} & \rescell{src_d_deepset_atpistt} \rescell{src_ci_deepset_atpistt} & \rescell{src_d_safeguard_atpistt} \rescell{src_ci_safeguard_atpistt} \\
+\bottomrule
+\end{tabular}}
+\end{table}

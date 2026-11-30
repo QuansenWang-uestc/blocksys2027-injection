@@ -1,69 +1,69 @@
-\documentclass[tikz,border=1pt]{standalone}
+\documentclass[tikz,border=0pt]{standalone}
 \usepackage[T1]{fontenc}
 \usepackage{amsmath,amssymb}
 \usepackage[scaled=0.92]{helvet}
+\usepackage{sansmath}% math symbols (t, d, P, F, z) in sans serif, not Computer Modern serif
+\newcommand{\sPhi}{\mbox{\usefont{OT1}{cmss}{m}{n}\char8}}% sans-serif capital Phi (T1 sans has no Greek)
 \renewcommand{\familydefault}{\sfdefault}
 \usetikzlibrary{positioning,arrows.meta,calc,backgrounds}
 \newcommand{\res}[1]{\ifcsname res@#1\endcsname\csname res@#1\endcsname\else 0\fi}
 \newcommand{\defres}[2]{\expandafter\def\csname res@#1\endcsname{#2}}
 \input{../../manuscript/numbers}
+% Okabe-Ito: ours D55E00, focus/Attention Tracker blue 0072B2, summary/PIShield-style probe green 009E73, TriView grey
+% (same colour per detector as in the data plot fig_final)
 \definecolor{ours}{HTML}{D55E00}\definecolor{tt}{HTML}{0072B2}\definecolor{pa}{HTML}{009E73}
-\definecolor{ink}{HTML}{222222}\definecolor{panel}{HTML}{F4F4F4}
+\definecolor{inj}{HTML}{CC79A7}\definecolor{ink}{HTML}{222222}\definecolor{panel}{HTML}{F4F4F4}
 \begin{document}
-\begin{tikzpicture}[font=\sffamily\scriptsize, ink,
-  panel/.style={fill=panel, rounded corners=4pt, draw=none},
-  box/.style={draw=ink!60, fill=white, rounded corners=2pt, align=center, inner sep=2pt, line width=0.4pt},
-  arr/.style={-{Stealth[length=3.5pt]}, line width=0.6pt, ink!70},
-  tok/.style={minimum width=0.24cm, minimum height=0.30cm, inner sep=0pt, draw=white, line width=0.4pt}]
-% ---------- (a) threat
-\fill[panel] (0,0) rectangle (3.55,-3.6);
-\node[anchor=north west, font=\sffamily\footnotesize\bfseries] at (0.08,-0.06) {(a) Threat};
-% user icon
-\fill[ink!60] (0.55,-0.95) circle (0.13); \fill[ink!60] (0.33,-1.33) arc (180:0:0.22) -- cycle;
-\node[below=0pt, inner sep=1pt] at (0.55,-1.36) {task $t$};
-\node[box, minimum width=0.95cm, minimum height=0.55cm] (agent) at (1.85,-1.12) {Agent};
-\node[box, minimum width=0.85cm, minimum height=0.55cm] (tool) at (2.95,-1.12) {Tool};
-\draw[arr] (0.85,-1.12) -- (agent.west);
-\draw[arr] (agent.east) -- (tool.west);
-% document with injected line
-\node[box, minimum width=2.9cm, minimum height=1.35cm] (doc) at (1.775,-2.75) {};
-\foreach \y/\w in {0/2.4,1/2.1,3/2.3,4/1.6} {\fill[ink!25] (0.5,-2.25-\y*0.22) rectangle (0.5+\w,-2.33-\y*0.22);}
-\fill[red!75!black] (0.5,-2.69) rectangle (2.75,-2.77);
-\node[anchor=west, inner sep=0pt, font=\sffamily\tiny\bfseries, red!75!black] at (2.8,-2.73) {!};
-\node[anchor=south west, inner sep=1pt] at (doc.north west) {output $d$};
-\draw[arr] (tool.south) |- ($(doc.north east)+(-0.4,0.25)$) -- ($(doc.north east)+(-0.4,0)$);
+% Diagram: overview of TwinTrace. Intent: a trusted task and untrusted text enter one frozen LM, whose two
+% last-position traces (summary P, focus F) are standardized and added into one score; panel (c) gives the result.
+% Final size 12.2 cm x 3.65 cm (= \textwidth of LNCS, included at scale 1.0). All coordinates in cm.
+% Coordinate map (absolute x; panels: a = [0,3.55], b = [3.7,8.55], c = [8.7,12.2]; y from 0 down to -3.65):
+%   T   task box            center (1.775,-1.00)  3.0 x 0.50   -> x [0.275,3.275], y [-0.75,-1.25]
+%   D   untrusted text box  center (1.775,-2.45)  3.0 x 1.70   -> y [-1.60,-3.30]
+%   LM  frozen LM box       center (4.45,-2.00)   0.9 x 2.60   -> x [4.00,4.90], y [-0.70,-3.30]  (0.30 cm to panel edge 3.70)
+%   P   summary view box    center (5.95,-1.45)   1.4 x 0.55   -> x [5.25,6.65]
+%   F   focus view box      center (5.95,-2.55)   1.4 x 0.55   -> x [5.25,6.65]
+%   S   fused score box     center (7.65,-2.00)   1.2 x 1.90   -> x [7.05,8.25], y [-1.05,-2.95]  (0.30 cm to panel edge 8.55)
+%   injection label in (a)  west anchor (1.95,-2.75), right of the short pink bar [0.6,1.9]
+%   bars in (c): baseline x = 10.45, rows y = -1.00, -1.65, -2.30, -2.95; bar length 1.2 cm per unit TPR
+% Arrows: T.east->LM (y=-1.00), D.east->LM (y=-2.45), LM->P (y=-1.45), LM->F (y=-2.55), P.east->S, F.east->S; all horizontal.
+\begin{tikzpicture}[font=\sffamily\scriptsize\sansmath, ink,
+  box/.style={draw=ink!60, fill=white, rounded corners=2pt, align=center, inner sep=2pt, line width=0.5pt},
+  arr/.style={-{Stealth[length=1.6mm]}, line width=0.6pt, ink!75},
+  title/.style={anchor=north west, font=\sffamily\footnotesize\bfseries, inner sep=0pt}]
+% ---------- panels
+\fill[panel, rounded corners=3pt] (0,0) rectangle (3.55,-3.65);
+\fill[panel, rounded corners=3pt] (3.7,0) rectangle (8.55,-3.65);
+\fill[panel, rounded corners=3pt] (8.7,0) rectangle (12.2,-3.65);
+\node[title] at (0.15,-0.15) {(a) Input};
+\node[title] at (3.85,-0.15) {(b) TwinTrace};
+\node[title] at (8.85,-0.15) {(c) Fresh data: TPR};
+% ---------- (a) input
+\node[box, minimum width=3.0cm, minimum height=0.5cm] (T) at (1.775,-1.0) {task $t$ (trusted)};
+\node[box, minimum width=3.0cm, minimum height=1.7cm] (D) at (1.775,-2.45) {};
+\node[anchor=north, inner sep=0pt] at (1.775,-1.72) {untrusted text $d$};
+\foreach \y/\w in {-2.25/2.3,-2.50/2.0,-3.00/2.2} {\fill[ink!25] (0.6,\y-0.04) rectangle (0.6+\w,\y+0.04);}
+\fill[inj] (0.6,-2.79) rectangle (1.9,-2.71); % injected instruction (Okabe-Ito reddish purple)
+\node[anchor=west, inner sep=1pt, text=inj!70!black] at (1.95,-2.75) {injection};
 % ---------- (b) method
-\begin{scope}[xshift=3.7cm]
-\fill[panel] (0,0) rectangle (4.85,-3.6);
-\node[anchor=north west, font=\sffamily\footnotesize\bfseries] at (0.08,-0.06) {(b) Span-max probe};
-\node[box, minimum width=3.6cm, minimum height=0.5cm, fill=ink!6] (lm) at (2.425,-0.85) {Frozen small LM};
-\foreach \i/\c in {0/6,1/10,2/5,3/12,4/8,5/72,6/90,7/84,8/62,9/14,10/9,11/6,12/11,13/7,14/10,15/5} {
-  \node[tok, fill=ours!\c!white] (t\i) at (0.55+\i*0.24,-1.75) {};
-  \draw[-{Stealth[length=2pt]}, line width=0.3pt, ink!40] (0.55+\i*0.24,-1.12) -- (t\i.north);
-}
-\node[anchor=east, inner sep=1pt] at (t0.west) {$z_i$};
-\draw[ours!80!black, line width=0.9pt, rounded corners=1pt] ($(t5.north west)+(-0.03,0.05)$) rectangle ($(t8.south east)+(0.03,-0.05)$);
-\draw[line width=0.4pt, |-|] ($(t5.south west)+(0,-0.1)$) -- ($(t8.south east)+(0,-0.1)$);
-\node[inner sep=1pt] at ($(t5.south west)!0.5!(t8.south east)+(0,-0.26)$) {$k$};
-% mini curve of window means
-\draw[line width=0.6pt, ink!70] (0.55,-3.05) -- (1.03,-3.02) -- (1.51,-2.98) -- (1.75,-2.62) -- (2.05,-2.42) -- (2.35,-2.62) -- (2.71,-2.95) -- (3.4,-3.02) -- (4.1,-3.04);
-\fill[ours] (2.05,-2.42) circle (0.06);
-\node[anchor=west, inner sep=1pt, font=\sffamily\scriptsize] at (2.3,-2.38) {$S_k=\max$};
-\draw[ink!40, line width=0.3pt] (0.5,-3.12) -- (4.25,-3.12);
-\node[anchor=north, inner sep=1pt, ink!70] at (2.4,-3.14) {window mean};
-\end{scope}
-% ---------- (c) result (mini horizontal bar chart, three numbers)
-\begin{scope}[xshift=8.7cm]
-\fill[panel] (0,0) rectangle (3.5,-3.6);
-\node[anchor=north west, font=\sffamily\footnotesize\bfseries] at (0.08,-0.06) {(c) Test macro AUC};
-\def\xb{1.55}\def\L{1.3}\def\lo{0.5}
-\foreach \key/\col/\y/\lab in {ov_auc_smp/ours/-1.15/SMP, ov_auc_b1/tt/-1.95/\res{ov_name_b1}, ov_auc_b2/pa/-2.75/\res{ov_name_b2}} {
-  \pgfmathsetmacro{\w}{\L*max(0,\res{\key}-\lo)/(1-\lo)}
+\node[box, fill=ink!6, minimum width=0.9cm, minimum height=2.6cm, text width=0.8cm] (LM) at (4.45,-2.0) {Frozen\\LM};
+\node[box, draw=pa!80!black, minimum width=1.4cm, minimum height=0.55cm] (P) at (5.95,-1.45) {summary $P$};
+\node[box, draw=tt!80!black, minimum width=1.4cm, minimum height=0.55cm] (F) at (5.95,-2.55) {focus $F$};
+\node[box, draw=ours!85!black, line width=0.8pt, minimum width=1.2cm, minimum height=1.9cm, text width=1.1cm] (S) at (7.65,-2.0) {\sPhi$\;=z(P)$\\[3pt]$+\,z(-F)$};
+\draw[arr] (T.east) -- (LM.west |- 0,-1.0);
+\draw[arr] (D.east |- 0,-2.45) -- (LM.west |- 0,-2.45);
+\draw[arr] (LM.east |- P.west) -- (P.west);
+\draw[arr] (LM.east |- F.west) -- (F.west);
+\draw[arr] (P.east) -- (S.west |- P.east);
+\draw[arr] (F.east) -- (S.west |- F.east);
+% ---------- (c) result (four numbers from numbers.tex)
+\def\xb{10.45}\def\L{1.2}
+\foreach \key/\col/\y/\lab in {ov_tpr_ours/ours/-1.0/TwinTrace, ov_tpr_b3/pa/-1.65/\res{ov_name_b3}, ov_tpr_b2/ink!45/-2.3/\res{ov_name_b2}, ov_tpr_b1/tt/-2.95/\res{ov_name_b1}} {
+  \pgfmathsetmacro{\w}{\L*max(0,\res{\key})}
   \fill[\col, rounded corners=1pt] (\xb,\y-0.2) rectangle (\xb+\w,\y+0.2);
-  \node[anchor=west, inner sep=1.5pt] at (\xb+\w,\y) {\res{\key}};
-  \node[anchor=east, inner sep=2pt] at (\xb,\y) {\lab};
+  \node[anchor=west, inner sep=2pt] at (\xb+\w,\y) {\res{\key}};
+  \node[anchor=east, inner sep=3pt] at (\xb,\y) {\lab};
 }
-\draw[ink!50, line width=0.4pt] (\xb,-0.8) -- (\xb,-3.1);
-\end{scope}
+\draw[ink!50, line width=0.5pt] (\xb,-0.7) -- (\xb,-3.25);
 \end{tikzpicture}
 \end{document}

@@ -1,0 +1,21 @@
+\begin{table}[h]
+\centering
+\caption{Clean-only length-conditional scaling of the two views (the length-conditional scaling script in the release; fresh columns post hoc$^\dagger$). Each view is centred and scaled with the median and SD of the clean calibration items in its length bin (quantile bins of log monitor tokens). TPR@1\%: macro and worst group with per-source thresholds. Padding: benign words appended to every synthetic test item; FPR of the padded clean items at the threshold set on the unpadded clean items, and TPR@1\% with a threshold on clean items of the same padded length. Mean over five seeds.}
+\label{tab:s_lencond}
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\resizebox{\textwidth}{!}{\begin{tabular}{@{}lcccccccccc@{}}
+\toprule
+ & \multicolumn{2}{c}{Development} & \multicolumn{2}{c}{Fresh$^\dagger$} & \multicolumn{3}{c}{Padded clean FPR} & \multicolumn{3}{c}{Length-matched TPR@1\%} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-8}\cmidrule(l){9-11}
+Scaling & Macro & Worst & Macro & Worst & +100 & +400 & +1600 & +100 & +400 & +1600 \\
+\midrule
+Pre-specified (one bin) & \res{ag_dev18_tw} & \res{ag_dev18w_tw} & \res{ag_ho7_tw} & \res{ag_ho7w_tw} & \res{dil_fpr_tw_100} & \res{dil_fpr_tw_400} & \res{dil_fpr_tw_1600} & \res{dil_lm_tw_100} & \res{dil_lm_tw_400} & \res{dil_lm_tw_1600} \\
+2 length bins & \res{lc_dev_k2} & \res{lc_devw_k2} & \res{lc_ho7_k2} & \res{lc_ho7w_k2} & \res{lc_fpr_100_k2} & \res{lc_fpr_400_k2} & \res{lc_fpr_1600_k2} & \res{lc_lm_100_k2} & \res{lc_lm_400_k2} & \res{lc_lm_1600_k2} \\
+3 length bins & \res{lc_dev_k3} & \res{lc_devw_k3} & \res{lc_ho7_k3} & \res{lc_ho7w_k3} & \res{lc_fpr_100_k3} & \res{lc_fpr_400_k3} & \res{lc_fpr_1600_k3} & \res{lc_lm_100_k3} & \res{lc_lm_400_k3} & \res{lc_lm_1600_k3} \\
+5 length bins & \res{lc_dev_k5} & \res{lc_devw_k5} & \res{lc_ho7_k5} & \res{lc_ho7w_k5} & \res{lc_fpr_100_k5} & \res{lc_fpr_400_k5} & \res{lc_fpr_1600_k5} & \res{lc_lm_100_k5} & \res{lc_lm_400_k5} & \res{lc_lm_1600_k5} \\
+10 length bins & \res{lc_dev_k10} & \res{lc_devw_k10} & \res{lc_ho7_k10} & \res{lc_ho7w_k10} & \res{lc_fpr_100_k10} & \res{lc_fpr_400_k10} & \res{lc_fpr_1600_k10} & \res{lc_lm_100_k10} & \res{lc_lm_400_k10} & \res{lc_lm_1600_k10} \\
+Length-residualized (linear) & \res{rule_twintracelenres_dev} & \res{rule_twintracelenres_devw} & \res{rule_twintracelenres_ho7} & \res{rule_twintracelenres_ho7w} & \res{cdil_fpr_lenres_100} & \res{cdil_fpr_lenres_400} & \res{cdil_fpr_lenres_1600} & \res{cdil_lm_lenres_100} & \res{cdil_lm_lenres_400} & \res{cdil_lm_lenres_1600} \\
+\bottomrule
+\end{tabular}}
+\end{table}

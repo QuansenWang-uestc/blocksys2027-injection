@@ -1,8 +1,6 @@
 \section{Conclusion}
 \label{sec:conclusion}
-We proposed the span-max probe, a token-level linear probe on a small frozen LM that scores the strongest window of a tool output.
-In exact arithmetic, its window maximum cannot decrease when benign text is appended after an injection, a property that last-token probes lack.
-Trained only on synthetic data, \smp\ reached a test macro ROC-AUC of \res{auc_smp_macro} across BIPIA, AgentDojo, and a held-out synthetic set, and it detected \res{tprdev_smp_injecagent} of the InjecAgent attacks.
-It outperformed TaskTracker-style and PIShield-style probes, text classifiers, perplexity filters, and known-answer detection, and its macro ROC-AUC advantage held for three monitor models.
-Its threshold should be calibrated on clean outputs of each tool family.
-We hope that \smp\ serves as a cheap first line of defense in agent systems, and that future work tests it against adaptive attacks.
+We proposed \methodTT, a prompt-injection monitor for untrusted LLM inputs. It adds the attention and summary traces of one small frozen LM on a clean-only scale and calibrates its threshold per source.
+The two traces are weakly correlated and miss different injections, which is when a clean-scaled sum beats either trace and matches a learned fusion.
+In a single pre-specified confirmation on \res{c7_nsrc} fresh sources, four of them new samples of development families, it detected \res{c7_macro_tw_t} of the injections at 1\% FPR (macro average), against \res{c7_macro_bstar_t} for Attention Tracker, \res{c7_macro_pisx_t} for its summary view alone, and \res{c7_macro_tv_t} for our own earlier span-based design; on the two new families, only the gain over Attention Tracker is significant.
+Deployers should calibrate per source on inputs that cover the deployed length range, add PIGuard and ProtectAI to the sum for direct prompts, prefer span-based monitors for agent tool outputs, and use \methodTT\ as one cheap layer alongside defenses that restrict what the application may do.

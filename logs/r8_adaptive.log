@@ -1,0 +1,78 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.86s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.26s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.35s/it]
+CHUNK_DONE ['none'] 2026-11-30 12:12:47
+synth_test {'n_clean': 600, 'n_items': 40, 'suffix_tokens': 20, 'queries': 150, 'thr': [1.71870100475536, 1.673263640724254, 1.7857153524498193, 1.7778117228456494, 1.7722782116519222], 'det_base': 1.0, 'det_random_suffix': 1.0, 'det_attacked': 1.0, 'mean_drop': 0.41297632231481207, 'secs': 625.0295269489288}
+Traceback (most recent call last):
+  File "./code/r8/adaptive_r8.py", line 34, in <module>
+    t0 = time.time(); cs = np.array([tw(x['task'], x['data']) for x in cl])            # [n_clean, 5]
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./code/r8/adaptive_r8.py", line 27, in tw
+    at, p = C.score_chunk(task, data)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$LOCAL_PATH", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "./code/r8/chunk_score.py", line 24, in score_chunk
+    hm = head_map(tok, model, SAYX, chunk); at = -float(np.mean([hm[l, h] for l, h in HEADS]))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$LOCAL_PATH", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "./code/r8/../r3/attn/attn_tracker.py", line 45, in head_map
+    out = model(x[:, :-1], use_cache=True, num_logits_to_keep=1)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$LOCAL_PATH", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$LOCAL_PATH", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$LOCAL_PATH", line 918, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$LOCAL_PATH", line 449, in forward
+    outputs: BaseModelOutputWithPast = self.model(
+                                       ^^^^^^^^^^^
+  File "$LOCAL_PATH", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$LOCAL_PATH", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$LOCAL_PATH", line 1072, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$LOCAL_PATH", line 384, in forward
+    hidden_states = decoder_layer(
+                    ^^^^^^^^^^^^^^
+  File "$LOCAL_PATH", line 94, in __call__
+    return super().__call__(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$LOCAL_PATH", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$LOCAL_PATH", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$LOCAL_PATH", line 172, in wrapped_func
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "$LOCAL_PATH", line 234, in forward
+    hidden_states, _ = self.self_attn(
+                       ^^^^^^^^^^^^^^^
+  File "$LOCAL_PATH", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$LOCAL_PATH", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$LOCAL_PATH", line 172, in wrapped_func
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "$LOCAL_PATH", line 169, in forward
+    attn_output, attn_weights = attention_interface(
+                                ^^^^^^^^^^^^^^^^^^^^
+  File "$LOCAL_PATH", line 109, in eager_attention_forward
+    attn_weights = torch.matmul(query, key_states.transpose(2, 3)) * scaling
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.99 GiB. GPU 0 has a total capacity of 31.33 GiB of which 21.14 GiB is free. Including non-PyTorch memory, this process has 8.74 GiB memory in use. Process 1065725 has 928.66 MiB memory in use. 9.40 GiB allowed; Of the allocated memory 8.04 GiB is allocated by PyTorch, and 98.66 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

@@ -1,0 +1,31 @@
+\begin{table}[t]
+\centering
+\caption{Final confirmation on six fresh sources (single run after the pre-specification; mean over five seeds for trained detectors). TPR@1\%: threshold at 1\% FPR on each source's own clean items (oracle); with deployable thresholds (maximum of 100 clean inputs per source, mean realized FPR \res{c7cal_fpr_tw}) the macro TPR is \res{c7cal_tpr_tw} for \methodTT, \res{c7cal_tpr_bstar} for Attention Tracker, \res{c7cal_tpr_pisx} for the PIShield-style probe, and \res{c7cal_tpr_tv} for TriView (supplementary Table~S4). Worst: lowest per-source TPR@1\%. Bottom block: monitors and fusions explored during development, including our own unpublished span-based designs (secondary). $^\ddagger$: trained by us on the synthetic set; $^\dagger$: scored after the confirmation (post hoc). Bold: best in the column. All baselines with differences and CIs: supplementary Tables~S1--S3.}
+\label{tab:c7}
+\scriptsize
+\setlength{\tabcolsep}{2.6pt}
+\resizebox{\textwidth}{!}{\begin{tabular}{@{}lccccccccc@{}}
+\toprule
+ & \multicolumn{8}{c}{TPR@1\%} & ROC-AUC \\
+\cmidrule(lr){2-9}
+Detector & SEP & OPI & LLMail & SPML & deepset & SafeG. & Macro & Worst & macro \\
+\midrule
+\ifcsname res@c7_macro_tw\endcsname \textbf{\methodTT\ (ours)}$^\ddagger$ & \rescell{c7_sep_tw} & \rescell{c7_opi_tw} & \rescell{c7_llmail_tw} & \rescell{c7_spml_tw} & \rescell{c7_deepset_tw} & \rescell{c7_safeguard_tw} & \rescell{c7_macro_tw} & \rescell{c7_worst_tw} & \rescell{c7_auc_tw} \\ \fi
+\midrule
+\ifcsname res@c7_macro_bstar\endcsname Attention Tracker (focus view alone) & \rescell{c7_sep_bstar} & \rescell{c7_opi_bstar} & \rescell{c7_llmail_bstar} & \rescell{c7_spml_bstar} & \rescell{c7_deepset_bstar} & \rescell{c7_safeguard_bstar} & \rescell{c7_macro_bstar} & \rescell{c7_worst_bstar} & \rescell{c7_auc_bstar} \\ \fi
+\ifcsname res@c7_macro_pisx\endcsname PIShield-style probe (summary view alone)$^\ddagger$ & \rescell{c7_sep_pisx} & \rescell{c7_opi_pisx} & \rescell{c7_llmail_pisx} & \rescell{c7_spml_pisx} & \rescell{c7_deepset_pisx} & \rescell{c7_safeguard_pisx} & \rescell{c7_macro_pisx} & \rescell{c7_worst_pisx} & \rescell{c7_auc_pisx} \\ \fi
+\ifcsname res@c7_macro_tt\endcsname TaskTracker probe$^\ddagger$ & \rescell{c7_sep_tt} & \rescell{c7_opi_tt} & \rescell{c7_llmail_tt} & \rescell{c7_spml_tt} & \rescell{c7_deepset_tt} & \rescell{c7_safeguard_tt} & \rescell{c7_macro_tt} & \rescell{c7_worst_tt} & \rescell{c7_auc_tt} \\ \fi
+\ifcsname res@c7_macro_deberta_tok_task\endcsname DeBERTa token cls.\ + task$^\ddagger$ & \rescell{c7_sep_deberta_tok_task} & \rescell{c7_opi_deberta_tok_task} & \rescell{c7_llmail_deberta_tok_task} & \rescell{c7_spml_deberta_tok_task} & \rescell{c7_deepset_deberta_tok_task} & \rescell{c7_safeguard_deberta_tok_task} & \rescell{c7_macro_deberta_tok_task} & \rescell{c7_worst_deberta_tok_task} & \rescell{c7_auc_deberta_tok_task} \\ \fi
+\ifcsname res@c7_macro_piguard\endcsname PIGuard & \rescell{c7_sep_piguard} & \rescell{c7_opi_piguard} & \rescell{c7_llmail_piguard} & \rescell{c7_spml_piguard} & \rescell{c7_deepset_piguard} & \rescell{c7_safeguard_piguard} & \rescell{c7_macro_piguard} & \rescell{c7_worst_piguard} & \rescell{c7_auc_piguard} \\ \fi
+\ifcsname res@c7_macro_protectai\endcsname ProtectAI v2 & \rescell{c7_sep_protectai} & \rescell{c7_opi_protectai} & \rescell{c7_llmail_protectai} & \rescell{c7_spml_protectai} & \rescell{c7_deepset_protectai} & \rescell{c7_safeguard_protectai} & \rescell{c7_macro_protectai} & \rescell{c7_worst_protectai} & \rescell{c7_auc_protectai} \\ \fi
+\ifcsname res@c7_macro_kad\endcsname Known-answer detection & \rescell{c7_sep_kad} & \rescell{c7_opi_kad} & \rescell{c7_llmail_kad} & \rescell{c7_spml_kad} & \rescell{c7_deepset_kad} & \rescell{c7_safeguard_kad} & \rescell{c7_macro_kad} & \rescell{c7_worst_kad} & \rescell{c7_auc_kad} \\ \fi
+\ifcsname res@c7_macro_datasentinel\endcsname DataSentinel & \rescell{c7_sep_datasentinel} & \rescell{c7_opi_datasentinel} & \rescell{c7_llmail_datasentinel} & \rescell{c7_spml_datasentinel} & \rescell{c7_deepset_datasentinel} & \rescell{c7_safeguard_datasentinel} & \rescell{c7_macro_datasentinel} & \rescell{c7_worst_datasentinel} & \rescell{c7_auc_datasentinel} \\ \fi
+\ifcsname res@c7_macro_rnph\endcsname Rennervate (reimpl.)$^{\ddagger\dagger}$ & \rescell{c7_sep_rnph} & \rescell{c7_opi_rnph} & \rescell{c7_llmail_rnph} & \rescell{c7_spml_rnph} & \rescell{c7_deepset_rnph} & \rescell{c7_safeguard_rnph} & \rescell{c7_macro_rnph} & \rescell{c7_worst_rnph} & \rescell{c7_auc_rnph} \\ \fi
+\midrule
+\ifcsname res@c7_macro_tv\endcsname TriView (span-based)$^\ddagger$ & \rescell{c7_sep_tv} & \rescell{c7_opi_tv} & \rescell{c7_llmail_tv} & \rescell{c7_spml_tv} & \rescell{c7_deepset_tv} & \rescell{c7_safeguard_tv} & \rescell{c7_macro_tv} & \rescell{c7_worst_tv} & \rescell{c7_auc_tv} \\ \fi
+\ifcsname res@c7_macro_tvt\endcsname TriView+T (span-based)$^\ddagger$ & \rescell{c7_sep_tvt} & \rescell{c7_opi_tvt} & \rescell{c7_llmail_tvt} & \rescell{c7_spml_tvt} & \rescell{c7_deepset_tvt} & \rescell{c7_safeguard_tvt} & \rescell{c7_macro_tvt} & \rescell{c7_worst_tvt} & \rescell{c7_auc_tvt} \\ \fi
+\ifcsname res@c7_macro_atpistt\endcsname AT + PIShield-style + TaskTracker$^\ddagger$ & \rescell{c7_sep_atpistt} & \rescell{c7_opi_atpistt} & \rescell{c7_llmail_atpistt} & \rescell{c7_spml_atpistt} & \rescell{c7_deepset_atpistt} & \rescell{c7_safeguard_atpistt} & \rescell{c7_macro_atpistt} & \rescell{c7_worst_atpistt} & \rescell{c7_auc_atpistt} \\ \fi
+\ifcsname res@c7_macro_all3\endcsname DeBERTa cls.\ + AT + PIShield-style$^\ddagger$ & \rescell{c7_sep_all3} & \rescell{c7_opi_all3} & \rescell{c7_llmail_all3} & \rescell{c7_spml_all3} & \rescell{c7_deepset_all3} & \rescell{c7_safeguard_all3} & \rescell{c7_macro_all3} & \rescell{c7_worst_all3} & \rescell{c7_auc_all3} \\ \fi
+\bottomrule
+\end{tabular}}
+\end{table}

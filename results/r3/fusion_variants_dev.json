@@ -1,0 +1,38 @@
+{
+ "span view (SMP)": {
+  "macro_auc": 0.9745911131288654,
+  "macro_tpr1": 0.8094233761542095
+ },
+ "focus view (AT, Say xxxxxx)": {
+  "macro_auc": 0.9376916481329486,
+  "macro_tpr1": 0.7420619151892662
+ },
+ "SpanFocus: z(SMP)+z(AT)": {
+  "macro_auc": 0.9829186857923824,
+  "macro_tpr1": 0.8726327305367219
+ },
+ "max(z(SMP), z(AT))": {
+  "macro_auc": 0.9752200475975364,
+  "macro_tpr1": 0.8331292474104652
+ },
+ "z(SMP)+0.5 z(AT)": {
+  "macro_auc": 0.9823746210081389,
+  "macro_tpr1": 0.8563343286443674
+ },
+ "z(SMP)+2 z(AT)": {
+  "macro_auc": 0.9802457255269538,
+  "macro_tpr1": 0.86869918303736
+ },
+ "z(SMP)+z(AT, task instr.)": {
+  "macro_auc": 0.9736803135173764,
+  "macro_tpr1": 0.7851251817082237
+ },
+ "z(SMP)+z(TaskTracker)": {
+  "macro_auc": 0.9774621497702863,
+  "macro_tpr1": 0.7267320175130354
+ },
+ "z(AT)+z(TaskTracker)": {
+  "macro_auc": 0.9535593048085973,
+  "macro_tpr1": 0.6120156435522709
+ }
+}

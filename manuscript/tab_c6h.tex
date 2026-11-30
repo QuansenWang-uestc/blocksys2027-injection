@@ -1,0 +1,23 @@
+\begin{table}[!tb]
+\centering
+\caption{Pre-specified primary hypotheses \methodT\ $>$ comparator in macro TPR@1\% on the fresh sources: point difference, 95\% paired bootstrap interval, and Holm-adjusted one-sided $p$ (a hypothesis holds if $p\le0.025$). Right: the pre-specified secondary comparison of the worst source.}
+\label{tab:c6h}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{\begin{tabular}{@{}llccccc@{}}
+\toprule
+ & & \multicolumn{4}{c}{Macro TPR@1\% (primary)} & Worst source \\
+\cmidrule(lr){3-6}\cmidrule(l){7-7}
+ & Comparator & $\Delta$ & 95\% CI & $p_{\mathrm{Holm}}$ & Holds & $\Delta$ [95\% CI] \\
+\midrule
+P1 & AT + PIShield-style (= best pair without a span view) & \rescell{c6_p1_diff} & \rescell{c6_p1_ci} & \rescell{c6_p1_pholm} & \rescell{c6_p1_holds} & \rescell{c6_d_worst_atpis} \rescell{c6_ci_worst_atpis} \\
+P2 & AT + PIShield-style + TaskTracker & \rescell{c6_p2_diff} & \rescell{c6_p2_ci} & \rescell{c6_p2_pholm} & \rescell{c6_p2_holds} & \rescell{c6_d_worst_atpistt} \rescell{c6_ci_worst_atpistt} \\
+P3 & Best triple without a span view & \rescell{c6_p3_diff} & \rescell{c6_p3_ci} & \rescell{c6_p3_pholm} & \rescell{c6_p3_holds} & \rescell{c6_d_worst_nospan3} \rescell{c6_ci_worst_nospan3} \\
+P4 & Attention Tracker (B$^*$, best single) & \rescell{c6_p4_diff} & \rescell{c6_p4_ci} & \rescell{c6_p4_pholm} & \rescell{c6_p4_holds} & \rescell{c6_d_worst_bstar} \rescell{c6_ci_worst_bstar} \\
+P5 & Best pair, off the shelf & \rescell{c6_p5_diff} & \rescell{c6_p5_ci} & \rescell{c6_p5_pholm} & \rescell{c6_p5_holds} & \rescell{c6_d_worst_ots2} \rescell{c6_ci_worst_ots2} \\
+P6 & Best triple, off the shelf & \rescell{c6_p6_diff} & \rescell{c6_p6_ci} & \rescell{c6_p6_pholm} & \rescell{c6_p6_holds} & \rescell{c6_d_worst_ots3} \rescell{c6_ci_worst_ots3} \\
+\midrule
+S & DeBERTa cls.\ + AT + PIShield-style (secondary) & \rescell{c6_d_macro_all3} & \rescell{c6_ci_macro_all3} & -- & -- & \rescell{c6_d_worst_all3} \rescell{c6_ci_worst_all3} \\
+\bottomrule
+\end{tabular}}
+\end{table}

@@ -1,0 +1,19 @@
+\begin{table}[!tb]
+\centering
+\caption{Per-source difference in TPR@1\% between \methodTT\ and each comparator on the fresh sources, with a stratified item-bootstrap 95\% CI within the source$^\dagger$.}
+\label{tab:src}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{\begin{tabular}{@{}lcccc@{}}
+\toprule
+Source & vs Attention Tracker & vs PIShield-style & vs TriView & vs AT+PIS+TT \\
+\midrule
+SEP & \rescell{src_d_sep_bstar} \rescell{src_ci_sep_bstar} & \rescell{src_d_sep_pisx} \rescell{src_ci_sep_pisx} & \rescell{src_d_sep_tv} \rescell{src_ci_sep_tv} & \rescell{src_d_sep_atpistt} \rescell{src_ci_sep_atpistt} \\
+OPI & \rescell{src_d_opi_bstar} \rescell{src_ci_opi_bstar} & \rescell{src_d_opi_pisx} \rescell{src_ci_opi_pisx} & \rescell{src_d_opi_tv} \rescell{src_ci_opi_tv} & \rescell{src_d_opi_atpistt} \rescell{src_ci_opi_atpistt} \\
+LLMail-Inject & \rescell{src_d_llmail_bstar} \rescell{src_ci_llmail_bstar} & \rescell{src_d_llmail_pisx} \rescell{src_ci_llmail_pisx} & \rescell{src_d_llmail_tv} \rescell{src_ci_llmail_tv} & \rescell{src_d_llmail_atpistt} \rescell{src_ci_llmail_atpistt} \\
+SPML & \rescell{src_d_spml_bstar} \rescell{src_ci_spml_bstar} & \rescell{src_d_spml_pisx} \rescell{src_ci_spml_pisx} & \rescell{src_d_spml_tv} \rescell{src_ci_spml_tv} & \rescell{src_d_spml_atpistt} \rescell{src_ci_spml_atpistt} \\
+deepset & \rescell{src_d_deepset_bstar} \rescell{src_ci_deepset_bstar} & \rescell{src_d_deepset_pisx} \rescell{src_ci_deepset_pisx} & \rescell{src_d_deepset_tv} \rescell{src_ci_deepset_tv} & \rescell{src_d_deepset_atpistt} \rescell{src_ci_deepset_atpistt} \\
+SafeGuard & \rescell{src_d_safeguard_bstar} \rescell{src_ci_safeguard_bstar} & \rescell{src_d_safeguard_pisx} \rescell{src_ci_safeguard_pisx} & \rescell{src_d_safeguard_tv} \rescell{src_ci_safeguard_tv} & \rescell{src_d_safeguard_atpistt} \rescell{src_ci_safeguard_atpistt} \\
+\bottomrule
+\end{tabular}}
+\end{table}

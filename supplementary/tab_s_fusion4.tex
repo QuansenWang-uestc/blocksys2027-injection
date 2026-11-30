@@ -1,0 +1,23 @@
+\begin{table}[h]
+\centering
+\caption{Three-view fusion variants on the ten development groups (the six development groups and the four sources of the first confirmation, after it had run; macro over groups, mean over seeds). Every view is standardized on clean calibration items; $[x]_+=\max(x,0)$.}
+\label{tab:s_fusion4}
+\scriptsize
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Variant & ROC-AUC & TPR@1\% \\
+\midrule
+Span view $S$ (\smp) & \rescell{fv4_auc_span} & \rescell{fv4_tpr1_span} \\
+Focus view $F$ (Attention Tracker) & \rescell{fv4_auc_focus} & \rescell{fv4_tpr1_focus} \\
+Summary view $P$ (PIShield-style probe) & \rescell{fv4_auc_summary} & \rescell{fv4_tpr1_summary} \\
+$S+F$ (\twoview) & \rescell{fv4_auc_spanfocus} & \rescell{fv4_tpr1_spanfocus} \\
+$S+P$ & \rescell{fv4_auc_spansum} & \rescell{fv4_tpr1_spansum} \\
+$F+P$ & \rescell{fv4_auc_focussum} & \rescell{fv4_tpr1_focussum} \\
+$S+F+P$ (two-sided) & \rescell{fv4_auc_tri2} & \rescell{fv4_tpr1_tri2} \\
+\textbf{$S+[F]_+ +[P]_+$ (\method)} & \rescell{fv4_auc_triview} & \rescell{fv4_tpr1_triview} \\
+$\max(S,F,P)$ & \rescell{fv4_auc_trimax} & \rescell{fv4_tpr1_trimax} \\
+$S+F+{}$TaskTracker probe & \rescell{fv4_auc_spanfocustt} & \rescell{fv4_tpr1_spanfocustt} \\
+$S+F+{}$Rennervate & \rescell{fv4_auc_spanfocusrn} & \rescell{fv4_tpr1_spanfocusrn} \\
+\bottomrule
+\end{tabular}
+\end{table}

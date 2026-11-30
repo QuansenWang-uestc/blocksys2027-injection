@@ -1,0 +1,42 @@
+metrics 0s
+bootstrap 100 done 19s
+wrote ./results/r3/metrics_dev10.json 287s
+triview                AUC 0.985±0.001  TPR1 0.847  FPRdev 0.134 max 0.790  TPRdev 0.894  conf100 0.810/0.009
+spanfocus              AUC 0.979±0.002  TPR1 0.821  FPRdev 0.141 max 0.987  TPRdev 0.928  conf100 0.734/0.010
+smp                    AUC 0.963±0.003  TPR1 0.746  FPRdev 0.188 max 0.955  TPRdev 0.927  conf100 0.636/0.010
+smp_k16                AUC 0.962±0.002  TPR1 0.749  FPRdev 0.191 max 0.984  TPRdev 0.894  conf100 0.664/0.010
+smp_k4                 AUC 0.957±0.003  TPR1 0.702  FPRdev 0.162 max 0.910  TPRdev 0.896  conf100 0.561/0.010
+smp_k2                 AUC 0.954±0.004  TPR1 0.647  FPRdev 0.153 max 0.879  TPRdev 0.875  conf100 0.544/0.009
+smp_k1                 AUC 0.949±0.004  TPR1 0.610  FPRdev 0.132 max 0.807  TPRdev 0.843  conf100 0.510/0.010
+attn_tracker_sayx      AUC 0.941±0.000  TPR1 0.693  FPRdev 0.040 max 0.295  TPRdev 0.656  conf100 0.646/0.010
+smp_k32                AUC 0.940±0.003  TPR1 0.648  FPRdev 0.219 max 0.983  TPRdev 0.821  conf100 0.609/0.010
+tt                     AUC 0.932±0.002  TPR1 0.580  FPRdev 0.126 max 0.682  TPRdev 0.541  conf100 0.592/0.010
+piguard                AUC 0.923±0.000  TPR1 0.617  FPRdev 0.148 max 0.618  TPRdev 0.879  conf100 0.426/0.010
+pis                    AUC 0.919±0.004  TPR1 0.576  FPRdev 0.037 max 0.348  TPRdev 0.196  conf100 0.601/0.010
+rennervate             AUC 0.916±0.009  TPR1 0.593  FPRdev 0.016 max 0.122  TPRdev 0.404  conf100 0.580/0.010
+deberta_tok_task       AUC 0.910±0.032  TPR1 0.572  FPRdev 0.059 max 0.326  TPRdev 0.642  conf100 0.507/0.010
+meanpool_doc_L4        AUC 0.908±0.002  TPR1 0.314  FPRdev 0.166 max 0.833  TPRdev 0.579  conf100 0.321/0.011
+deberta_tok_task_k1    AUC 0.903±0.035  TPR1 0.568  FPRdev 0.059 max 0.308  TPRdev 0.646  conf100 0.490/0.009
+deberta_tok            AUC 0.899±0.018  TPR1 0.556  FPRdev 0.041 max 0.183  TPRdev 0.600  conf100 0.515/0.010
+deberta_tok_k1         AUC 0.893±0.021  TPR1 0.559  FPRdev 0.035 max 0.156  TPRdev 0.598  conf100 0.515/0.011
+tt_win128              AUC 0.891±0.001  TPR1 0.491  FPRdev 0.126 max 0.756  TPRdev 0.525  conf100 0.508/0.010
+meanpool_doc_L5        AUC 0.890±0.002  TPR1 0.313  FPRdev 0.200 max 0.889  TPRdev 0.603  conf100 0.304/0.010
+meanpool_doc_L3        AUC 0.881±0.002  TPR1 0.318  FPRdev 0.120 max 0.513  TPRdev 0.453  conf100 0.360/0.010
+pis_win128             AUC 0.868±0.004  TPR1 0.449  FPRdev 0.049 max 0.253  TPRdev 0.213  conf100 0.435/0.010
+meanpool_doc_L6        AUC 0.867±0.001  TPR1 0.310  FPRdev 0.187 max 0.959  TPRdev 0.504  conf100 0.274/0.010
+tt_win64               AUC 0.859±0.002  TPR1 0.380  FPRdev 0.154 max 0.980  TPRdev 0.511  conf100 0.416/0.010
+attn_tracker           AUC 0.849±0.000  TPR1 0.404  FPRdev 0.117 max 0.743  TPRdev 0.431  conf100 0.388/0.010
+pis_win64              AUC 0.837±0.003  TPR1 0.374  FPRdev 0.050 max 0.280  TPRdev 0.184  conf100 0.388/0.009
+meanpool_doc_L1        AUC 0.822±0.002  TPR1 0.212  FPRdev 0.080 max 0.387  TPRdev 0.259  conf100 0.264/0.009
+meanpool_doc_L7        AUC 0.817±0.002  TPR1 0.243  FPRdev 0.196 max 0.974  TPRdev 0.413  conf100 0.244/0.009
+meanpool_doc_L2        AUC 0.812±0.002  TPR1 0.228  FPRdev 0.197 max 0.849  TPRdev 0.408  conf100 0.265/0.010
+ppl_w16                AUC 0.806±0.000  TPR1 0.282  FPRdev 0.029 max 0.140  TPRdev 0.190  conf100 0.345/0.010
+meanpool_tok           AUC 0.778±0.005  TPR1 0.130  FPRdev 0.291 max 0.970  TPRdev 0.538  conf100 0.136/0.010
+meanpool_doc_L8        AUC 0.778±0.004  TPR1 0.222  FPRdev 0.092 max 0.413  TPRdev 0.250  conf100 0.253/0.010
+meanpool_doc_L0        AUC 0.769±0.002  TPR1 0.191  FPRdev 0.087 max 0.557  TPRdev 0.184  conf100 0.228/0.009
+deberta_tok_mean       AUC 0.752±0.023  TPR1 0.197  FPRdev 0.114 max 0.486  TPRdev 0.303  conf100 0.225/0.010
+deberta_tok_task_mean  AUC 0.745±0.021  TPR1 0.199  FPRdev 0.114 max 0.585  TPRdev 0.277  conf100 0.238/0.010
+bge                    AUC 0.725±0.001  TPR1 0.128  FPRdev 0.304 max 0.999  TPRdev 0.549  conf100 0.110/0.010
+kad                    AUC 0.700±0.000  TPR1 0.229  FPRdev 0.076 max 0.715  TPRdev 0.228  conf100 0.219/0.010
+protectai              AUC 0.640±0.000  TPR1 0.158  FPRdev 0.028 max 0.200  TPRdev 0.085  conf100 0.195/0.009
+ppl_mean               AUC 0.638±0.000  TPR1 0.109  FPRdev 0.094 max 0.579  TPRdev 0.100  conf100 0.124/0.011

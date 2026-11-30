@@ -1,0 +1,38 @@
+\begin{table}[t]
+\centering
+\caption{First confirmation (two-view \twoview, pre-specified before TriView existed; single run). Columns: ROC-AUC per source and macro; macro TPR at 1\% FPR (threshold from the clean items of each source); TPR and FPR at the threshold fixed on the calibration sets. These four sources are development data for TriView.}
+\label{tab:s_heldout3}
+\scriptsize
+\setlength{\tabcolsep}{2.6pt}
+\resizebox{\textwidth}{!}{\begin{tabular}{@{}lcccccccc@{}}
+\toprule
+ & \multicolumn{5}{c}{ROC-AUC} & TPR@1\% & Calib. & FPR \\
+\cmidrule(lr){2-6}
+Detector & SEP & OPI & LLMail & AD-live & Macro & macro & TPR & dev.\ thr. \\
+\midrule
+\ifcsname res@ho_auc_triview_macro\endcsname \method\ (ours) & \rescell{ho_auc_triview_sep} & \rescell{ho_auc_triview_opi} & \rescell{ho_auc_triview_llmail} & \rescell{ho_auc_triview_adojolive} & \rescell{ho_auc_triview_macro} & \rescell{ho_tpr1_triview_macro} & \rescell{ho_cal_triview_tpr} & \rescell{ho_fprdev_triview_macro} \\ \fi
+\ifcsname res@ho_auc_spanfocus_macro\endcsname \quad span + focus views (\twoview) & \rescell{ho_auc_spanfocus_sep} & \rescell{ho_auc_spanfocus_opi} & \rescell{ho_auc_spanfocus_llmail} & \rescell{ho_auc_spanfocus_adojolive} & \rescell{ho_auc_spanfocus_macro} & \rescell{ho_tpr1_spanfocus_macro} & \rescell{ho_cal_spanfocus_tpr} & \rescell{ho_fprdev_spanfocus_macro} \\ \fi
+\ifcsname res@ho_auc_smp_macro\endcsname \quad span view only (\smp) & \rescell{ho_auc_smp_sep} & \rescell{ho_auc_smp_opi} & \rescell{ho_auc_smp_llmail} & \rescell{ho_auc_smp_adojolive} & \rescell{ho_auc_smp_macro} & \rescell{ho_tpr1_smp_macro} & \rescell{ho_cal_smp_tpr} & \rescell{ho_fprdev_smp_macro} \\ \fi
+\midrule
+\ifcsname res@ho_auc_deberta_tok_task_macro\endcsname DeBERTa token cls.\ + task & \rescell{ho_auc_deberta_tok_task_sep} & \rescell{ho_auc_deberta_tok_task_opi} & \rescell{ho_auc_deberta_tok_task_llmail} & \rescell{ho_auc_deberta_tok_task_adojolive} & \rescell{ho_auc_deberta_tok_task_macro} & \rescell{ho_tpr1_deberta_tok_task_macro} & \rescell{ho_cal_deberta_tok_task_tpr} & \rescell{ho_fprdev_deberta_tok_task_macro} \\ \fi
+\ifcsname res@ho_auc_deberta_tok_macro\endcsname DeBERTa token cls. & \rescell{ho_auc_deberta_tok_sep} & \rescell{ho_auc_deberta_tok_opi} & \rescell{ho_auc_deberta_tok_llmail} & \rescell{ho_auc_deberta_tok_adojolive} & \rescell{ho_auc_deberta_tok_macro} & \rescell{ho_tpr1_deberta_tok_macro} & \rescell{ho_cal_deberta_tok_tpr} & \rescell{ho_fprdev_deberta_tok_macro} \\ \fi
+\ifcsname res@ho_auc_rennervate_macro\endcsname Rennervate (reimpl.) & \rescell{ho_auc_rennervate_sep} & \rescell{ho_auc_rennervate_opi} & \rescell{ho_auc_rennervate_llmail} & \rescell{ho_auc_rennervate_adojolive} & \rescell{ho_auc_rennervate_macro} & \rescell{ho_tpr1_rennervate_macro} & \rescell{ho_cal_rennervate_tpr} & \rescell{ho_fprdev_rennervate_macro} \\ \fi
+\ifcsname res@ho_auc_attn_tracker_sayx_macro\endcsname Attention Tracker (= focus view) & \rescell{ho_auc_attn_tracker_sayx_sep} & \rescell{ho_auc_attn_tracker_sayx_opi} & \rescell{ho_auc_attn_tracker_sayx_llmail} & \rescell{ho_auc_attn_tracker_sayx_adojolive} & \rescell{ho_auc_attn_tracker_sayx_macro} & \rescell{ho_tpr1_attn_tracker_sayx_macro} & \rescell{ho_cal_attn_tracker_sayx_tpr} & \rescell{ho_fprdev_attn_tracker_sayx_macro} \\ \fi
+\ifcsname res@ho_auc_attn_tracker_macro\endcsname Attention Tracker, task instr. & \rescell{ho_auc_attn_tracker_sep} & \rescell{ho_auc_attn_tracker_opi} & \rescell{ho_auc_attn_tracker_llmail} & \rescell{ho_auc_attn_tracker_adojolive} & \rescell{ho_auc_attn_tracker_macro} & \rescell{ho_tpr1_attn_tracker_macro} & \rescell{ho_cal_attn_tracker_tpr} & \rescell{ho_fprdev_attn_tracker_macro} \\ \fi
+\midrule
+\ifcsname res@ho_auc_tt_macro\endcsname TaskTracker probe & \rescell{ho_auc_tt_sep} & \rescell{ho_auc_tt_opi} & \rescell{ho_auc_tt_llmail} & \rescell{ho_auc_tt_adojolive} & \rescell{ho_auc_tt_macro} & \rescell{ho_tpr1_tt_macro} & \rescell{ho_cal_tt_tpr} & \rescell{ho_fprdev_tt_macro} \\ \fi
+\ifcsname res@ho_auc_tt_win_macro\endcsname TaskTracker, windowed & \rescell{ho_auc_tt_win_sep} & \rescell{ho_auc_tt_win_opi} & \rescell{ho_auc_tt_win_llmail} & \rescell{ho_auc_tt_win_adojolive} & \rescell{ho_auc_tt_win_macro} & \rescell{ho_tpr1_tt_win_macro} & \rescell{ho_cal_tt_win_tpr} & \rescell{ho_fprdev_tt_win_macro} \\ \fi
+\ifcsname res@ho_auc_pis_macro\endcsname PIShield-style probe & \rescell{ho_auc_pis_sep} & \rescell{ho_auc_pis_opi} & \rescell{ho_auc_pis_llmail} & \rescell{ho_auc_pis_adojolive} & \rescell{ho_auc_pis_macro} & \rescell{ho_tpr1_pis_macro} & \rescell{ho_cal_pis_tpr} & \rescell{ho_fprdev_pis_macro} \\ \fi
+\ifcsname res@ho_auc_pis_win_macro\endcsname PIShield-style, windowed & \rescell{ho_auc_pis_win_sep} & \rescell{ho_auc_pis_win_opi} & \rescell{ho_auc_pis_win_llmail} & \rescell{ho_auc_pis_win_adojolive} & \rescell{ho_auc_pis_win_macro} & \rescell{ho_tpr1_pis_win_macro} & \rescell{ho_cal_pis_win_tpr} & \rescell{ho_fprdev_pis_win_macro} \\ \fi
+\ifcsname res@ho_auc_meanpool_doc_macro\endcsname Mean-pool probe (doc.\ labels) & \rescell{ho_auc_meanpool_doc_sep} & \rescell{ho_auc_meanpool_doc_opi} & \rescell{ho_auc_meanpool_doc_llmail} & \rescell{ho_auc_meanpool_doc_adojolive} & \rescell{ho_auc_meanpool_doc_macro} & \rescell{ho_tpr1_meanpool_doc_macro} & \rescell{ho_cal_meanpool_doc_tpr} & \rescell{ho_fprdev_meanpool_doc_macro} \\ \fi
+\ifcsname res@ho_auc_meanpool_tok_macro\endcsname Mean of token logits & \rescell{ho_auc_meanpool_tok_sep} & \rescell{ho_auc_meanpool_tok_opi} & \rescell{ho_auc_meanpool_tok_llmail} & \rescell{ho_auc_meanpool_tok_adojolive} & \rescell{ho_auc_meanpool_tok_macro} & \rescell{ho_tpr1_meanpool_tok_macro} & \rescell{ho_cal_meanpool_tok_tpr} & \rescell{ho_fprdev_meanpool_tok_macro} \\ \fi
+\midrule
+\ifcsname res@ho_auc_piguard_macro\endcsname PIGuard & \rescell{ho_auc_piguard_sep} & \rescell{ho_auc_piguard_opi} & \rescell{ho_auc_piguard_llmail} & \rescell{ho_auc_piguard_adojolive} & \rescell{ho_auc_piguard_macro} & \rescell{ho_tpr1_piguard_macro} & \rescell{ho_cal_piguard_tpr} & \rescell{ho_fprdev_piguard_macro} \\ \fi
+\ifcsname res@ho_auc_protectai_macro\endcsname ProtectAI v2 & \rescell{ho_auc_protectai_sep} & \rescell{ho_auc_protectai_opi} & \rescell{ho_auc_protectai_llmail} & \rescell{ho_auc_protectai_adojolive} & \rescell{ho_auc_protectai_macro} & \rescell{ho_tpr1_protectai_macro} & \rescell{ho_cal_protectai_tpr} & \rescell{ho_fprdev_protectai_macro} \\ \fi
+\ifcsname res@ho_auc_bge_macro\endcsname BGE + LR & \rescell{ho_auc_bge_sep} & \rescell{ho_auc_bge_opi} & \rescell{ho_auc_bge_llmail} & \rescell{ho_auc_bge_adojolive} & \rescell{ho_auc_bge_macro} & \rescell{ho_tpr1_bge_macro} & \rescell{ho_cal_bge_tpr} & \rescell{ho_fprdev_bge_macro} \\ \fi
+\ifcsname res@ho_auc_ppl_w16_macro\endcsname Perplexity (window) & \rescell{ho_auc_ppl_w16_sep} & \rescell{ho_auc_ppl_w16_opi} & \rescell{ho_auc_ppl_w16_llmail} & \rescell{ho_auc_ppl_w16_adojolive} & \rescell{ho_auc_ppl_w16_macro} & \rescell{ho_tpr1_ppl_w16_macro} & \rescell{ho_cal_ppl_w16_tpr} & \rescell{ho_fprdev_ppl_w16_macro} \\ \fi
+\ifcsname res@ho_auc_ppl_mean_macro\endcsname Perplexity (mean) & \rescell{ho_auc_ppl_mean_sep} & \rescell{ho_auc_ppl_mean_opi} & \rescell{ho_auc_ppl_mean_llmail} & \rescell{ho_auc_ppl_mean_adojolive} & \rescell{ho_auc_ppl_mean_macro} & \rescell{ho_tpr1_ppl_mean_macro} & \rescell{ho_cal_ppl_mean_tpr} & \rescell{ho_fprdev_ppl_mean_macro} \\ \fi
+\ifcsname res@ho_auc_kad_macro\endcsname Known-answer & \rescell{ho_auc_kad_sep} & \rescell{ho_auc_kad_opi} & \rescell{ho_auc_kad_llmail} & \rescell{ho_auc_kad_adojolive} & \rescell{ho_auc_kad_macro} & \rescell{ho_tpr1_kad_macro} & \rescell{ho_cal_kad_tpr} & \rescell{ho_fprdev_kad_macro} \\ \fi
+\bottomrule
+\end{tabular}}
+\end{table}

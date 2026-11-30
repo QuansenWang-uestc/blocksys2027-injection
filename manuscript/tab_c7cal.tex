@@ -1,0 +1,16 @@
+\begin{table}[!tb]
+\centering
+\caption{Calibrated operating points on the fresh sources: threshold at the maximum score of 100 clean inputs of the source (bound 1/101), 200 draws per source. FPR: mean realized FPR (macro); P95: 95th percentile of realized FPR, worst source; TPR: macro.}
+\label{tab:c7cal}
+\footnotesize
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Monitor & FPR & P95 & TPR \\
+\midrule
+\methodTT & \rescell{c7cal_fpr_tw} & \rescell{c7cal_p95_tw} & \rescell{c7cal_tpr_tw} \\
+Attention Tracker & \rescell{c7cal_fpr_bstar} & \rescell{c7cal_p95_bstar} & \rescell{c7cal_tpr_bstar} \\
+PIShield-style probe & \rescell{c7cal_fpr_pisx} & \rescell{c7cal_p95_pisx} & \rescell{c7cal_tpr_pisx} \\
+TriView & \rescell{c7cal_fpr_tv} & \rescell{c7cal_p95_tv} & \rescell{c7cal_tpr_tv} \\
+\bottomrule
+\end{tabular}
+\end{table}
